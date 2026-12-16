@@ -43,7 +43,7 @@ Only the pages on James were checked in these thirteen files. What each one cont
 | `Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf` | Manuscript: Paris, BnF, grec 1534 ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w)). Transcribed in [acts-of-james-greek.md](acts-of-james-greek.md); reading edition with vocabulary in [acts-of-james-greek.pdf](acts-of-james-greek.pdf) (Typst source: [acts-of-james-greek.typ](acts-of-james-greek.typ)) | Greek | 362 |
 | `patrologia-graeca-105.pdf` | Migne, *Patrologia Graeca* 105 ([archive.org](https://archive.org/details/patrologia-graeca_202105)). Nicetas's speech on James transcribed in [nicetas-james-greek.md](nicetas-james-greek.md); reading edition with vocabulary in [nicetas-james-greek.pdf](nicetas-james-greek.pdf); his mentions of James in other speeches in [james-short-greek.md](james-short-greek.md) | Greek, with Latin | 735 |
 | `prophetarumvita00schegoog.pdf` | Schermann, *Prophetarum vitae fabulosae, indices apostolorum* (1907) ([archive.org](https://archive.org/details/prophetarumvita00schegoog)). The Greek entries on James transcribed in [james-short-greek.md](james-short-greek.md), the Latin ones in [james-short-latin.md](james-short-latin.md) | Greek and Latin | 339 |
-| `sanctuariumseuvi02momb.pdf` | Mombritius, *Sanctuarium* II (1910 edition) ([archive.org](https://archive.org/details/sanctuariumseuvi02momb)). The Passion of James transcribed in [passion-of-james-latin.md](passion-of-james-latin.md); reading edition with vocabulary in [passion-of-james-latin.pdf](passion-of-james-latin.pdf) | Latin | 852 |
+| `sanctuariumseuvi02momb.pdf` | Mombritius, *Sanctuarium* II (1910 edition) ([archive.org](https://archive.org/details/sanctuariumseuvi02momb)). The Passion of James transcribed in [passion-of-james-latin.md](passion-of-james-latin.md); reading edition with vocabulary in [passion-of-james-latin.pdf](passion-of-james-latin.pdf). Mentions of James in the texts on John, Martha, Matthias, Peter and Sylvester transcribed in [james-passing-mentions-latin.md](james-passing-mentions-latin.md) | Latin | 852 |
 | `historiadelasant01lpez.pdf` | López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela* I (1898) ([archive.org](https://archive.org/details/historiadelasant01lpez)). The documents on the transfer of James's body to Spain transcribed in [transfer-of-james-latin.md](transfer-of-james-latin.md); the Mozarabic Vespers hymn in [mozarabic-james-latin.md](mozarabic-james-latin.md); the longer ending of the Passion in [passion-of-james-latin.md](passion-of-james-latin.md) | Latin, in a Spanish book | 464 |
 | `actasanctorumquo0033unse.pdf` | *Acta Sanctorum*, July VI (Palmé reprint) ([archive.org](https://archive.org/details/actasanctorumquo0033unse)). The legend of Our Lady of the Pillar transcribed in [pillar-legend-latin.md](pillar-legend-latin.md); the Mozarabic hymns, office and Mass of St James in [mozarabic-james-latin.md](mozarabic-james-latin.md) | Latin | 836 |
 | `frammenticopti00guid.pdf` | Guidi, "Frammenti copti" (1887) ([archive.org](https://archive.org/details/frammenticopti00guid)) | Coptic | 96 |
@@ -72,7 +72,7 @@ PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`.
 | Prolegomena | VII | 13 |
 | Martyrium beati Petri apostoli a Lino episcopo conscriptum | 1 | 119 |
 | Passio sancti Pauli apostoli | 23 | 141 |
-| Actus Petri cum Simone | 45 | 163 |
+| Actus Petri cum Simone (from ch. 20, the Transfiguration, transcribed in [james-passing-mentions-latin.md](james-passing-mentions-latin.md)) | 45 | 163 |
 | Martyrium Petri (Greek) | 78 | 196 |
 | Martyrium Pauli (Greek) | 104 | 222 |
 | Passionis Pauli fragmentum | 105 | 223 |
@@ -139,7 +139,7 @@ The book's own table of contents gives 261–266 for the Acta Thaddaei, but that
 
 ## Contents of Fabricius
 
-PDF pages refer to `Codex_Apocryphus_Novi_Testamenti-2.pdf`, which holds both volumes of the book. Volume I (PDF 20–499) has the apocryphal Gospels. Volume II starts at PDF 500 with the Latin collection of apostles' lives known as Pseudo-Abdias, in ten books:
+PDF pages refer to `Codex_Apocryphus_Novi_Testamenti-2.pdf`, which holds both volumes of the book. Volume I (PDF 20–499) has the apocryphal Gospels. Volume II starts at PDF 500 with the Latin collection of apostles' lives known as Pseudo-Abdias, in ten books. The passages that mention James son of Zebedee outside Book IV, and what Fabricius says of the books forged under his name, are transcribed in [james-passing-mentions-latin.md](james-passing-mentions-latin.md). The ten books are:
 
 | Text | Printed page | PDF page |
 |---|---|---|

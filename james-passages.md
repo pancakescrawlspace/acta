@@ -115,13 +115,25 @@ All in Schermann, `prophetarumvita00schegoog.pdf`. All **transcribed**, with the
 
 ### Passing mentions
 
-| Text | File | Printed | PDF | What it says |
-|---|---|---|---|---|
-| Acts of Peter (Vercelli Acts), ch. 20 (new) | `bub_gb_G4ydpWeFpdEC.pdf` (Lipsius–Bonnet I) | 67 | 185 | Peter sees the Transfiguration "cum filiis Zebedaei" |
-| Pseudo-Abdias, Book V, on John (new) | `Codex_Apocryphus_Novi_Testamenti-2.pdf` | 531–532 | 644–645 | John, brother of James, and their work together |
-| Mombritius, texts on John, Matthias and Peter (new) | `sanctuariumseuvi02momb.pdf` | 61, 273, 359, 408 | 71, 283, 369, 418 | One sentence each. Two quote Acts 12:2, the killing of James |
-| A "Gospel of James the Greater" said to have been found in Spain in 1595 (new) | `Codex_Apocryphus_Novi_Testamenti-2.pdf` | 351\*–352\* | 425–426 | Fabricius on the lead books of Granada |
-| An Apocalypse from the same Granada find, with a commentary by Caecilius, "disciple of St James" (new) | same | 961–964 | 1076–1079 | Fabricius on the same forgeries |
+All **transcribed**, with translations: [james-passing-mentions-latin.md](james-passing-mentions-latin.md). The numbers are those of that file.
+
+| No. | Text | File | Printed | PDF | What it says |
+|---|---|---|---|---|---|
+| 1 | Acts of Peter (Vercelli Acts), ch. 20 (new) | `bub_gb_G4ydpWeFpdEC.pdf` (Lipsius–Bonnet I) | 67 | 185 | Peter sees the Transfiguration "cum filiis Zebedei" |
+| 2 | *Gospel of the Ebionites*, from Epiphanius, Greek and Latin (new) | `Codex_Apocryphus_Novi_Testamenti-2.pdf` | 346–346\* | 414–415 | Jesus chose James by the lake of Tiberias |
+| 3 | Pseudo-Abdias, Book I, on Peter (new) | same | 403 | 516 | The Transfiguration |
+| 4 | Pseudo-Abdias, Book V, on John (new) | same | 531–532 | 644–645 | John, brother of James, and their work together |
+| 5 | Life of John (new) | `sanctuariumseuvi02momb.pdf` | 61 | 71 | John is "brother of James" |
+| 6 | Life of Martha (new) | same | 234 | 244 | James killed in the persecution |
+| 7 | Sermon on Matthias (new) | same | 269, 273 | 279, 283 | The sons of Zebedee learn humility; James killed by Herod |
+| 8 | Acts and Passions of Peter and Paul (new) | same | 359 | 369 | Acts 12:2, the killing of James |
+| 9 | St Peter in Chains (new) | same | 408 | 418 | The same, with the story of Herod Agrippa |
+| 10 | Life of Sylvester (new) | same | 509 | 519 | A tunic of "St James the apostle"; which James is not said |
+| 11 | Fabricius's notes on James's mother (new) | `Codex_Apocryphus_Novi_Testamenti-2.pdf` | 26, 32, 109–110 | 45, 51, 128–129 | Half-sister of Mary, or daughter of Joseph |
+| 12 | Fabricius's note on the Protevangelium, ch. 25 (new) | same | 125 | 144 | The persecution in which James died |
+| 13 | Fabricius on the Life of Matthias (new) | same | 783 | 896 | A Jewish "book of the condemned" said to include both Jameses |
+| 14 | A "Gospel of James the Greater" said to have been found in Spain in 1595 (new) | same | 351\*–352\* | 425–426 | Fabricius on the lead books of Granada |
+| 15 | An Apocalypse from the same Granada find, with a commentary by Caecilius, "disciple of St James" (new) | same | 961–965 | 1076–1079, 1084 | Fabricius on the same forgeries. The leaf with p. 965 is bound too late in the scan |
 
 ### Commentary in Latin
 
