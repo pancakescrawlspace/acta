@@ -1,17 +1,19 @@
 # Acta apostolorum apocrypha: scanned editions
 
-The `scans/` folder holds eight PDF scans of the apocryphal Acts of the Apostles. It is listed in `.gitignore`, so the PDFs are not in the git repository.
+The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository.
 
 Five are scans of the two main editions (Greek and Latin texts, with Latin introductions and notes):
 
 - **Tischendorf**, *Acta apostolorum apocrypha*, Leipzig: Avenarius et Mendelssohn, 1851. One volume.
 - **Lipsius–Bonnet**, *Acta apostolorum apocrypha post Constantinum Tischendorf denuo ediderunt Ricardus Adelbertus Lipsius et Maximilianus Bonnet*, Leipzig: Mendelssohn, 1891–1903. Three volumes (I, II.1, II.2), replacing Tischendorf.
 
-The other three add the Acts of James son of Zebedee, Luke and Mark, which those editions leave out (see [missing-acts.md](missing-acts.md)):
+Three more add the Acts of James son of Zebedee, Luke and Mark, which those editions leave out (see [missing-acts.md](missing-acts.md)):
 
 - **Fabricius**, *Codex apocryphus Novi Testamenti*, Hamburg: Schiller, 1703. Two volumes in one. Latin, with notes. It has James but not Luke or Mark.
 - **Lewis**, *The Mythological Acts of the Apostles* (Horae Semiticae IV), London: Clay, 1904. English, from Arabic. James, Luke and Mark.
 - **Budge**, *The Contendings of the Apostles*, vol. II: *The English Translation*, London: Frowde, 1901. English, from Ethiopic. James, Luke and Mark.
+
+The other thirteen were added for the texts about James son of Zebedee in their original languages: Greek, Latin, Coptic, Arabic, Ethiopic and Armenian. They are listed under [Original-language texts on James](#original-language-texts-on-james).
 
 ## Files
 
@@ -31,6 +33,28 @@ The other three add the Acts of James son of Zebedee, Luke and Mark, which those
 - The large file appears to be one physical book with the three volumes bound together, not a merger of the smaller scans.
 - The embedded title of the Wisconsin file lists the contents of both II.1 and II.2, but the file contains only II.2.
 - Archive.org dates the Fabricius scan 1719, but its dedication is dated 1703 and the title page agrees.
+
+### Original-language texts on James
+
+Only the pages on James were checked in these thirteen files. What each one contains about him, with page numbers, is in [missing-acts.md](missing-acts.md#james-son-of-zebedee-the-greater).
+
+| File | Contents | Language of the James texts | PDF pages |
+|---|---|---|---|
+| `Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf` | Manuscript: Paris, BnF, grec 1534 ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w)). Transcribed in [acts-of-james-greek.md](acts-of-james-greek.md); reading edition with vocabulary in [acts-of-james-greek.pdf](acts-of-james-greek.pdf) (Typst source: [acts-of-james-greek.typ](acts-of-james-greek.typ)) | Greek | 362 |
+| `patrologia-graeca-105.pdf` | Migne, *Patrologia Graeca* 105 ([archive.org](https://archive.org/details/patrologia-graeca_202105)) | Greek, with Latin | 735 |
+| `prophetarumvita00schegoog.pdf` | Schermann, *Prophetarum vitae fabulosae, indices apostolorum* (1907) ([archive.org](https://archive.org/details/prophetarumvita00schegoog)) | Greek | 339 |
+| `sanctuariumseuvi02momb.pdf` | Mombritius, *Sanctuarium* II (1910 edition) ([archive.org](https://archive.org/details/sanctuariumseuvi02momb)) | Latin | 852 |
+| `historiadelasant01lpez.pdf` | López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela* I (1898) ([archive.org](https://archive.org/details/historiadelasant01lpez)) | Latin, in a Spanish book | 464 |
+| `actasanctorumquo0033unse.pdf` | *Acta Sanctorum*, July VI (Palmé reprint) ([archive.org](https://archive.org/details/actasanctorumquo0033unse)) | Latin | 836 |
+| `frammenticopti00guid.pdf` | Guidi, "Frammenti copti" (1887) ([archive.org](https://archive.org/details/frammenticopti00guid)) | Coptic | 96 |
+| `koptischemiscell4750lemm.pdf` | von Lemm, *Koptische Miscellen*, including no. LI (1908) ([archive.org](https://archive.org/details/koptischemiscell4750lemm)) | Coptic | 36 |
+| `studienzurpalaeo15unse.pdf` | Wessely, *Griechische und koptische Texte theologischen Inhalts* IV (1914) ([archive.org](https://archive.org/details/studienzurpalaeo15unse)) | Coptic | 214 |
+| `Suciu_2012_BASP49_three-coptic-fragments.pdf` | Suciu, "Three Fragments from a Coptic Codex of the Apocryphal Acts of the Apostles", *BASP* 49 (2012) ([Peeters](https://poj.peeters-leuven.be/content.php?url=article&id=3206615&journal_code=BASP)) | Coptic (photos and excerpts) | 10 |
+| `actamythologicaa00lewiuoft.pdf` | Lewis, *Acta Mythologica Apostolorum* (Horae Semiticae III, 1904); the scan also has the English volume ([archive.org](https://archive.org/details/actamythologicaa00lewiuoft)) | Arabic | 572 |
+| `contendingsofapo01budguoft.pdf` | Budge, *The Contendings of the Apostles* I (1899) ([archive.org](https://archive.org/details/contendingsofapo01budguoft)) | Ethiopic | 636 |
+| `Ankanon_girk_arakelakank_1904.pdf` | Tchérakian, *Ankanon girk' arak'elakank'* (Venice, 1904) ([archive.org](https://archive.org/details/AnkanonGirkArhakelakankuncanonicalBooksOfTheGospels)) | Armenian | 533 |
+
+Archive.org has another scan of *Acta Sanctorum* July VI (`actasanctorum33unse`), but it lacks pp. 16–17 of the James section.
 
 ## Contents of Lipsius–Bonnet
 
@@ -172,7 +196,7 @@ PDF pages refer to `mythologicalacts00lewi.pdf`. The texts are English translati
 
 ## Contents of Budge
 
-PDF pages refer to `contendingsofapo02budguoft.pdf`. The texts are English translations from Ethiopic. This is volume II only; volume I, with the Ethiopic text, is not here.
+PDF pages refer to `contendingsofapo02budguoft.pdf`. The texts are English translations from Ethiopic. The Ethiopic text is in volume I, `contendingsofapo01budguoft.pdf`.
 
 | Text | Printed page | PDF page |
 |---|---|---|
@@ -269,3 +293,5 @@ In Fabricius, most page numbers from 297 to 384 were printed twice, the second t
 Checked on 2026-12-16. Volumes were identified from their title pages and tables of contents. Completeness was checked by running OCR on the page numbers at the top of every page, and by looking at the places where the numbering jumped. This covers page order only: the pages were not checked one by one for legibility or cropping. The text layers were judged from a few sample pages.
 
 For Fabricius, Lewis and Budge, the downloads were checked against archive.org's checksums. Page order was checked using the files' own text layers, and by eye where the numbering jumped in Fabricius. The start of each listed text was checked on its page.
+
+The files on James were also checked against archive.org's checksums, except Suciu, which came from the publisher, and the manuscript, which came from Gallica. Beyond the James pages, they were not checked for completeness.

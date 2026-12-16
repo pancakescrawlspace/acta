@@ -6,7 +6,7 @@ The editions of Tischendorf and Lipsius–Bonnet in `scans/` (see [README.md](RE
 
 | Apostle | In English | In the original language |
 |---|---|---|
-| **James** | Lewis, pp. 30–36 (from Arabic) | Fabricius II, pp. 516–531 (Latin) |
+| **James** | Lewis, pp. 30–36 (from Arabic) | Six languages, see [the table below](#texts-in-the-original-languages) |
 | **Luke** | Lollar and Cook 2026, pp. 110–144 (from Coptic and Syriac) | The same article (Coptic and Syriac texts) |
 | **Mark** | Callahan's translation on Roger Pearse's site (from Greek) | *Patrologia Graeca* 115, cols. 163–170 (Greek) |
 
@@ -24,28 +24,58 @@ These are printed page numbers. To get the PDF page, add 54 for Lewis, 20 for Bu
 
 ## James son of Zebedee (the Greater)
 
-There are three separate traditions.
+There are several separate traditions. Unless noted otherwise, everything listed with a PDF page is in `scans/`.
 
-### Latin: Passion of James
+### Texts in the original languages
 
-James defeats the magician Hermogenes, converts his disciple Philetus, and is beheaded together with his convert Josias. This is Book IV of the collection known as Pseudo-Abdias.
+| Language | Text | Edition | Printed pages | PDF pages |
+|---|---|---|---|---|
+| **Greek** | Acts and Death, from the manuscript Paris grec 1534. Transcribed in [acts-of-james-greek.md](acts-of-james-greek.md); reading edition with vocabulary in [acts-of-james-greek.pdf](acts-of-james-greek.pdf) (Typst source: [acts-of-james-greek.typ](acts-of-james-greek.typ)) | `Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf` | fols. 155v–158v | 174–177 |
+| **Greek** | Nicetas of Paphlagonia, speech in praise of James | `patrologia-graeca-105.pdf` | cols. 79–100 | 45–55 |
+| **Greek** | Short entries on James in eight lists of the apostles | `prophetarumvita00schegoog.pdf` (Schermann) | 109, 154, 165, 171, 186, 195, 198, 203 | 184, 229, 240, 250, 265, 274, 277, 282 |
+| **Latin** | Passion | `sanctuariumseuvi02momb.pdf` (Mombritius) | 37–40 | 47–50 |
+| **Latin** | Passion | `Codex_Apocryphus_Novi_Testamenti-2.pdf` (Fabricius) | 516–531 | 629–644 |
+| **Latin** | Passion, from Spanish liturgical books | `historiadelasant01lpez.pdf` (López Ferreiro) | 392–401 | 396–405 |
+| **Latin** | Longer ending of the Passion, from the Codex Calixtinus | same | 402–405 | 406–409 |
+| **Latin** | Legends of the transfer of his body to Spain | same | 177–207 | 181–211 |
+| **Latin** | Transfer legends, with the letter of Pope Leo (p. 14) | `actasanctorumquo0033unse.pdf` (*Acta Sanctorum*) | 12–16 | 154–158 |
+| **Latin** | Miracles attributed to Pope Calixtus II | same | 47–58 | 189–200 |
+| **Latin** | Miracles at Pistoia | same | 59–68 | 201–210 |
+| **Coptic** | End of the Acts, in two versions, then the Martyrdom | `frammenticopti00guid.pdf` (Guidi) | 54–60 | 12–18 |
+| **Coptic** | One leaf of the Acts | `koptischemiscell4750lemm.pdf` (von Lemm) | 1325–1326 | 5–6 |
+| **Coptic** | Opening of the Martyrdom (Vienna K 361) | `studienzurpalaeo15unse.pdf` (Wessely) | 7–8 | 17–18 |
+| **Coptic** | Two more fragments: photos and excerpts | `Suciu_2012_BASP49_three-coptic-fragments.pdf` | 241–250 | 1–10 |
+| **Arabic** | Acts | `actamythologicaa00lewiuoft.pdf` (Lewis) | 26–29 | 227 *down to* 224 |
+| **Arabic** | Martyrdom | same | 30–31 | 223 *down to* 222 |
+| **Ethiopic** | Acts | `contendingsofapo01budguoft.pdf` (Budge I) | 247–253 | 277–283 |
+| **Ethiopic** | Martyrdom | same | 254–257 | 284–287 |
+| **Armenian** | Acts, death and transfer to Spain | `Ankanon_girk_arakelakank_1904.pdf` (Tchérakian) | 174–189 | 199–214 |
+| **Armenian** | History of James and John | same | 293–299 | 318–324 |
 
-- [Fabricius, *Codex apocryphus Novi Testamenti* II](https://archive.org/details/CodexApocryphusNoviTestamenti1.2), pp. 516–531 (PDF 629–644). In `scans/` as `Codex_Apocryphus_Novi_Testamenti-2.pdf`. Archive.org dates the scan 1719, but the book is the 1703 edition.
-- [Mombritius, *Sanctuarium* II (1910 edition)](https://archive.org/details/sanctuariumseuvi02momb/page/37), pp. 37–40.
-- Modern translations listed by e-Clavis (not seen): French in *Écrits apocryphes chrétiens* II (Pléiade, 2005), pp. 773–788; Spanish with Latin text in Piñero and del Cerro, *Hechos apócrifos de los Apóstoles* III (2011), pp. 685–707.
+- The *Acta Sanctorum* does not print the Passion itself. Its whole section on James runs from p. 5 to p. 124 (PDF 147–266) and is mostly commentary.
+- Von Lemm thought his leaf came from an Apocalypse of Peter. Suciu identifies it as part of the Acts of James.
+- Suciu also lists the other published Coptic fragments.
 
-No English translation made directly from the Latin was found.
+### Still to get
 
-### Eastern: Acts and Martyrdom of James
+These block scripts, cost money or are restricted. Trying them in a browser on 2026-12-16 did not work either.
 
-James travels with Peter to "India" (Lydia in Malan), preaches to the twelve tribes, and is killed under Herod. See Lewis, Budge and Malan above. In Budge, the "Martyrdom of Saint James" on p. 264 is about a different James, the son of Alphaeus.
+| Priority | Text | Where | Notes |
+|---|---|---|---|
+| 1 | **Greek Acts and Death of James** in print: Ebersolt, *Les actes de Saint Jacques et les actes d'Aquilas* (1902), pp. 6–10 | [HathiTrust](https://catalog.hathitrust.org/Record/100450600) | Listed as US access only; otherwise through a library. |
+| 2 | **Short Greek version:** Halkin, "Une notice byzantine de l'apôtre saint Jacques, frère de saint Jean", *Biblica* 64 (1983), pp. 565–570 | [Peeters](https://poj.peeters-leuven.be/content.php?url=article&id=3220819&journal_code=BIB) | Paid (€20), or through a library. |
+| 3 | **Coptic Martyrdom:** New York, Morgan Library, M635, fols. 1r–2r | [Morgan Library](https://www.themorgan.org/manuscript/214241) | It is not known whether the page has images. |
+| 4 | **Codex Calixtinus** (*Liber Sancti Jacobi*), full Latin text, ed. Whitehill (1944) | [HathiTrust](https://catalog.hathitrust.org/Record/004078165) | Search only there; no free full text was found. |
 
-### Greek: Acts and Death of James
+The e-Clavis pages listed at the end are also worth opening by browser: they list manuscripts and editions that may not be here.
 
-According to e-Clavis, James preaches in Judea until Herod has him killed, and the apostles gather for his funeral.
+### What the traditions tell
 
-- [Ebersolt, *Les actes de Saint Jacques et les actes d'Aquilas* (1902)](https://catalog.hathitrust.org/Record/100450600), pp. 6–10. The HathiTrust scan is listed as US access only and was not opened.
-- The [University of Ioannina record](https://olympias.lib.uoi.gr/jspui/handle/123456789/7197) for this book has the wrong PDF: it is an unrelated Greek book printed in Venice.
+- **Latin Passion:** James defeats the magician Hermogenes, converts his disciple Philetus, and is beheaded together with his convert Josias. This is Book IV of the collection known as Pseudo-Abdias.
+- **Eastern Acts and Martyrdom** (Coptic, Arabic, Ethiopic): James travels with Peter to "India" (Lydia in Malan), preaches to the twelve tribes, and is killed under Herod. In English in Lewis, Budge II and Malan above. In Budge II, the "Martyrdom of Saint James" on p. 264 is about a different James, the son of Alphaeus.
+- **Greek Acts and Death:** James and John follow Jesus, and after the Ascension James preaches in Judea for ten years. Herod has him killed together with the soldier who arrested him, whom James had converted. An angel then strikes Herod down, and the apostles bury James on 30 April. The [University of Ioannina record](https://olympias.lib.uoi.gr/jspui/handle/123456789/7197) for Ebersolt's edition has the wrong PDF: it is an unrelated Greek book printed in Venice.
+
+Modern translations of the Latin Passion listed by e-Clavis (not seen): French in *Écrits apocryphes chrétiens* II (Pléiade, 2005), pp. 773–788; Spanish with Latin text in Piñero and del Cerro, *Hechos apócrifos de los Apóstoles* III (2011), pp. 685–707. No English translation made directly from the Latin was found.
 
 ## Luke
 
@@ -95,11 +125,11 @@ The **Acts of Barnabas** are told in Mark's name; Tischendorf titles them *Acta 
 
 Searched on 2026-12-16. For every scan listed with page numbers, the start and end of each text were checked in the page images or the scan's OCR text. The texts were not read in full.
 
-Not opened: Ebersolt, Halkin, and the modern French and Spanish translations. Their details come from the catalogues and articles below. The e-Clavis pages could not be opened directly, so they were read through search results.
+Not opened: Ebersolt, both articles by Halkin, the items under "Still to get", and the modern French and Spanish translations. Their details come from the catalogues and articles below. The e-Clavis pages could not be opened directly, so they were read through search results.
 
 Catalogue entries with fuller bibliographies:
 
-- e-Clavis on James: [Passion](https://www.nasscal.com/e-clavis-christian-apocrypha/passion-of-james-son-of-zebedee/), [Acts and Death](https://www.nasscal.com/e-clavis-christian-apocrypha/acts-and-death-of-james-son-of-zebedee/), [Preaching](https://www.nasscal.com/e-clavis-christian-apocrypha/preaching-of-james-son-of-zebedee/), [Martyrdom](https://www.nasscal.com/e-clavis-christian-apocrypha/martyrdom-of-james-son-of-zebedee/)
+- e-Clavis on James: [Passion](https://www.nasscal.com/e-clavis-christian-apocrypha/passion-of-james-son-of-zebedee/), [Acts and Death](https://www.nasscal.com/e-clavis-christian-apocrypha/acts-and-death-of-james-son-of-zebedee/), [Preaching](https://www.nasscal.com/e-clavis-christian-apocrypha/preaching-of-james-son-of-zebedee/), [Martyrdom](https://www.nasscal.com/e-clavis-christian-apocrypha/martyrdom-of-james-son-of-zebedee/), [History of John and James](https://www.nasscal.com/e-clavis-christian-apocrypha/history-of-john-and-james/)
 - e-Clavis on Luke: [Martyrdom](https://www.nasscal.com/e-clavis-christian-apocrypha/martyrdom-of-luke/), [Hypomnema](https://www.nasscal.com/e-clavis-christian-apocrypha/hypomnema-on-luke-by-symeon-metaphrastes/)
 - e-Clavis on Mark: [Martyrdom](https://www.nasscal.com/e-clavis-christian-apocrypha/martyrdom-of-mark/), [Acts and Miracles](https://www.nasscal.com/e-clavis-christian-apocrypha/acts-and-miracles-of-mark/)
 - [Online Books Page: Jean Ebersolt](http://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=Ebersolt,%20Jean,%201879-1933)
