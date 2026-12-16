@@ -625,7 +625,7 @@
   / ἡγούμενος _-ου, ὁ_: leader, governor
   / χώρα _-ας, ἡ_: land, region
 ][
-
+  - Passages 25–28 combine Acts 12:20–23 with Josephus, _Antiquities_ 19.343–347, which Eusebius quotes in _Church History_ 2.10.3–7. Josephus too has a festival at Caesarea, once Strato’s Tower, εἰς τὴν Καίσαρος τιμήν.
 ]
 
 // 26
@@ -646,6 +646,7 @@
   / φοβερός _-ά, -όν_: frightening
 ][
   - The nominatives ἀναβάς, φορῶν and θεωρῶν (Herod) hang loose: the subject turns out to be ὁ ἄργυρος.
+  - ἐσθῆτα βασιλικήν is from Acts 12:21. The silver is from Josephus (19.344): στολὴν … ἐξ ἀργύρου πεποιημένην. There too it shines in the first rays of the sun and frightens those who look.
 ]
 
 // 27
@@ -675,6 +676,7 @@
 ][
   - ἔλεγον αὐτῷ ὅτι: before direct speech ὅτι works like a colon.
   - ἦσαν αὐτῷ παροξύναντες: “had provoked him”, normally with αὐτόν. ὡς ἄνθρωπόν σε εἴχομεν: ἔχω ὡς, “regard as”.
+  - Josephus (19.345–346) has the flatterers say εἰ καὶ μέχρι νῦν ὡς ἄνθρωπον ἐφοβήθημεν, and the king οὐκ ἐπέπληξεν τούτοις.
 ]
 
 // 28
@@ -706,6 +708,7 @@
 ][
   - ὃν ὑμεῖς λέγετε θεόν: “I, whom you call a god”.
   - δώσαντα: late aorist participle of δίδωμι, here “giving a blow”. ἐξενέγκας: the same for ἐκφέρω.
+  - In Josephus (19.346) the king sees an owl above his head, an ἄγγελος (“messenger”) of evils. Eusebius’s quotation (2.10.6) has no owl, only the ἄγγελος. This points to Eusebius as the author’s source. Acts 12:23 also has an angel, but there the king does not see him. The worms are from Acts.
 ]
 
 // 29
