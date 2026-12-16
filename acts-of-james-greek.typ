@@ -489,6 +489,8 @@
   / ἱκανός _-ή, -όν_: enough; considerable
 ][
   - This Herod is Agrippa I, a grandson of Herod the Great.
+  - Josephus: probably _Antiquities_ 18.130–134, on the family of Agrippa. Section 130 has nearly the same words, ἐκ Μαριάμμης τῆς Ὑρκανοῦ θυγατρός. She was in fact Hyrcanus’s granddaughter (_War_ 1.241). Josephus does not mention the death of this James.
+  - Josephus calls the king only Agrippa. “Herod” comes from Acts 12. Ἀντιπάτρῳ is perhaps a slip for “Agrippa”. Eusebius, _Church History_ 2.10.10, suggests that the king had two names.
   - υἱός, at the very end, goes with Ἀριστοβούλου. θυγατρός describes Mariamme. προσελθόντες οὖν picks up the thread after the aside.
   - ᾐτοῦντο (middle of αἰτέω) takes an accusative with infinitive: “asked for James to be killed”.
 ]
@@ -511,6 +513,7 @@
 ][
   - ἤνεγκεν: “had him brought”. The subject of φησιν is the book.
   - The quotation is from the Acts of the Apostles, 12:1–2. κακῶσαι is an infinitive of purpose.
+  - Eusebius, _Church History_ 2.9.1, quotes the verses with the same aside: δῆλον δ’ ὅτι τὸν ἐπὶ Κλαυδίου. The author probably used him, directly or through a later writer.
 ]
 
 // 20
@@ -528,6 +531,7 @@
   / σφραγίς _-ῖδος, ἡ_: seal; here: the mark of baptism
 ][
   - ὁ στρατιώτης is the subject of ὡμολόγησεν. ἐν Ἱεροσολύμοις: here “to Jerusalem”.
+  - Eusebius tells a similar story right after the verses from Acts (2.9.2–3). He takes it from Clement’s _Hypotyposes_, not the Στρωματεῖς. There the man is the one who brought James into court. On the way to their death he asks James’s forgiveness; nothing is said of a baptism.
 ]
 
 // 21
