@@ -69,7 +69,7 @@
 #columns(2, gutter: 8mm)[
   *How to use this.* The vocabulary stands beside each passage. A word is explained once, where it first needs explaining. Words that keep coming back are in the list below. Small numbers such as #fol[156r] show where a new page of the manuscript starts.
 
-  *The text.* Claude transcribed it from microfilm images on Gallica, and corrected the spelling and added modern punctuation and paragraphs. It has not been compared with the printed edition (Ebersolt, 1902). The line-by-line transcription, the corrections and the doubtful readings are in `acts-of-james-greek.md`. Claude also wrote the vocabulary and notes, and looked up the rarer words in Liddell–Scott–Jones.
+  *The text.* Claude transcribed it from microfilm images on Gallica, proofread it against the full-size images, corrected the spelling, and added modern punctuation and paragraphs. It has not been compared with the printed edition (Ebersolt, 1902). The line-by-line transcription, the corrections and the doubtful readings are in `acts-of-james-greek.md`. Claude also wrote the vocabulary and notes, and looked up the rarer words in Liddell–Scott–Jones.
 
   #colbreak()
   *Where this Greek differs from classical Greek*
@@ -405,7 +405,7 @@
 // 15
 #passage()[
   καὶ εἰς τὰς συναγωγὰς εἰσερχόμενος, τὰ ἀναγινωσκόμενα τοῦ νόμου καὶ τῶν προφητῶν
-  ἑρμηνεύων ἅπασιν, καὶ πείθων τοὺς Ἰουδαίους ἐξ αὐτῶν τῶν γραφῶν ὅτι Ἰησοῦς ἐστὶν ὁ
+  ἑρμηνεύων ἅπασιν, καὶ πείθων τοὺς Ἰουδαίους ἐξ αὐτῶν τῶν γραφῶν ὅτι Ἰησοῦς ἐστιν ὁ
   Χριστός, ὁ υἱὸς τοῦ θεοῦ τοῦ ζῶντος· πολλοὺς δὲ μαθητεύων ὁ μακάριος τοῦ κυρίου
   ἀπόστολος Ἰάκωβος καὶ διδάσκων καὶ νουθετῶν καὶ κατηχῶν καὶ βαπτίζων, Ἰουδαίους τε καὶ
   Ἕλληνας, ἄνδρας τε καὶ γυναῖκας.
@@ -472,8 +472,8 @@
 #passage()[
   Καὶ προσελθόντες Ἡρώδῃ τῷ καὶ Ἀντιπάτρῳ, ὡς ὁ Ἰώσηππος ἱστορεῖ (οὗτος δὲ ἦν Ἀριστοβούλου
   τοῦ ἐκ Μαριάμης, τοῦ ἀρχιερέως Ὑρκανοῦ θυγατρός, υἱός)· προσελθόντες οὖν, ὡς ἤδη εἶπον,
-  τῷ Ἡρώδῃ οἱ ἐμβρόντητοι καὶ θεομάχοι Ἰουδαῖοι μετὰ καὶ δώρων πολλῶν, ᾔτουν τὸ
-  ἀναιρεθῆναι τὸν μακάριον Ἰάκωβον ἐπὶ Κλαυδίου Καίσαρος, δόντες αὐτῷ καὶ χρήματα ἱκανά.
+  τῷ Ἡρώδῃ οἱ ἐμβρόντητοι καὶ θεομάχοι Ἰουδαῖοι μετὰ καὶ δώρων πολλῶν, ᾐτοῦντο ἀναιρεθῆναι
+  τὸν μακάριον Ἰάκωβον ἐπὶ Κλαυδίου Καίσαρος, δόντες αὐτῷ καὶ χρήματα ἱκανά.
 ][
   / Ἰώσηππος _-ου, ὁ_: Josephus, the Jewish historian
   / ἱστορέω: inquire; record
@@ -490,6 +490,7 @@
 ][
   - This Herod is Agrippa I, a grandson of Herod the Great.
   - υἱός, at the very end, goes with Ἀριστοβούλου. θυγατρός describes Mariamme. προσελθόντες οὖν picks up the thread after the aside.
+  - ᾐτοῦντο (middle of αἰτέω) takes an accusative with infinitive: “asked for James to be killed”.
 ]
 
 // 19
@@ -645,13 +646,13 @@
 
 // 27
 #passage()[
-  Αὐτὸς δὲ ὁ βασιλεύς, ὥσπερ βρενθυόμενος καὶ γανύμενος, διελέγετο αὐτοῖς περὶ Τυρίων καὶ
+  Αὐτὸς δὲ ὁ βασιλεύς, ὥσπερ βρενθυνόμενος καὶ γανύμενος, διελέγετο αὐτοῖς περὶ Τυρίων καὶ
   Σιδωνίων, ὅτι ἦσαν αὐτῷ παροξύναντες καὶ διὰ Βλάστου εἰρήνευσαν. Οἱ δὲ προσωπολῆπται
   μεγιστᾶνες ἔλεγον αὐτῷ ὅτι «Ἕως τοῦ νῦν ὡς ἄνθρωπόν σε εἴχομεν, οὐκ ᾔδειμεν δὲ ὅτι θεὸς
   εἶ, εὐεργέτης, ἀγαθὸς καὶ προνοητής, καὶ ἐπλανώμεθα ἕως ἄρτι». Ὁ δὲ οὐκ ἐπετίμησεν
   αὐτοῖς, ἀλλ’ ἡδέως ἤκουε ταῦτα ἐπὶ ὥραν ἱκανήν.
 ][
-  / βρενθύομαι: be haughty, swagger
+  / βρενθύνομαι: be haughty, swagger (more often βρενθύομαι)
   / γάνυμαι: beam with joy
   / διαλέγομαι _+ dat._: talk with
   / Τύριοι, Σιδώνιοι: the people of Tyre and Sidon
