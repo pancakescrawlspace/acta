@@ -48,6 +48,7 @@ Two files on James come from elsewhere:
 ## Notes
 
 - **Different names:** two files have another name on archive.org. `patrologia-graeca-105.pdf` is `105.pdf` there, and `Ankanon_girk_arakelakank_1904.pdf` is `Ankanon_girk_nor.pdf`. The Suciu file was also named here.
+- **Made from the Gallica file:** `enhanced/Grec_1534_fols_155v-158v_enhanced.pdf` and `scans/Grec_1534_fols_155v-158v_original.pdf` hold only the pages with the Acts of James. They were made here and cannot be downloaded. The enhanced version was made from Gallica's full-size images: [155v–156r](https://gallica.bnf.fr/iiif/ark:/12148/btv1b10724055w/f172/full/full/0/native.jpg), [156v–157r](https://gallica.bnf.fr/iiif/ark:/12148/btv1b10724055w/f173/full/full/0/native.jpg), [157v–158r](https://gallica.bnf.fr/iiif/ark:/12148/btv1b10724055w/f174/full/full/0/native.jpg), [158v–159r](https://gallica.bnf.fr/iiif/ark:/12148/btv1b10724055w/f175/full/full/0/native.jpg). For other openings, change the number after `f`: it is the page number in the Gallica PDF minus 2. When sharing them, keep the credit "Source gallica.bnf.fr / Bibliothèque nationale de France"; commercial use needs a licence from the BnF.
 - **Gallica** blocks scripts, so download the manuscript in a browser.
 - **Peeters** creates a temporary download link for each visit, so only the article page is listed.
 - **Checked on 2026-12-16:** all nineteen archive.org files are identical to the ones at these links (same MD5 checksum). The Gallica and Peeters files could not be compared this way.

@@ -1,6 +1,6 @@
 # Greek Acts and Death of James son of Zebedee: transcription
 
-**Manuscript:** Paris, Bibliothèque nationale de France, grec 1534, fols. 155v–158v (12th century according to Gallica). [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w); here `scans/Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf`, PDF pages 174–177.
+**Manuscript:** Paris, Bibliothèque nationale de France, grec 1534, fols. 155v–158v (12th century according to Gallica). [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w); here `scans/Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf`, PDF pages 174–177. The same pages are also in [enhanced/Grec_1534_fols_155v-158v_enhanced.pdf](enhanced/Grec_1534_fols_155v-158v_enhanced.pdf), enlarged and with better contrast, one manuscript page per PDF page.
 
 **Text:** *Bibliotheca hagiographica graeca* 767, printed by Ebersolt in 1902. That edition was not available, so **this transcription has not been compared with it**. It was made by Claude on 2026-12-16 from the Gallica PDF, a fairly low-resolution black-and-white microfilm, and no specialist has checked it. Check anything you want to quote against the images.
 
@@ -583,7 +583,12 @@ It quotes or names Hippolytus of Thebes (fol. 156v), Josephus (157v), the Acts o
 
 ### Less certain readings
 
+These three were checked again on the enhanced images, which confirm them:
+
 - 156r a 23: the first letters, γον, are very faint beside the binding.
 - 157r a 28: κηρύσσων. The double sigma is written as one joined sign.
-- 158v b 14: τὸ stands at the faint edge of the column. A final ν may have been lost.
+- 158v b 14: τὸ stands at the faint edge of the column, with no ν after it.
+
+In general:
+
 - The last letters of lines in the second column of 155v, 156v, 157v and 158v, and the first letters in the first column of 156r, 157r and 158r, are faint beside the binding. They were read from contrast-enhanced images.

@@ -1,6 +1,6 @@
 # Acta apostolorum apocrypha: scanned editions
 
-The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md).
+The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md). One enhanced extract is in the repository: the Greek Acts of James, in [enhanced/](enhanced/Grec_1534_fols_155v-158v_enhanced.pdf).
 
 Five are scans of the two main editions (Greek and Latin texts, with Latin introductions and notes):
 
@@ -53,6 +53,11 @@ Only the pages on James were checked in these thirteen files. What each one cont
 | `actamythologicaa00lewiuoft.pdf` | Lewis, *Acta Mythologica Apostolorum* (Horae Semiticae III, 1904); the scan also has the English volume ([archive.org](https://archive.org/details/actamythologicaa00lewiuoft)) | Arabic | 572 |
 | `contendingsofapo01budguoft.pdf` | Budge, *The Contendings of the Apostles* I (1899) ([archive.org](https://archive.org/details/contendingsofapo01budguoft)) | Ethiopic | 636 |
 | `Ankanon_girk_arakelakank_1904.pdf` | Tchérakian, *Ankanon girk' arak'elakank'* (Venice, 1904) ([archive.org](https://archive.org/details/AnkanonGirkArhakelakankuncanonicalBooksOfTheGospels)) | Armenian | 533 |
+
+Two short PDFs, made here, hold only the pages with the Acts of James (fols. 155v–158v) from the Gallica manuscript:
+
+- [`enhanced/Grec_1534_fols_155v-158v_enhanced.pdf`](enhanced/Grec_1534_fols_155v-158v_enhanced.pdf): 7 pages, one per manuscript page, with the background evened out and the contrast raised. Made from Gallica's full-size images, which are over six times larger each way than those in the PDF (links in [SOURCES.md](SOURCES.md)). Each page is labelled with its folio and the matching passages of the reading edition.
+- `scans/Grec_1534_fols_155v-158v_original.pdf`: the 4 original PDF pages (174–177), unchanged.
 
 Archive.org has another scan of *Acta Sanctorum* July VI (`actasanctorum33unse`), but it lacks pp. 16–17 of the James section.
 
