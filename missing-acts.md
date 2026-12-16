@@ -24,7 +24,7 @@ These are printed page numbers. To get the PDF page, add 54 for Lewis, 20 for Bu
 
 ## James son of Zebedee (the Greater)
 
-There are several separate traditions. Unless noted otherwise, everything listed with a PDF page is in `scans/`.
+There are several separate traditions. Unless noted otherwise, everything listed with a PDF page is in `scans/`. The table below lists the main texts only. [james-passages.md](james-passages.md) lists every passage on James in the scans, including liturgy, lists of the apostles and short mentions.
 
 ### Texts in the original languages
 
