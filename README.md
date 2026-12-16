@@ -1,9 +1,17 @@
 # Acta apostolorum apocrypha: scanned editions
 
-This folder holds five PDF scans of two editions of the apocryphal Acts of the Apostles (Greek and Latin texts, with Latin introductions and notes):
+The `scans/` folder holds eight PDF scans of the apocryphal Acts of the Apostles. It is listed in `.gitignore`, so the PDFs are not in the git repository.
+
+Five are scans of the two main editions (Greek and Latin texts, with Latin introductions and notes):
 
 - **Tischendorf**, *Acta apostolorum apocrypha*, Leipzig: Avenarius et Mendelssohn, 1851. One volume.
 - **Lipsius–Bonnet**, *Acta apostolorum apocrypha post Constantinum Tischendorf denuo ediderunt Ricardus Adelbertus Lipsius et Maximilianus Bonnet*, Leipzig: Mendelssohn, 1891–1903. Three volumes (I, II.1, II.2), replacing Tischendorf.
+
+The other three add the Acts of James son of Zebedee, Luke and Mark, which those editions leave out (see [missing-acts.md](missing-acts.md)):
+
+- **Fabricius**, *Codex apocryphus Novi Testamenti*, Hamburg: Schiller, 1703. Two volumes in one. Latin, with notes. It has James but not Luke or Mark.
+- **Lewis**, *The Mythological Acts of the Apostles* (Horae Semiticae IV), London: Clay, 1904. English, from Arabic. James, Luke and Mark.
+- **Budge**, *The Contendings of the Apostles*, vol. II: *The English Translation*, London: Frowde, 1901. English, from Ethiopic. James, Luke and Mark.
 
 ## Files
 
@@ -14,11 +22,15 @@ This folder holds five PDF scans of two editions of the apocryphal Acts of the A
 | `Acta_apostolorum_apocrypha_post_Constant.pdf` | Lipsius–Bonnet **II.2** (1903) | Wisconsin | 449 | Yes |
 | `actaapostolorum00tiscgoog.pdf` | **Tischendorf** (1851) | Harvard (scan of a 1999 preservation photocopy) | 373 | Yes |
 | `actaapostolorum00actsgoog.pdf` | **Tischendorf** (1851) | Bodleian, Oxford | 375 | **No**: 2 pages missing |
+| `Codex_Apocryphus_Novi_Testamenti-2.pdf` | **Fabricius** (1703), both volumes | Lausanne ([archive.org](https://archive.org/details/CodexApocryphusNoviTestamenti1.2)) | 1135 | Yes |
+| `mythologicalacts00lewi.pdf` | **Lewis** (1904) | Toronto, PIMS ([archive.org](https://archive.org/details/mythologicalacts00lewi)) | 326 | Yes |
+| `contendingsofapo02budguoft.pdf` | **Budge** II (1901) | Toronto, Robarts ([archive.org](https://archive.org/details/contendingsofapo02budguoft)) | 760 | Yes |
 
 - **Which to use:** `bub_gb_G4ydpWeFpdEC.pdf` for Lipsius–Bonnet, and `actaapostolorum00tiscgoog.pdf` for Tischendorf.
 - **Volume II.1 exists only in the large file.** There is no separate scan of it here.
 - The large file appears to be one physical book with the three volumes bound together, not a merger of the smaller scans.
 - The embedded title of the Wisconsin file lists the contents of both II.1 and II.2, but the file contains only II.2.
+- Archive.org dates the Fabricius scan 1719, but its dedication is dated 1703 and the title page agrees.
 
 ## Contents of Lipsius–Bonnet
 
@@ -96,6 +108,111 @@ PDF pages refer to the Harvard file, `actaapostolorum00tiscgoog.pdf`. Texts mark
 
 The book's own table of contents gives 261–266 for the Acta Thaddaei, but that text ends on p. 265.
 
+## Contents of Fabricius
+
+PDF pages refer to `Codex_Apocryphus_Novi_Testamenti-2.pdf`, which holds both volumes of the book. Volume I (PDF 20–499) has the apocryphal Gospels. Volume II starts at PDF 500 with the Latin collection of apostles' lives known as Pseudo-Abdias, in ten books:
+
+| Text | Printed page | PDF page |
+|---|---|---|
+| Testimonies about Pseudo-Abdias | 388 | 501 |
+| Book I: Peter | 402 | 515 |
+| Book II: Paul | 441 | 554 |
+| Book III: Andrew | 456 | 569 |
+| **Book IV: James the Greater** | 516 | 629 |
+| Book V: John | 531 | 644 |
+| Book VI: James the Less, Simon and Jude | 591 | 704 |
+| Book VII: Matthew | 636 | 749 |
+| Book VIII: Bartholomew | 669 | 782 |
+| Book IX: Thomas | 687 | 800 |
+| Book X: Philip | 736 | 849 |
+| Notices and fragments of other apocryphal Acts | 743 | 856 |
+
+Apocryphal letters and apocalypses follow from p. 834 (PDF 949), then addenda (p. 971, PDF 1094) and indexes (PDF 1110).
+
+## Contents of Lewis
+
+PDF pages refer to `mythologicalacts00lewi.pdf`. The texts are English translations from Arabic, except where noted. Bold marks James son of Zebedee, Mark and Luke.
+
+| Text | Printed page | PDF page |
+|---|---|---|
+| Preaching of Andrew | 1 | 55 |
+| Acts of Andrew and Bartholomew | 11 | 65 |
+| Martyrdom of Andrew | 26 | 80 |
+| **Story of James, son of Zebedee** | 30 | 84 |
+| **Martyrdom of James** | 35 | 89 |
+| Travels of John, son of Zebedee | 37 | 91 |
+| Death of John | 54 | 108 |
+| Preaching of Philip | 60 | 114 |
+| Martyrdom of Philip | 66 | 120 |
+| Preaching of Bartholomew | 69 | 123 |
+| Martyrdom of Bartholomew | 76 | 130 |
+| Preaching of Thomas | 80 | 134 |
+| Martyrdom of Thomas | 94 | 148 |
+| Acts of Matthew | 100 | 154 |
+| Martyrdom of Matthew | 110 | 164 |
+| Martyrdom of James, son of Halfai (Alphaeus) | 113 | 167 |
+| Preaching of Simon, son of Cleophas | 115 | 169 |
+| Martyrdom of Simon | 118 | 172 |
+| Preaching of Thaddeus | 120 | 174 |
+| Preaching of Matthias | 126 | 180 |
+| Martyrdom of Matthias | 137 | 191 |
+| Preaching of James the Just | 140 | 194 |
+| Martyrdom of James, the Lord's brother | 143 | 197 |
+| **Martyrdom of Mark** | 147 | 201 |
+| **Martyrdom of Luke** | 152 | 206 |
+| Story of John, son of Zebedee | 157 | 211 |
+| Death of the Apostle John | 168 | 222 |
+| Praise of the Apostle John | 171 | 225 |
+| Story of Peter and Paul | 175 | 229 |
+| Martyrdom of Peter and Paul | 193 | 247 |
+| Martyrdom of Peter | 210 | 264 |
+| Martyrdom of Paul | 217 | 271 |
+| Fragments of the Acts of Judas Thomas (from Syriac) | 223 | 277 |
+| Indexes | 243 | 297 |
+
+## Contents of Budge
+
+PDF pages refer to `contendingsofapo02budguoft.pdf`. The texts are English translations from Ethiopic. This is volume II only; volume I, with the Ethiopic text, is not here.
+
+| Text | Printed page | PDF page |
+|---|---|---|
+| Preface by the Ethiopian translator | 5 | 25 |
+| History of Peter | 7 | 27 |
+| Martyrdom of Peter | 32 | 52 |
+| Martyrdom of Paul | 43 | 63 |
+| Genealogies of the twelve apostles | 49 | 69 |
+| Epistle of Dionysius the Areopagite to Timothy | 51 | 71 |
+| Preaching of Simon, son of Cleopas | 70 | 90 |
+| Martyrdom of Simon | 75 | 95 |
+| Preaching of James the Just | 78 | 98 |
+| Martyrdom of James the Just | 82 | 102 |
+| Preaching of Bartholomew in the Oasis | 90 | 110 |
+| Martyrdom of Bartholomew in Naidas | 104 | 124 |
+| Acts of Andrew [Matthew] in Kahenat | 111 | 131 |
+| Martyrdom of Matthew in Parthia | 130 | 150 |
+| **Martyrdom of Luke** | 137 | 157 |
+| Preaching of Philip and Peter | 146 | 166 |
+| Martyrdom of Philip in Phrygia | 156 | 176 |
+| Preaching of Andrew and Philemon among the Kurds | 163 | 183 |
+| Acts of Andrew and Bartholomew among the Parthians | 183 | 203 |
+| Martyrdom of Andrew in Scythia | 215 | 235 |
+| Preaching of John the Evangelist | 222 | 242 |
+| Death of John the Evangelist | 253 | 273 |
+| Martyrdom of James (son of Alphaeus) | 264 | 284 |
+| Preaching of Matthias in the city of the cannibals | 267 | 287 |
+| Martyrdom of Matthias | 289 | 309 |
+| **Acts of James (son of Zebedee) in India** | 295 | 315 |
+| **Martyrdom of James (son of Zebedee)** | 304 | 324 |
+| **Martyrdom of Mark in Alexandria** | 309 | 329 |
+| Preaching of Thomas in India | 319 | 339 |
+| Martyrdom of Thomas in India | 346 | 366 |
+| Preaching of Judas Thaddeus in Syria | 357 | 377 |
+| Preaching of Matthias | 370 | 390 |
+| Acts of Thomas in India | 404 | 424 |
+| Acts of Peter | 466 | 486 |
+| History of the Contending of Paul | 527 | 547 |
+| Table of feast days, errata and indexes | 708 | 728 |
+
 ## Missing and duplicated pages
 
 | File | Missing | Duplicated |
@@ -105,6 +222,9 @@ The book's own table of contents gives 261–266 for the Acta Thaddaei, but that
 | Stanford (I) | pp. 74–75, 276–279 | pp. 204, 209–213 |
 | Harvard (Tischendorf) | none found | pp. LXVIII–LXIX |
 | Bodleian (Tischendorf) | pp. 232–233 | pp. 140–141, 148–149, 156–157, 178–179, 192–193, 200–201 |
+| Fabricius | none found | pp. 381–385, 812–813 |
+| Lewis | none found | none found |
+| Budge II | none found | none found |
 
 Where to find the missing pages:
 
@@ -112,6 +232,8 @@ Where to find the missing pages:
 - **Bodleian pp. 232–233:** Harvard file, PDF 321–322.
 
 In the Stanford file, PDF 321–336 are out of order. The printed pages run 204–207, 204, 209–213, 208–213.
+
+In the Fabricius file, the title page and preface of volume II are out of place. They are at PDF 1080–1083 and 1088–1091, in between pp. 964 and 969.
 
 ## Converting printed pages to PDF pages
 
@@ -124,8 +246,13 @@ Add the number shown to the printed page number.
 | Large file, II.2 | +741 | +783 |
 | Wisconsin (II.2) | +7 | +49 |
 | Harvard (Tischendorf) | +7 to LXIX, then +9 | +89 |
+| Fabricius | – | +19 to p. 297, +113 for pp. 385–813, +115 for pp. 814–964, +119 for pp. 965–968, +123 from p. 969 |
+| Lewis | +8 | +54 |
+| Budge II | +4 | +20 |
 
 The Stanford and Bodleian files have no single offset, because of their missing and duplicated pages.
+
+In Fabricius, most page numbers from 297 to 384 were printed twice, the second time with an asterisk (298, 298\*, 299, 299\*). That stretch is PDF 316–489.
 
 ## Searchable text
 
@@ -134,7 +261,11 @@ The Stanford and Bodleian files have no single offset, because of their missing 
 | Large file | Latin and Greek, both usable with OCR errors. Typical ones are Latin *c* read as *e*, and Greek κ read as χ. |
 | Wisconsin | Greek is partly usable (θ often becomes `&`). Latin was misread as Greek letters, so Latin searches fail. |
 | Stanford, Harvard, Bodleian | None, apart from Google's cover page. |
+| Fabricius | Latin is usable but has many errors, and long *s* is often read as *f*. Greek is mostly unusable. |
+| Lewis, Budge | English, good. In Budge, the decorative type at the start of some texts is garbled. |
 
 ## How this was checked
 
 Checked on 2026-12-16. Volumes were identified from their title pages and tables of contents. Completeness was checked by running OCR on the page numbers at the top of every page, and by looking at the places where the numbering jumped. This covers page order only: the pages were not checked one by one for legibility or cropping. The text layers were judged from a few sample pages.
+
+For Fabricius, Lewis and Budge, the downloads were checked against archive.org's checksums. Page order was checked using the files' own text layers, and by eye where the numbering jumped in Fabricius. The start of each listed text was checked on its page.
