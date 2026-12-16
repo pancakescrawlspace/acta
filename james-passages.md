@@ -84,7 +84,7 @@ The pages between these documents are López Ferreiro's comments, in Spanish.
 |---|---|---|---|---|
 | Miracles attributed to Pope Calixtus II | `actasanctorumquo0033unse.pdf` | 47–58 | 189–200 | With the editors' notes ("Annotata") after each chapter |
 | Miracles at Pistoia | same | 59–68 | 201–210 | Also with notes |
-| Apparition of the Virgin to James at Saragossa (Our Lady of the Pillar) (new) | same | 115–124 | 257–266 | The Latin legend, from a manuscript the editors date to about the 13th century, starts on p. 115. The rest of these pages is commentary |
+| Apparition of the Virgin to James at Saragossa (Our Lady of the Pillar) (new) | same | 115–124 | 257–266 | The Latin legend, from a manuscript the editors date to about the 13th century, is on pp. 115–116. The rest of these pages is commentary. **Transcribed**: [pillar-legend-latin.md](pillar-legend-latin.md), with the short texts quoted on pp. 117 and 124 |
 
 ### Liturgy (all new)
 
@@ -100,7 +100,7 @@ The pages between these documents are López Ferreiro's comments, in Spanish.
 
 ### Short entries in Latin lists of the apostles (all new)
 
-All in Schermann, `prophetarumvita00schegoog.pdf`.
+All in Schermann, `prophetarumvita00schegoog.pdf`. All **transcribed**, with the variants, in [james-short-latin.md](james-short-latin.md).
 
 | List | Printed | PDF | What it says |
 |---|---|---|---|
