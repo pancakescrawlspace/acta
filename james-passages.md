@@ -13,7 +13,7 @@ Marked **new**: not listed in [missing-acts.md](missing-acts.md), which gives on
 | Text | File | Printed | PDF | Size | Notes |
 |---|---|---|---|---|---|
 | **Acts and Death of James** | `Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf` (manuscript Paris gr. 1534) | fols. 155v–158v | 174–177 | 7 manuscript pages | **Transcribed**: [acts-of-james-greek.md](acts-of-james-greek.md) |
-| **Nicetas of Paphlagonia, speech in praise of James** (Oratio V) | `patrologia-graeca-105.pdf` | cols. 79–100 | 45–55 | 21 columns, Greek and Latin side by side | **Transcribed** (Greek): [nicetas-james-greek.md](nicetas-james-greek.md) |
+| **Nicetas of Paphlagonia, speech in praise of James** (Oratio V) | `patrologia-graeca-105.pdf` | cols. 79–100 | 45–55 | 21 columns, Greek and Latin side by side | **Transcribed** (Greek): [nicetas-james-greek.md](nicetas-james-greek.md); reading edition with vocabulary: [nicetas-james-greek.pdf](nicetas-james-greek.pdf) |
 
 ### Passages within other texts
 
@@ -55,7 +55,7 @@ James defeats the magician Hermogenes and is beheaded together with Josias. Ther
 | Printing | File | Printed | PDF | Notes |
 |---|---|---|---|---|
 | Fabricius (1703) | `Codex_Apocryphus_Novi_Testamenti-2.pdf` | 516–531 | 629–644 | With Fabricius's notes. Long *s* and many OCR errors in the text layer |
-| Mombritius (1910 edition) | `sanctuariumseuvi02momb.pdf` | 37–40 | 47–50 | **Transcribed**: [passion-of-james-latin.md](passion-of-james-latin.md). One wide column with line numbers. Corrections and variant readings on pp. 664–665 (PDF 674–675, **new**) |
+| Mombritius (1910 edition) | `sanctuariumseuvi02momb.pdf` | 37–40 | 47–50 | **Transcribed**: [passion-of-james-latin.md](passion-of-james-latin.md); reading edition with vocabulary: [passion-of-james-latin.pdf](passion-of-james-latin.pdf). One wide column with line numbers. Corrections and variant readings on pp. 664–665 (PDF 674–675, **new**) |
 | López Ferreiro (1898), from Spanish liturgical books | `historiadelasant01lpez.pdf` | 392–401 | 396–405 | Medieval spelling kept |
 | López Ferreiro: longer ending from the Codex Calixtinus | same | 402–405 | 406–409 | James's prayer before his death, the death of Josias, the earthquake. **Transcribed** in the same file |
 

@@ -6,6 +6,8 @@ Transcribed by Claude on 2026-12-16 from the scans and proofread once, line by l
 
 **Printing transcribed:** Boninus Mombritius, *Sanctuarium seu vitae sanctorum*, new edition (Paris, 1910), vol. II, pp. 37–40; here `scans/sanctuariumseuvi02momb.pdf`, PDF pages 47–50. The 1910 edition reprints Mombritius's incunable of about 1477. Its editors' corrections and variant readings for this text are on pp. 664–665 (PDF 674–675).
 
+**Reading edition:** [passion-of-james-latin.pdf](passion-of-james-latin.pdf), the reading text with vocabulary and notes beside each passage (Typst source: [passion-of-james-latin.typ](passion-of-james-latin.typ)).
+
 The other printings are listed in [james-passages.md](james-passages.md#passion-of-james-pseudo-abdias-book-iv).
 
 - [Reading text](#reading-text): continuous, with modern punctuation, followed by the longer ending from the Codex Calixtinus and the list of corrections.

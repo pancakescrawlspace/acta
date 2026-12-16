@@ -41,9 +41,9 @@ Only the pages on James were checked in these thirteen files. What each one cont
 | File | Contents | Language of the James texts | PDF pages |
 |---|---|---|---|
 | `Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf` | Manuscript: Paris, BnF, grec 1534 ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w)). Transcribed in [acts-of-james-greek.md](acts-of-james-greek.md); reading edition with vocabulary in [acts-of-james-greek.pdf](acts-of-james-greek.pdf) (Typst source: [acts-of-james-greek.typ](acts-of-james-greek.typ)) | Greek | 362 |
-| `patrologia-graeca-105.pdf` | Migne, *Patrologia Graeca* 105 ([archive.org](https://archive.org/details/patrologia-graeca_202105)) | Greek, with Latin | 735 |
+| `patrologia-graeca-105.pdf` | Migne, *Patrologia Graeca* 105 ([archive.org](https://archive.org/details/patrologia-graeca_202105)). Nicetas's speech on James transcribed in [nicetas-james-greek.md](nicetas-james-greek.md); reading edition with vocabulary in [nicetas-james-greek.pdf](nicetas-james-greek.pdf) | Greek, with Latin | 735 |
 | `prophetarumvita00schegoog.pdf` | Schermann, *Prophetarum vitae fabulosae, indices apostolorum* (1907) ([archive.org](https://archive.org/details/prophetarumvita00schegoog)) | Greek | 339 |
-| `sanctuariumseuvi02momb.pdf` | Mombritius, *Sanctuarium* II (1910 edition) ([archive.org](https://archive.org/details/sanctuariumseuvi02momb)) | Latin | 852 |
+| `sanctuariumseuvi02momb.pdf` | Mombritius, *Sanctuarium* II (1910 edition) ([archive.org](https://archive.org/details/sanctuariumseuvi02momb)). The Passion of James transcribed in [passion-of-james-latin.md](passion-of-james-latin.md); reading edition with vocabulary in [passion-of-james-latin.pdf](passion-of-james-latin.pdf) | Latin | 852 |
 | `historiadelasant01lpez.pdf` | López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela* I (1898) ([archive.org](https://archive.org/details/historiadelasant01lpez)) | Latin, in a Spanish book | 464 |
 | `actasanctorumquo0033unse.pdf` | *Acta Sanctorum*, July VI (Palmé reprint) ([archive.org](https://archive.org/details/actasanctorumquo0033unse)) | Latin | 836 |
 | `frammenticopti00guid.pdf` | Guidi, "Frammenti copti" (1887) ([archive.org](https://archive.org/details/frammenticopti00guid)) | Coptic | 96 |
