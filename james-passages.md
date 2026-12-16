@@ -19,7 +19,7 @@ Marked **new**: not listed in [missing-acts.md](missing-acts.md), which gives on
 
 | Text | File | Printed | PDF | What it says about James |
 |---|---|---|---|---|
-| **Acts of John 87–91** (new) | `bub_gb_G4ydpWeFpdEC.pdf` (Lipsius–Bonnet II.1) | 193–196 | 669–672 | Jesus calls James and John from their boat. The brothers see him in different forms. James, Peter and John see the Transfiguration, and John tells what he saw. The longest Greek passage outside the two texts above |
+| **Acts of John 87–91** (new) | `bub_gb_G4ydpWeFpdEC.pdf` (Lipsius–Bonnet II.1) | 193–196 | 669–672 | Jesus calls James and John from their boat. The brothers see him in different forms. James, Peter and John see the Transfiguration, and John tells what he saw. The longest Greek passage outside the two texts above. **Transcribed**, with Bonnet's notes: [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md) |
 | Martyrdom of Andrew (first version), ch. 2 (new) | same | 47 | 523 | When the apostles divide the world, James and John receive the East. One line |
 | Acts of Thomas, ch. 1 (new) | same (Lipsius–Bonnet II.2) | 99 | 882 | List of the apostles: Ἰάκωβος ὁ τοῦ Ζεβεδαίου. One line. Also in Tischendorf, p. 190 (`actaapostolorum00tiscgoog.pdf`, PDF 279) |
 | Nicetas, speech in praise of John (Oratio VI) (new) | `patrologia-graeca-105.pdf` | cols. 103–106 | 57–58 | James with Peter and John: he is the first apostle to drink Christ's cup, and he sees the Transfiguration. A few sentences |
