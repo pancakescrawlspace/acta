@@ -1,6 +1,6 @@
 # Acta apostolorum apocrypha: scanned editions
 
-The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository.
+The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md).
 
 Five are scans of the two main editions (Greek and Latin texts, with Latin introductions and notes):
 
