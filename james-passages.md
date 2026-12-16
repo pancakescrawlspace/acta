@@ -63,15 +63,17 @@ James defeats the magician Hermogenes and is beheaded together with Josias. Ther
 
 ### Transfer of James's body to Spain
 
+López Ferreiro's documents are all **transcribed** in [transfer-of-james-latin.md](transfer-of-james-latin.md). The pages of *Acta Sanctorum* are not.
+
 | Text | File | Printed | PDF | Notes |
 |---|---|---|---|---|
-| Letter attributed to Pope Leo III | `historiadelasant01lpez.pdf` | 177 | 181 | Also in *Acta Sanctorum*, p. 14 (PDF 156) |
-| Letter of King Alfonso III to the clergy of Tours, and a charter of Bishop Sisnando I (914) (new) | same | 184 | 188 | |
-| Transfer, from the Codex Calixtinus, book III, ch. 1 (new) | same | 186 | 190 | |
-| Commentary on the transfer by an anonymous monk of Fleury (new) | same | 192 | 196 | |
-| Johannes Beleth, *Rationale divinorum officiorum*, ch. 140 (new) | same | 204 | 208 | |
-| Account from a manuscript of Marchiennes (new) | same | 206 | 210 | |
-| Hymns on the transfer, 12th century (new) | same | 208–211 | 212–215 | |
+| Letter attributed to Pope Leo III | `historiadelasant01lpez.pdf` | 179–183 | 183–187 | Three versions side by side. Also in *Acta Sanctorum*, p. 14 (PDF 156) |
+| Letter of King Alfonso III to the clergy of Tours, and a charter of Bishop Sisnando I (914) (new) | same | 184–186 | 188–190 | |
+| Transfer, from the Codex Calixtinus, book III, ch. 1 (new) | same | 186–191 | 190–195 | With a passage from the prologue to book III |
+| Commentary on the transfer by an anonymous monk of Fleury (new) | same | 192–202 | 196–206 | |
+| Johannes Beleth, *Rationale divinorum officiorum*, ch. 140 (new) | same | 204–205 | 208–209 | |
+| Account from a manuscript of Marchiennes (new) | same | 206–207 | 210–211 | López Ferreiro takes it from *Acta Sanctorum*, p. 12 |
+| Hymns on the transfer, 12th century (new) | same | 208–212 | 212–216 | Among them *Dum pater familias* |
 | *Acta Sanctorum*: the transfer, with the letter of Leo | `actasanctorumquo0033unse.pdf` | 12–16 | 154–158 | Within the editors' commentary |
 
 The pages between these documents are López Ferreiro's comments, in Spanish.
