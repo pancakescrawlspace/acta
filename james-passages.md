@@ -17,23 +17,25 @@ Marked **new**: not listed in [missing-acts.md](missing-acts.md), which gives on
 
 ### Passages within other texts
 
+All **transcribed**: the Acts of John in its own file, the others in [james-short-greek.md](james-short-greek.md) (nos. 15–18).
+
 | Text | File | Printed | PDF | What it says about James |
 |---|---|---|---|---|
 | **Acts of John 87–91** (new) | `bub_gb_G4ydpWeFpdEC.pdf` (Lipsius–Bonnet II.1) | 193–196 | 669–672 | Jesus calls James and John from their boat. The brothers see him in different forms. James, Peter and John see the Transfiguration, and John tells what he saw. The longest Greek passage outside the two texts above. **Transcribed**, with Bonnet's notes: [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md) |
-| Martyrdom of Andrew (first version), ch. 2 (new) | same | 47 | 523 | When the apostles divide the world, James and John receive the East. One line |
-| Acts of Thomas, ch. 1 (new) | same (Lipsius–Bonnet II.2) | 99 | 882 | List of the apostles: Ἰάκωβος ὁ τοῦ Ζεβεδαίου. One line. Also in Tischendorf, p. 190 (`actaapostolorum00tiscgoog.pdf`, PDF 279) |
-| Nicetas, speech in praise of John (Oratio VI) (new) | `patrologia-graeca-105.pdf` | cols. 103–106 | 57–58 | James with Peter and John: he is the first apostle to drink Christ's cup, and he sees the Transfiguration. A few sentences |
-| Nicetas, speeches on Thomas, Philip and Simon (new) | same | cols. 136, 185–186, 217 | 72, 98, 126 | Passing mentions: the sons of Zebedee, "Sons of Thunder", Herod who killed James |
+| Martyrdom of Andrew (first version), ch. 2 (new) | same | 46–47 | 522–523 | When the apostles divide the world, James and John receive the East. One line |
+| Acts of Thomas, ch. 1 (new) | same (Lipsius–Bonnet II.2) | 99–100 | 882–883 | List of the apostles: Ἰάκωβος ὁ τοῦ Ζεβεδαίου. One line. Also in Tischendorf, p. 190 (`actaapostolorum00tiscgoog.pdf`, PDF 279) |
+| Nicetas, speech in praise of John (Oratio VI) (new) | `patrologia-graeca-105.pdf` | cols. 104–105 | 57–58 | James with Peter and John: he is the first apostle to drink Christ's cup. Then the calling of the sons of Zebedee, their growth in faith, and the Transfiguration. About one column |
+| Nicetas, speeches on Thomas (VII) and Simon (XII) (new) | same | cols. 133, 241 | 72, 126 | Passing mentions: the sons of Zebedee, "sons of thunder". (In the speech on Philip, cols. 185–186, PDF 98, only a modern Latin note mentions "Herod, who killed James") |
 
 ### Short entries in Greek lists of the apostles
 
-All in Schermann, `prophetarumvita00schegoog.pdf`. Each entry is one to four lines: who James was, where he preached and how he died. Schermann prints variant readings below each text.
+All in Schermann, `prophetarumvita00schegoog.pdf`. Each entry is one to four lines: who James was, where he preached and how he died. Schermann prints variant readings below each text. All **transcribed**, with the variants, in [james-short-greek.md](james-short-greek.md) (nos. 1–14).
 
 | List | Printed | PDF | Notes |
 |---|---|---|---|
 | Pseudo-Epiphanius | 109 | 184 | Preached to the twelve tribes of the dispersion, killed by Herod, buried in Judea |
 | Pseudo-Dorotheus | 154 | 229 | |
-| On the baptism of the apostles (new) | 161 | 236 | Andrew and the sons of Zebedee baptised the other apostles |
+| On the baptism of the apostles (new) | 161–162 | 236–237 | Andrew baptised James and John; their mother Salome was a daughter of Joseph. In another version, printed in the notes, Peter baptised Andrew and the sons of Zebedee, and these the others |
 | Pseudo-Hippolytus | 165 | 240 | The scan has this page twice: also PDF 244 |
 | Anonymous Greek list | 171 | 250 | James and John, sons of Zebedee |
 | Pseudo-Symeon Logothetes (new) | 177 | 256 | "Ἰάκωβος ὁ τοῦ [Ἀλφαίου, θεολόγος]": Schermann brackets these words as an error. Killed with the sword by Herod, so the son of Zebedee is meant |
