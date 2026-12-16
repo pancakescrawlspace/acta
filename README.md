@@ -98,7 +98,7 @@ PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`.
 | Acta Andreae et Matthiae | 65 | 541 |
 | Acta Petri et Andreae | 117 | 593 |
 | Passio Bartholomaei | 128 | 604 |
-| Acta Ioannis (chs. 87–91, on John and James, transcribed in [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md)) | 151 | 627 |
+| Acta Ioannis (chs. 87–91, on John and James, transcribed in [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md); reading edition with vocabulary in [acts-of-john-87-91-greek.pdf](acts-of-john-87-91-greek.pdf)) | 151 | 627 |
 | Martyrium Matthaei | 217 | 693 |
 
 ### II.2: *Partis alterius volumen alterum*, ed. Bonnet, 1903 (PDF 742–1178)
