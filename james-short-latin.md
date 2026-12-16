@@ -57,7 +57,7 @@ Variants:
 
 "James gives laws to the Spains, John to Asia." "The other James has Jerusalem, Judas the Mesopotamians."
 
-No variants. Compare the Mozarabic hymn *O Dei Verbum*, which also pairs John in Asia with James in Spain (see [james-passages.md](james-passages.md)).
+No variants. Compare the Mozarabic hymn *O Dei Verbum*, which also pairs John in Asia with James in Spain (lines 24–25 in [mozarabic-james-latin.md](mozarabic-james-latin.md)).
 
 ### 3. Venantius Fortunatus, p. 215 (PDF 294)
 
