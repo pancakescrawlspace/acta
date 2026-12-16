@@ -38,7 +38,7 @@ There are several separate traditions. Unless noted otherwise, everything listed
 | **Latin** | Passion, from Spanish liturgical books | `historiadelasant01lpez.pdf` (López Ferreiro) | 392–401 | 396–405 |
 | **Latin** | Longer ending of the Passion, from the Codex Calixtinus | same | 402–405 | 406–409 |
 | **Latin** | Legends of the transfer of his body to Spain | same | 177–207 | 181–211 |
-| **Latin** | Transfer legends, with the letter of Pope Leo (p. 14) | `actasanctorumquo0033unse.pdf` (*Acta Sanctorum*) | 12–16 | 154–158 |
+| **Latin** | Transfer legends, with the letter of Pope Leo (p. 14) | `actasanctorumquo0033unse.pdf` (*Acta Sanctorum*) | 12–18 | 154–160 |
 | **Latin** | Miracles attributed to Pope Calixtus II | same | 47–58 | 189–200 |
 | **Latin** | Miracles at Pistoia | same | 59–68 | 201–210 |
 | **Coptic** | End of the Acts, in two versions, then the Martyrdom | `frammenticopti00guid.pdf` (Guidi) | 54–60 | 12–18 |

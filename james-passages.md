@@ -63,7 +63,7 @@ James defeats the magician Hermogenes and is beheaded together with Josias. Ther
 
 ### Transfer of James's body to Spain
 
-López Ferreiro's documents are all **transcribed** in [transfer-of-james-latin.md](transfer-of-james-latin.md). The pages of *Acta Sanctorum* are not.
+López Ferreiro's documents are all **transcribed** in [transfer-of-james-latin.md](transfer-of-james-latin.md). The texts quoted in *Acta Sanctorum* are **transcribed** in [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md).
 
 | Text | File | Printed | PDF | Notes |
 |---|---|---|---|---|
@@ -74,7 +74,8 @@ López Ferreiro's documents are all **transcribed** in [transfer-of-james-latin.
 | Johannes Beleth, *Rationale divinorum officiorum*, ch. 140 (new) | same | 204–205 | 208–209 | |
 | Account from a manuscript of Marchiennes (new) | same | 206–207 | 210–211 | López Ferreiro takes it from *Acta Sanctorum*, p. 12 |
 | Hymns on the transfer, 12th century (new) | same | 208–212 | 212–216 | Among them *Dum pater familias* |
-| *Acta Sanctorum*: the transfer, with the letter of Leo | `actasanctorumquo0033unse.pdf` | 12–16 | 154–158 | Within the editors' commentary |
+| *Acta Sanctorum*: the transfer, with the letter of Leo | `actasanctorumquo0033unse.pdf` | 12–15 | 154–157 | Texts quoted within the editor's commentary: the Marchiennes account, *Historia Compostellana*, the letter of Leo, short quotations on the burial place |
+| *Acta Sanctorum*: the discovery of the tomb, and its later history (new) | same | 15–18 | 157–160 | *Historia Compostellana*, charter of Alfonso II, Almanzor's raid in three accounts, John X, letter of Alfonso III |
 
 The pages between these documents are López Ferreiro's comments, in Spanish.
 
