@@ -1,6 +1,6 @@
 # Short Greek passages on James son of Zebedee
 
-Transcribed by Claude on 2026-12-16 from the scans and proofread once against the page images. No specialist has checked them.
+Transcribed by Claude on 2026-12-16 from the scans and proofread twice against the page images, the second time against enlarged images. No specialist has checked them.
 
 The short Greek passages listed in [james-passages.md](james-passages.md#greek): entries on James in Greek lists of the apostles, and passing mentions in other texts. The long texts have files of their own: [acts-of-james-greek.md](acts-of-james-greek.md), [nicetas-james-greek.md](nicetas-james-greek.md) and [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md).
 
@@ -27,7 +27,7 @@ Scripture: 3 Mt. 4, 21 · 4 Iacob. 1, 1 · 6 Act. 12, 1–2
 
 Variants:
 
-> 3 δὲ ⌊ bEFF¹ ὁ τοῦ] υἱὸς BC filius b ἀδελφὸς — εὐαγγελιστοῦ] ἁλιεῖς τὴν τέχνην BbC καὶ αὐτὸς ἐν τῇ ἐπιστολῇ αὐτοῦ φαίνεται κηρύξας D ἀδελφὸς — εὐαγγ. ⌊ EFF¹ 4 φυλαῖς + τοῦ Ἰσραὴλ D τῆς — ἐκήρυξε ⌊ D τῆς διασπορᾶς] ταῖς ἐν τῇ διασπορᾷ BCEFF¹ tribubus in dispersione constitutis b διασπορᾶς + πᾶσιν F¹ 5 τοῦ Χριστοῦ ⌊ E Χριστοῦ] κυρίου ἡμῶν Ἰησοῦ BbF¹ 6 ἀνῃρέθη δὲ μαχαίρᾳ ὑπ. Ἡρ. τετράρχ. τ. Ἰουδ. F¹ τῶν Ἰουδαίων] τοῦ καὶ Ἀγρίππα E τῶν Ἰουδαίων ⌊ E καὶ — Ἰουδαίᾳ] ὡς ἐν ταῖς πράξεσι τῶν ἀποστόλων εὑρίσκομεν D ἐκοιμήθη δὲ ἐν πόλει τῆς Μαρμαρικῆς EF
+> 3 δὲ ⌊ bEFF¹ ὁ τοῦ] υἱὸς BC filius b ἀδελφὸς — εὐαγγελιστοῦ] ἁλιεῖς τὴν τέχνην BbC καὶ αὐτὸς ἐν τῇ ἐπιστολῇ αὐτοῦ φαίνεται κηρύξας D ἀδελφὸς — εὐαγγ. ⌊ EFF¹ 4 φυλαῖς + τοῦ Ἰσραήλ D τῆς — ἐκήρυξε ⌊ D τῆς διασπορᾶς] ταῖς ἐν τῇ διασπορᾷ BCEFF¹ tribubus in dispersione constitutis b διασπορᾶς + πᾶσιν F¹ 5 τοῦ Χριστοῦ ⌊ E Χριστοῦ] κυρίου ἡμῶν Ἰησοῦ BbF¹ 6 ἀνῃρέθη δὲ μαχαίρᾳ ὑπ. Ἡρ. τετράρχ. τ. Ἰουδ. F¹ τῶν Ἰουδαίων] τοῦ καὶ Ἀγρίππα E τῶν Ἰουδαίων ⌊ E καὶ — Ἰουδαίᾳ] ὡς ἐν ταῖς πράξεσι τῶν ἀποστόλων εὑρίσκομεν D ἐκοιμήθη δὲ ἐν πόλει τῆς Μαρμαρικῆς EF
 
 Manuscripts (p. 107): A = Paris. 1115 anni 1276 fol. 233v. B = Vindob. theol. gr. 77 saec. XIII exeunt. fol. 259. b = Versio latina Musculi 1557. C = Vatic. Pii gr. 47 saec. XII fol. 151v. D = Baroc. 142 saec. XIV fol. 284. E = Textus inter Oecumenii Commentaria. F = Matrit. 105 saec. ignoti fol. 37. F¹ = Turic. (C 11) saec. XIV, textus Pseudosophronii.
 
@@ -58,7 +58,7 @@ As printed, τὰς δώδεκα φυλὰς has no verb of its own. The manuscr
 
 *De baptismate apostolorum et B. M. V.*, an answer to the question who baptised the apostles. Christ baptised only Peter, Peter baptised Andrew, Andrew baptised James and John, and "he" (οὗτος, John or Andrew) the others; in most of the sources it is "John and James" who baptise the others (see the variants). Then the family: Salome, wife of Zebedee and mother of James and John, was a daughter of Joseph, so John was a kinsman of Jesus.
 
-The text on p. 162 is smeared in the scan. The words were read from their shapes, the context and Schermann's notes, which are clear.
+The text on p. 162 is smeared in the scan. The words were read from their shapes, the context and Schermann's notes. The notes on that page are blotted too, though their words can be read; many of their accents do not show and are supplied in the usual form.
 
 p. 161:
 
@@ -301,7 +301,7 @@ The conventions are the same as there: the Greek as printed; bold numbers in squ
 
 ⟨D⟩ [...] Ἀλλ' ἴδωμεν, ὅθεν τὴν ἀρχὴν κινηθεὶς, καὶ δι' ἧς ἀναγόμενος καὶ προκόπτων ὁδοῦ, ταύτην ἐπήρθη τῆς τελειότητος τὴν περιωπήν. Ἄρτι γὰρ τοῦ μεγάλου καὶ ἀληθινοῦ φωτὸς, τοῖς ἐν σκότει καθημένοις ἀνίσχοντος· καὶ ἄνωθεν μὲν ἐξ οὐρανῶν τοῦ Πατρὸς τῆς δόξης ἀγαπητὸν Υἱὸν εἶναι τὸν βαπτιζόμενον ἐμβροντήσαντος· κάτωθεν δὲ τοῦ βαπτίζοντος, Ἀμνὸν εἶναι τοῦ Θεοῦ τοῦτον μαρτυρήσαντος· **[105]** ⟨A⟩ καὶ τοῦ Πνεύματος δὲ περιστερᾶς εἴδει κατιόντος, καὶ τὴν μαρτυρίαν ἀμφοῖν ἐπισφραγίζοντος, οἷά τις ἡλιακὴ πρὸς τοῖς ἄλλοις τοῦ Λόγου μύσταις, καὶ τοῖς υἱοῖς Ζεβεδαίου προσέπεσε μαρμαρυγή· καὶ καθάπερ τινὰ σπινθῆρα γνώσεως ἐλλαμφθέντες τοῦ μαρτυρουμένου, ἐπειδὴ μετ' ὀλίγον αὐτοὺς ὁ θεαρχικώτατος ἐκάλεσε παραστὰς, οὐδὲ βραχὺ γοῦν πρὸς τὴν κλῆσιν ἀνεβάλοντο· οὐ συνηθείας οἰκείων, οὐ φίλων, οὐχ ὁμηλίκων, οὔθ' ὅλως συγγενικῆς φιλίας, καὶ ἑταιρίας ἐπεσχέθησαν τοῖς δεσμοῖς· ἀλλὰ καὶ τὰ προσόντα πάντα, καὶ τὴν ἑστίαν τὴν πατρικήν· ναὶ δὴ καὶ αὐτὸν τὸν πατέρα μετὰ τοῦ πλοίου καὶ τῆς ἁλιευτικῆς ἀφέντες (ὢ τῆς πίστεως!) ἀκολουθοῦσι τῷ Ἰησοῦ· ἐν ἀληθινῇ καὶ γνησίᾳ καρδίας συμφυόμενοι στοργῇ.
 
-Καὶ ταῖς μὲν ἀκτῖσι τῶν λόγων τῆς χάριτος τῶν ⟨B⟩ ἐκ τοῦ θεαρχικοῦ στόματος ἐξαλλομένων, περιλαμπόμενοί τε τὸν νοῦν, καὶ εἰς καινὸν ἄνθρωπον καὶ θεοειδῆ μεταμορφούμενοι· τοῖς τῶν ἔργων δὲ θαυμασίοις τὴν πίστιν κραταιούμενοι, καὶ ἡμέραν ἐξ ἡμέρας τὸν τῆς ἀγάπης ἀναζωπυροῦντες πυρσόν· καὶ καθάπερ τὰ τῶν φυτῶν εὐγενέστερα ἢ εὐθαλέστερα, γῆς τε πίονος καὶ καλῆς λαχόντα τῆς ὑποκειμένης· ἱκανῶς δὲ καὶ τῆς παρὰ τῶν φυτοκόμων ἀξιούμενα κομιδῆς· θᾶττόν τε πρὸς ὕψος ἀναδίδοται, καὶ βαθείας καθιέντα ῥίζας, ἁδρύνεταί τε κατὰ τάχος, καὶ πολὺν, ὡς εἰκὸς, ἀποδίδωσι τὸν καρπόν· οὕτως οἱ τοῦ Λόγου δοκιμώτατοι μαθηταὶ, καλῆς ὅτι μάλιστα καὶ ἀγαθῆς ὄντες διανοίας, οἷς μὲν τῶν ἱερῶν τῆς σοφίας ὀργίων κατηξίωντο, τὴν καρδίαν ⟨C⟩ βαθυνόμενοι· οἷς δὲ τῶν ἔργων Χριστοῦ τὴν μεγαλοπρέπειαν κατεθεῶντο, πρὸς οὐράνιον ὕψος πίστεως τὸν νοῦν ἀνατεινόμενοι, εὐγενῆ καὶ ὥριμον τὸν τῆς ἀγάπης ἀπεδίδουν καρπόν.
+⟨B⟩ Καὶ ταῖς μὲν ἀκτῖσι τῶν λόγων τῆς χάριτος τῶν ἐκ τοῦ θεαρχικοῦ στόματος ἐξαλλομένων, περιλαμπόμενοί τε τὸν νοῦν, καὶ εἰς καινὸν ἄνθρωπον καὶ θεοειδῆ μεταμορφούμενοι· τοῖς τῶν ἔργων δὲ θαυμασίοις τὴν πίστιν κραταιούμενοι, καὶ ἡμέραν ἐξ ἡμέρας τὸν τῆς ἀγάπης ἀναζωπυροῦντες πυρσόν· καὶ καθάπερ τὰ τῶν φυτῶν εὐγενέστερα ἢ εὐθαλέστερα, γῆς τε πίονος καὶ καλῆς λαχόντα τῆς ὑποκειμένης· ἱκανῶς δὲ καὶ τῆς παρὰ τῶν φυτοκόμων ἀξιούμενα κομιδῆς· θᾶττόν τε πρὸς ὕψος ἀναδίδοται, καὶ βαθείας καθιέντα ῥίζας, ἁδρύνεταί τε κατὰ τάχος, καὶ πολὺν, ὡς εἰκὸς, ἀποδίδωσι τὸν καρπόν· οὕτως οἱ τοῦ Λόγου δοκιμώτατοι μαθηταὶ, καλῆς ὅτι μάλιστα καὶ ἀγαθῆς ὄντες διανοίας, οἷς μὲν τῶν ἱερῶν τῆς σοφίας ὀργίων κατηξίωντο, τὴν καρδίαν ⟨C⟩ βαθυνόμενοι· οἷς δὲ τῶν ἔργων Χριστοῦ τὴν μεγαλοπρέπειαν κατεθεῶντο, πρὸς οὐράνιον ὕψος πίστεως τὸν νοῦν ἀνατεινόμενοι, εὐγενῆ καὶ ὥριμον τὸν τῆς ἀγάπης ἀπεδίδουν καρπόν.
 
 Ὅθεν αὐτοῖς περὶ τὰ ἥττω φανεῖσι πιστοῖς, καὶ περὶ τὰ μείζω λογισθῆναι πιστοῖς· καὶ τῶν ἔργων Ἰησοῦ τὴν λαμπρότητα πίστεως ὑποσχόντες τελειότητι, καὶ τῆς ὑπερουσίου θεότητος, ὡς ἐφικτὸν ἀνθρωπίνῃ κατηξιοῦντο φύσει. Καὶ γὰρ οὐ τοῖς πολλοῖς ἑαυτὸν ἐνεπίστευεν ὁ ὑπερούσιος, σαφῶς ἑκάστου τὰ κρύφια τῆς καρδίας καταθεωρῶν· οὐδὲ πᾶσιν ἐξαπίνης τοῖς μαθηταῖς· ἀλλ' οὓς ἀξιωτέρους ᾔδει, καὶ μᾶλλον τῶν ἄλλων πιστοτέρους παραλαβών· καὶ τῷ Θαβωρίῳ προσαναγαγὼν, τὴν αὐτοῦ ⟨D⟩ δόξαν ἠρέμα μεταμορφούμενος ὑπέδειξεν.
 
@@ -319,7 +319,7 @@ The speech goes on with John alone, who lay at Jesus' breast at the Last Supper.
 
 **Speech on Simon (Oratio XII), col. 241C–D (PDF 126).** As Simon was called Peter for the firmness of his faith, and the sons of Zebedee "sons of thunder" for their mighty voice, so this Simon was called the Zealot for his zeal.
 
-**[241]** ⟨C⟩ [...] Ὡς γὰρ τῷ Σίμωνι μὲν ἡ τοῦ Πέτρου προστέθειται προσηγορία, διὰ τὸ τῆς πίστεως ἑδραῖον καὶ ἀκλινές· τοῖς υἱοῖς δὲ Ζεβεδαίου βροντῆς ἀκοῦσαι διὰ τὸ μεγαλόφωνον υἱοῖς· ⟨D⟩ οὕτω καὶ σοὶ ἡ τοῦ Ζηλωτοῦ ἐπωνυμία διὰ τὴν τοῦ θείου ζήλου περιουσίαν προσετέθη.
+**[241]** ⟨C⟩ [...] Ὡς γὰρ τῷ Σίμωνι μὲν ἡ τοῦ Πέτρου προστέθειται προσηγορία, διὰ τὸ τῆς πίστεως ἑδραῖον καὶ ἀκλινές· τοῖς υἱοῖς δὲ Ζε⟨D⟩βεδαίου βροντῆς ἀκοῦσαι διὰ τὸ μεγαλόφωνον υἱοῖς· οὕτω καὶ σοὶ ἡ τοῦ Ζηλωτοῦ ἐπωνυμία διὰ τὴν τοῦ θείου ζήλου περιουσίαν προσετέθη.
 
 In the speech on Philip (Oratio IX, cols. 185–186, PDF 98) James is named only in a modern Latin note at the foot of the page: "Herodes junior, qui Jacobum occidit gladio". Nicetas's Greek on that page does not mention James.
 
