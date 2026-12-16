@@ -4,6 +4,8 @@ Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofr
 
 **Printing transcribed:** *Acta Sanctorum*, July, vol. VI (Palmé reprint), the commentary on James, § IV, *Translatio sacri corporis in Hispaniam* (pp. 12–15), and § V, *Revelatio et præsentia corporis S. Jacobi in Hispania* (pp. 15–18; its last lines are on p. 19). Here `scans/actasanctorumquo0033unse.pdf`, PDF 154–160 (PDF page = printed page + 142).
 
+**Scan pages:** [source-pages/transfer-acta-sanctorum-latin-scans.pdf](source-pages/transfer-acta-sanctorum-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 The editor, who signs "G. C.", wants to show against the French historian Tillemont that James's body really came to Galicia and was found there. To do so he quotes older texts. Those are transcribed here; his own argument is only summed up.
 
 - The Latin is given as printed, with its spelling and punctuation. Words divided at the end of a line are joined. Numbers such as **32** are the paragraphs of the commentary, and bold numbers in square brackets the pages.

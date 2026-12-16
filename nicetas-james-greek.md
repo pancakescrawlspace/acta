@@ -6,6 +6,8 @@ Transcribed by Claude on 2026-12-16 from the scan and proofread twice against th
 
 **Printing transcribed:** J.-P. Migne, *Patrologia Graeca* 105 (Paris, 1862), cols. 80–100 (the Greek is in cols. 80, 81, 84, 85, 88, 89, 92, 93, 96, 97 and 100; the others hold the Latin); here `scans/patrologia-graeca-105.pdf`, PDF pages 45–55. Migne prints a Latin translation beside the Greek, and long Latin notes below; neither is transcribed here.
 
+**Scan pages:** [source-pages/nicetas-james-greek-scans.pdf](source-pages/nicetas-james-greek-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 **Reading edition:** [nicetas-james-greek.pdf](nicetas-james-greek.pdf), the text with vocabulary and notes beside each passage, and with the five misprints corrected (Typst source: [nicetas-james-greek.typ](nicetas-james-greek.typ)).
 
 - The Greek is given as printed, including its accents and punctuation (· for the raised point).

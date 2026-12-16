@@ -1,6 +1,6 @@
 # Acta apostolorum apocrypha: scanned editions
 
-The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md). One enhanced extract is in the repository: the Greek Acts of James, in [enhanced/](enhanced/Grec_1534_fols_155v-158v_enhanced.pdf).
+The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md). The pages from which the texts on James were transcribed are in the repository, one PDF per transcription, in [source-pages/](#source-pages).
 
 Five are scans of the two main editions (Greek and Latin texts, with Latin introductions and notes):
 
@@ -56,10 +56,37 @@ Only the pages on James were checked in these thirteen files. What each one cont
 
 Two short PDFs, made here, hold only the pages with the Acts of James (fols. 155v–158v) from the Gallica manuscript:
 
-- [`enhanced/Grec_1534_fols_155v-158v_enhanced.pdf`](enhanced/Grec_1534_fols_155v-158v_enhanced.pdf): 7 pages, one per manuscript page, with the background evened out and the contrast raised. Made from Gallica's full-size images, which are over six times larger each way than those in the PDF (links in [SOURCES.md](SOURCES.md)). Each page is labelled with its folio and the matching passages of the reading edition.
+- [`source-pages/acts-of-james-greek-scans.pdf`](source-pages/acts-of-james-greek-scans.pdf): 7 pages, one per manuscript page, with the background evened out and the contrast raised. Made from Gallica's full-size images, which are over six times larger each way than those in the PDF (links in [SOURCES.md](SOURCES.md)). Each page is labelled with its folio and the matching passages of the reading edition.
 - `scans/Grec_1534_fols_155v-158v_original.pdf`: the 4 original PDF pages (174–177), unchanged.
 
 Archive.org has another scan of *Acta Sanctorum* July VI (`actasanctorum33unse`), but it lacks pp. 16–17 of the James section.
+
+## Source pages
+
+The folder `source-pages/` holds, for each transcription, the scan pages it was made from: one PDF per transcription, named after it, with one scan page per A4 page. Each page is labelled with the book and printed page (or the folio of the manuscript), the number or section of the transcription it belongs to, and the source file and PDF page. Pages that a transcription only cites, such as editors' notes and an index, are included too.
+
+| PDF | Pages | Scans |
+|---|---|---|
+| [acts-of-james-greek-scans.pdf](source-pages/acts-of-james-greek-scans.pdf) | 7 | Paris, BnF, grec 1534, fols. 155v–158v (Gallica) |
+| [passion-of-james-latin-scans.pdf](source-pages/passion-of-james-latin-scans.pdf) | 9 | Mombritius; López Ferreiro |
+| [nicetas-james-greek-scans.pdf](source-pages/nicetas-james-greek-scans.pdf) | 11 | Migne |
+| [acts-of-john-87-91-greek-scans.pdf](source-pages/acts-of-john-87-91-greek-scans.pdf) | 4 | Lipsius–Bonnet II.1 |
+| [james-short-greek-scans.pdf](source-pages/james-short-greek-scans.pdf) | 25 | Schermann; Migne; Lipsius–Bonnet II.1 and II.2; Tischendorf |
+| [transfer-of-james-latin-scans.pdf](source-pages/transfer-of-james-latin-scans.pdf) | 33 | López Ferreiro |
+| [transfer-acta-sanctorum-latin-scans.pdf](source-pages/transfer-acta-sanctorum-latin-scans.pdf) | 7 | *Acta Sanctorum* |
+| [pillar-legend-latin-scans.pdf](source-pages/pillar-legend-latin-scans.pdf) | 4 | *Acta Sanctorum* |
+| [james-short-latin-scans.pdf](source-pages/james-short-latin-scans.pdf) | 7 | Schermann |
+| [mozarabic-james-latin-scans.pdf](source-pages/mozarabic-james-latin-scans.pdf) | 9 | *Acta Sanctorum*; López Ferreiro |
+| [james-passing-mentions-latin-scans.pdf](source-pages/james-passing-mentions-latin-scans.pdf) | 33 | Lipsius–Bonnet I; Fabricius; Mombritius |
+
+How the pages were treated (the footer of each page says which applies):
+
+- **The manuscript:** background evened out and contrast raised, from Gallica's full-size images (see above).
+- **Black-and-white scans** (Schermann, Migne, Tischendorf, Fabricius; 600 dpi): the page images are included unchanged.
+- **Colour scans** (Mombritius, López Ferreiro, *Acta Sanctorum*, Lipsius–Bonnet): these PDFs keep the letters in a sharp black-and-white layer (300–500 dpi) over a blurred, tinted layer for the paper. Only the letter layer is kept, black on white, so the letters themselves are untouched. The paper layer was checked for letters missing from the letter layer (none were found, also in the fold of the book), and none of these pages has coloured print.
+- The three versions of the letter of Leo III that López Ferreiro prints sideways across pp. 179–182 are turned to read across, on landscape pages.
+
+[source-pages/build.py](source-pages/build.py) makes all of them except the manuscript PDF from the files in `scans/`, whose pages it lists. It needs Python 3 with NumPy and Pillow, qpdf, poppler's `pdfimages`, ImageMagick 7 and Typst with the font Libertinus Serif. The first run takes about four minutes; it keeps the cleaned pages in `scans/source-pages-build/`, so later runs take seconds. The script for the manuscript PDF was not kept.
 
 ## Contents of Lipsius–Bonnet
 

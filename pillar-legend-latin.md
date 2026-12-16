@@ -6,6 +6,8 @@ The story that Mary, while still living in Jerusalem, appeared to James at Sarag
 
 **Printing transcribed:** *Acta Sanctorum*, July, vol. VI (Palmé reprint), 25 July, pp. 115–116, §§ 559–564, in the treatise on James signed "G. C." (Guilielmus Cuperus); here `scans/actasanctorumquo0033unse.pdf`, PDF 257–258 (PDF page = printed page + 142). The short texts in the second part are from pp. 117 and 124 (PDF 259 and 266).
 
+**Scan pages:** [source-pages/pillar-legend-latin-scans.pdf](source-pages/pillar-legend-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 - Cuperus's own words are in *italics*, as in the printing; the text of the manuscript is in roman.
 - Page breaks are marked **[116]**; words divided at a line end are joined. The numbers 559–564 are the paragraph numbers of the printing.
 - Spelling and punctuation are those of the printing (*æ*, *œ*, *j*, *seculum*, *Euangelium*).

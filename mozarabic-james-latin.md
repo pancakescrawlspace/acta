@@ -9,6 +9,8 @@ The hymns, prayers and Mass for the feast of James son of Zebedee in the old Spa
 - *Acta Sanctorum*, July, vol. VI (Palmé reprint), in the treatise on the old Spanish liturgy by Joannes Pinius at the front of the volume, pp. 76 and 99–102; here `scans/actasanctorumquo0033unse.pdf`, PDF 96 and 119–122. The treatise has page numbers of its own (PDF page = treatise page + 20). Pinius takes the office and the Mass from the editions of Robles and Cardinal Aguirre, and leaves out much that is the same in every Mass.
 - Antonio López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela*, vol. I (Santiago, 1898), pp. 407–410, for a second printing of the Vespers hymn; here `scans/historiadelasant01lpez.pdf`, PDF 411–414.
 
+**Scan pages:** [source-pages/mozarabic-james-latin-scans.pdf](source-pages/mozarabic-james-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 Conventions:
 
 - Page breaks are marked **[100]**; words divided at a line end are joined. The numbers 491–501 are the paragraph numbers of the printing.

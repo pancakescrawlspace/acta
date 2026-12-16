@@ -15,6 +15,8 @@ James is not named again in the rest of the speech.
 
 **Printing transcribed:** Maximilian Bonnet, *Acta apostolorum apocrypha* II.1 (Leipzig, 1898), p. 193, ll. 23–27, pp. 194–195, and p. 196, ll. 1–10; here `scans/bub_gb_G4ydpWeFpdEC.pdf`, PDF pages 669–672.
 
+**Scan pages:** [source-pages/acts-of-john-87-91-greek-scans.pdf](source-pages/acts-of-john-87-91-greek-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 **Manuscript:** for chs. 87–105 Bonnet had one manuscript, which he calls C: Vienna, hist. gr. 63, written in 1324 (preface, p. XXX). M. R. James first published this part of it in 1897 (*Apocrypha anecdota* II, Texts and Studies V.1, Cambridge), from a copy made by J. Armitage Robinson; Bonnet later copied the manuscript himself. He calls it *liber corruptissimus*, "a very corrupt book" (p. XXXI). He prints its text with its mistakes, and puts the corrections, his own and James's, in the notes below the text. The Greek below therefore contains many forms that are wrong in classical Greek: the notes and the [table of corrections](#corrections-that-bonnet-or-james-consider-right) say how to read them.
 
 - The Greek is given as printed, including its accents and punctuation (· for the raised point).

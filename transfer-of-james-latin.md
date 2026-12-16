@@ -4,6 +4,8 @@ Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofr
 
 **Printing transcribed:** Antonio López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela*, vol. I (Santiago, 1898), chapter IV, "Documentos referentes á la Traslación de Santiago", which begins on p. 175; the documents are on pp. 179–212. Here `scans/historiadelasant01lpez.pdf`, PDF page = printed page + 4. His Spanish commentary between the documents is not transcribed; what it says about each text is summed up in English.
 
+**Scan pages:** [source-pages/transfer-of-james-latin-scans.pdf](source-pages/transfer-of-james-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 - The Latin is given as printed, with López Ferreiro's spelling, capitals and punctuation. In some texts he keeps the medieval spelling (*e* for *ae*, names without capitals), in others he modernises it.
 - Words divided at the end of a line are joined. Bold numbers in square brackets are the pages of the printing.
 - Notes of the printing are given after each text. Errors of the printing are kept in the text and listed there too.

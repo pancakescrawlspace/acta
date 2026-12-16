@@ -1,0 +1,274 @@
+"""Build source-pages/NAME-scans.pdf for each transcription NAME.md: the scan pages it was made from.
+
+- Black-and-white scans (Schermann, Migne, Tischendorf, Fabricius): each page image is
+  embedded unchanged (qpdf extracts the page, Typst places it).
+- Layered colour scans (Mombritius, López Ferreiro, Acta Sanctorum, Lipsius-Bonnet): the
+  letters are in a sharp 1-bit layer over a blurred, tinted layer for the paper. Only the
+  letter layer is kept, black on white, so no letter is redrawn or altered. For each such
+  page the script prints how much of the ink is coloured, to show that no red print is
+  turned black (the few tenths of a percent seen so far are rules and scan edges).
+- Pages printed sideways (SIDEWAYS) are turned a quarter turn, on a landscape sheet.
+- source-pages/acts-of-james-greek-scans.pdf (the Gallica manuscript) is not made here: it
+  was made from Gallica's full-size images with a script that was not kept.
+
+Needs Python 3 with NumPy and Pillow (with JPEG 2000 support), qpdf, poppler's pdfimages,
+ImageMagick 7 (set MAGICK to its path if it is neither the MacPorts one nor on PATH), and
+Typst with the font Libertinus Serif. The scans must be in scans/ (see SOURCES.md).
+
+Usage:  python3 -u source-pages/build.py [NAME ...]      (default: all)
+
+The first run takes about four minutes and prints one line per cleaned page. Cleaned pages
+are cached in scans/source-pages-build/ (git-ignored with scans/), so later runs take seconds.
+"""
+import os, shutil, subprocess, sys
+import numpy as np
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+
+MACPORTS_MAGICK = '/opt/local/lib/ImageMagick7/bin/magick'
+MAGICK = (os.environ.get('MAGICK') or (MACPORTS_MAGICK if os.path.exists(MACPORTS_MAGICK) else None)
+          or shutil.which('magick'))
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = REPO + '/source-pages'
+WORK = REPO + '/scans/source-pages-build'
+
+LAYERED = {'momb', 'lopez', 'as', 'bonnet'}
+# pages printed sideways: shown turned a quarter turn clockwise, on a landscape sheet
+SIDEWAYS = {('lopez', p) for p in range(183, 187)}
+
+# key: (file in scans/, archive.org item, short title in Typst markup)
+SRC = {
+    'momb': ('sanctuariumseuvi02momb.pdf', 'sanctuariumseuvi02momb', 'Mombritius, _Sanctuarium_ II (Paris, 1910)'),
+    'lopez': ('historiadelasant01lpez.pdf', 'historiadelasant01lpez', 'López Ferreiro, _Historia de la Santa A. M. Iglesia de Santiago_ I (1898)'),
+    'migne': ('patrologia-graeca-105.pdf', 'patrologia-graeca_202105', 'Migne, _Patrologia Graeca_ 105 (1862)'),
+    'bonnet': ('bub_gb_G4ydpWeFpdEC.pdf', 'bub_gb_G4ydpWeFpdEC', 'Lipsius–Bonnet, _Acta apostolorum apocrypha_'),
+    'sch': ('prophetarumvita00schegoog.pdf', 'prophetarumvita00schegoog', 'Schermann, _Prophetarum vitae fabulosae_ (1907)'),
+    'tisch': ('actaapostolorum00tiscgoog.pdf', 'actaapostolorum00tiscgoog', 'Tischendorf, _Acta apostolorum apocrypha_ (1851)'),
+    'as': ('actasanctorumquo0033unse.pdf', 'actasanctorumquo0033unse', '_Acta Sanctorum_, July VI (Palmé reprint)'),
+    'fab': ('Codex_Apocryphus_Novi_Testamenti-2.pdf', 'CodexApocryphusNoviTestamenti1.2', 'Fabricius, _Codex apocryphus Novi Testamenti_ (1703)'),
+}
+
+def migne(pdf, note):
+    c = 2 * (pdf - 45) + 79
+    return ('migne', pdf, f'cols. {c}–{c + 1}', note)
+
+def run(n0, n1, src, off, note, prefix='p. '):
+    return [(src, p, f'{prefix}{p - off}', note) for p in range(n0, n1 + 1)]
+
+M = 'Greek in the right column'
+L = 'Greek in the left column'
+DOCS = {
+    'passion-of-james-latin': ('Latin Passion of James', run(47, 50, 'momb', 10, 'Passion of James, pp. 37–40') + [
+        ('momb', 674, 'p. 664', "The 1910 editors' notes on the Passion"),
+    ] + run(406, 409, 'lopez', 4, 'Longer ending from the Codex Calixtinus')),
+    'nicetas-james-greek': ('Nicetas of Paphlagonia, speech on James',
+        [migne(p, 'Speech on James: ' + (M if p % 2 else L)) for p in range(45, 56)]),
+    'acts-of-john-87-91-greek': ('Acts of John 87–91', [
+        ('bonnet', 669, 'II.1 (1898), p. 193', 'Acts of John 87–91: begins below the three stars'),
+    ] + run(670, 672, 'bonnet', 476, 'Acts of John 87–91', 'II.1 (1898), p. ')),
+    'james-short-greek': ('Short Greek passages on James', [
+        ('sch', 184, 'p. 109', 'No. 1, Pseudo-Epiphanius'),
+        ('sch', 229, 'p. 154', 'No. 2, Pseudo-Dorotheus'),
+        ('sch', 236, 'p. 161', 'No. 3, on the baptism of the apostles'),
+        ('sch', 237, 'p. 162', 'No. 3, on the baptism of the apostles'),
+        ('sch', 240, 'p. 165', 'No. 4, Pseudo-Hippolytus'),
+        ('sch', 250, 'p. 171', 'No. 5, anonymous Greek list'),
+        ('sch', 256, 'p. 177', 'No. 6, Pseudo-Symeon Logothetes'),
+        ('sch', 264, 'p. 185', 'No. 7, Menologium of Basil'),
+        ('sch', 265, 'p. 186', 'No. 8, Greek synaxaria, longer form'),
+        ('sch', 272, 'p. 193', 'No. 9, the women who served Christ and the apostles'),
+        ('sch', 274, 'p. 195', 'No. 10, Greek synaxaria, abbreviated form'),
+        ('sch', 277, 'p. 198', 'No. 11, mixed text'),
+        ('sch', 280, 'p. 201', 'No. 12, mixed text'),
+        ('sch', 282, 'p. 203', 'No. 13, on the parents of the apostles'),
+        ('sch', 284, 'p. 205', 'No. 14, verses of John of Euchaita'),
+        migne(57, 'No. 15, speech on John: ' + M),
+        migne(58, 'No. 15, speech on John: ' + L),
+        migne(72, 'No. 16, speech on Thomas: ' + L),
+        migne(98, 'No. 16: Latin note on the speech on Philip, at the foot'),
+        migne(126, 'No. 16, speech on Simon: ' + L),
+        ('bonnet', 522, 'II.1 (1898), p. 46', 'No. 17, Martyrdom of Andrew'),
+        ('bonnet', 523, 'II.1 (1898), p. 47', 'No. 17, Martyrdom of Andrew'),
+        ('bonnet', 882, 'II.2 (1903), p. 99', 'No. 18, Acts of Thomas'),
+        ('bonnet', 883, 'II.2 (1903), p. 100', 'No. 18, Acts of Thomas'),
+        ('tisch', 279, 'p. 190', "No. 18: Tischendorf's earlier edition"),
+    ]),
+    'transfer-of-james-latin': ('The transfer of James\'s body to Spain: Latin documents',
+        run(183, 186, 'lopez', 4, 'No. 1, letter attributed to Pope Leo III') + [
+        ('lopez', 187, 'p. 183', 'No. 1d, further quotations'),
+        ('lopez', 188, 'p. 184', 'No. 2a, Alfonso III to the clergy of Tours'),
+        ('lopez', 189, 'p. 185', 'No. 2a, Alfonso III to the clergy of Tours'),
+        ('lopez', 190, 'p. 186', 'No. 2b, charter of Sisnando I; no. 3a begins'),
+    ] + run(191, 194, 'lopez', 4, 'No. 3a, Codex Calixtinus, book III, ch. I') + [
+        ('lopez', 195, 'p. 191', 'No. 3b, from the prologue to book III'),
+    ] + run(196, 206, 'lopez', 4, 'No. 4, commentary by a monk of Fleury')
+      + run(208, 209, 'lopez', 4, 'No. 5, Johannes Beleth')
+      + run(210, 211, 'lopez', 4, 'No. 6, manuscript of Marchiennes') + [
+        ('lopez', 212, 'p. 208', 'No. 7a, hymn on the transfer'),
+        ('lopez', 213, 'p. 209', 'Nos. 7a–7b, hymns'),
+        ('lopez', 214, 'p. 210', 'Nos. 7b–7c, hymns'),
+        ('lopez', 215, 'p. 211', 'Nos. 7c–7d, hymns'),
+        ('lopez', 216, 'p. 212', 'No. 7d, hymn'),
+    ]),
+    'transfer-acta-sanctorum-latin': ("James's body and tomb in Spain: texts from the Acta Sanctorum", [
+        ('as', 154, 'p. 12', 'No. 1, manuscript of Marchiennes'),
+        ('as', 155, 'p. 13', 'Nos. 1–2'),
+        ('as', 156, 'p. 14', 'Nos. 3 and 9'),
+        ('as', 157, 'p. 15', 'No. 9'),
+        ('as', 158, 'p. 16', 'No. 4'),
+        ('as', 159, 'p. 17', 'Nos. 5–6'),
+        ('as', 160, 'p. 18', 'Nos. 6–8'),
+    ]),
+    'pillar-legend-latin': ('The legend of Our Lady of the Pillar', [
+        ('as', 257, 'p. 115', 'The legend, §§ 559–564'),
+        ('as', 258, 'p. 116', 'The legend, §§ 559–564'),
+        ('as', 259, 'p. 117', 'Short texts quoted in the commentary, §§ 571–574'),
+        ('as', 266, 'p. 124', 'Short texts quoted in the commentary, §§ 617–620'),
+    ]),
+    'james-short-latin': ('Short Latin passages on James', [
+        ('sch', 287, 'p. 208', 'No. 1, _Breviarium apostolorum_'),
+        ('sch', 291, 'p. 212', 'No. 4, feast days and places of the apostles'),
+        ('sch', 292, 'p. 213', 'No. 5, anonymous list'),
+        ('sch', 293, 'p. 214', 'No. 6, where the bodies of the apostles rest'),
+        ('sch', 294, 'p. 215', 'Nos. 2–3, memory verses and Venantius Fortunatus'),
+        ('sch', 295, 'p. 216', 'No. 7, where each apostle lies'),
+        ('sch', 297, 'p. 218', 'No. 8, Syriac list in Latin translation'),
+    ]),
+    'mozarabic-james-latin': ('The old Spanish (Mozarabic) liturgy of St James', [
+        ('as', 96, "Pinius's treatise, p. 76", 'No. 2, hymn of Lauds'),
+        ('as', 119, "Pinius's treatise, p. 99", 'Nos. 1 and 3, Vespers'),
+        ('as', 120, "Pinius's treatise, p. 100", 'Nos. 1, 3 and 4, Vespers and Mass'),
+        ('as', 121, "Pinius's treatise, p. 101", 'No. 4, Mass of St James'),
+        ('as', 122, "Pinius's treatise, p. 102", 'No. 4: note a'),
+    ] + run(411, 413, 'lopez', 4, 'No. 1: the other printing of the Vespers hymn') + [
+        ('lopez', 414, 'p. 410', 'No. 1: end of the footnote on the hymn'),
+    ]),
+    'james-passing-mentions-latin': ('Passing mentions of James in Latin texts', [
+        ('bonnet', 185, 'I (1891), p. 67', 'No. 1, Acts of Peter, ch. 20'),
+        ('fab', 414, 'vol. I, p. 346', 'No. 2, Gospel of the Ebionites'),
+        ('fab', 415, 'vol. I, p. 346\\*', 'No. 2, Gospel of the Ebionites'),
+        ('fab', 516, 'vol. II, p. 403', 'No. 3, Pseudo-Abdias, Book I'),
+        ('momb', 720, 'p. 710', "Nos. 3 and 8: the 1910 editors' notes"),
+        ('fab', 644, 'vol. II, p. 531', 'No. 4, Pseudo-Abdias, Book V'),
+        ('fab', 645, 'vol. II, p. 532', 'No. 4, Pseudo-Abdias, Book V'),
+        ('momb', 71, 'p. 61', 'No. 5, Life of John'),
+        ('momb', 678, 'p. 668', "No. 5: the 1910 editors' note"),
+        ('momb', 244, 'p. 234', 'No. 6, Life of Martha'),
+        ('momb', 802, 'p. 792', "No. 6: the book's index"),
+        ('momb', 279, 'p. 269', 'No. 7, sermon on Matthias'),
+        ('momb', 283, 'p. 273', 'No. 7, sermon on Matthias'),
+        ('momb', 709, 'p. 699', "No. 7: the 1910 editors' notes"),
+        ('momb', 710, 'p. 700', "No. 7: the 1910 editors' notes"),
+        ('momb', 369, 'p. 359', 'No. 8, Acts and Passions of Peter and Paul'),
+        ('fab', 522, 'vol. II, p. 409', 'No. 8: the same passage in Pseudo-Abdias'),
+        ('momb', 418, 'p. 408', 'No. 9, St Peter in Chains'),
+        ('momb', 726, 'p. 716', "No. 9: the 1910 editors' note"),
+        ('momb', 519, 'p. 509', 'No. 10, Life of Sylvester'),
+        ('fab', 45, 'vol. I, p. 26', "No. 11, James's family"),
+        ('fab', 51, 'vol. I, p. 32', "No. 11, James's family"),
+        ('fab', 128, 'vol. I, p. 109', "No. 11, James's family"),
+        ('fab', 129, 'vol. I, p. 110', "No. 11, James's family"),
+        ('fab', 144, 'vol. I, p. 125', 'No. 12, the persecution under Herod'),
+        ('fab', 896, 'vol. II, p. 783', 'No. 13, the "book of the condemned"'),
+        ('fab', 425, 'vol. I, p. 351\\*', 'No. 14, a "Gospel of James the Greater"'),
+        ('fab', 426, 'vol. I, p. 352\\*', 'No. 14, a "Gospel of James the Greater"'),
+    ] + run(1076, 1079, 'fab', 115, 'No. 15, an Apocalypse with a commentary by Caecilius', 'vol. II, p. ') + [
+        ('fab', 1084, 'vol. II, p. 965', 'No. 15, an Apocalypse with a commentary by Caecilius'),
+    ]),
+}
+
+TYP_HEAD = '''#set document(title: "{title}: the scan pages transcribed")
+#set page(paper: "a4", margin: (x: 8mm, top: 14mm, bottom: 13mm), header-ascent: 3mm, footer-descent: 3mm)
+#set text(font: "Libertinus Serif", size: 9pt, fill: luma(35%))
+#let pg(file, n, left, right, foot) = page(
+  header: [#text(size: 11pt, fill: black, left) #h(1fr) #right],
+  footer: [#foot],
+  align(center + horizon, image(file, page: n, width: 100%, height: 100%, fit: "contain")),
+)
+#let pgr(file, n, left, right, foot) = page(
+  flipped: true,
+  header: [#text(size: 11pt, fill: black, left) #h(1fr) #right],
+  footer: [#foot],
+  layout(size => align(center + horizon, rotate(90deg, reflow: true,
+    image(file, page: n, width: size.height, height: size.width, fit: "contain")))),
+)
+'''
+
+def text_layer(src, p):
+    """One-page PDF with the page's text layer, black on white (Group 4). Cached."""
+    out = f'{WORK}/clean/{src}-{p}.pdf'
+    if os.path.exists(out):
+        return out
+    os.makedirs(f'{WORK}/clean', exist_ok=True)
+    pdf = f'{REPO}/scans/{SRC[src][0]}'
+    rows = [l.split() for l in subprocess.run(['pdfimages', '-list', '-f', str(p), '-l', str(p), pdf],
+            capture_output=True, text=True, check=True).stdout.splitlines()[2:]]
+    sm = [r for r in rows if r[2] == 'smask']
+    assert len(sm) == 1 and len(rows) == 3, (src, p, rows)
+    i, ppi = int(sm[0][1]), sm[0][12]
+    tmp = f'{WORK}/clean/tmp'
+    subprocess.run(['pdfimages', '-jp2', '-png', '-f', str(p), '-l', str(p), pdf, tmp], check=True)
+    mask = np.asarray(Image.open(f'{tmp}-{i:03d}.png').convert('L')) > 127
+    fgf = f'{tmp}-{i - 1:03d}.jp2'
+    fg = np.asarray(Image.open(fgf if os.path.exists(fgf) else f'{tmp}-{i - 1:03d}.png').convert('RGB')).astype(int)
+    if fg.shape[:2] == mask.shape:              # is the ink anything but dark grey? (red print, say)
+        ink = fg[mask]
+        chroma = ink.max(1) - ink.min(1)
+        print(f'   {src} PDF {p}: ink mean {ink.mean():.0f}, coloured ink {100 * (chroma > 60).mean():.2f}%, '
+              f'mask {100 * mask.mean():.1f}%', flush=True)
+    Image.fromarray(~mask).save(f'{tmp}-bw.png')
+    subprocess.run([MAGICK, f'{tmp}-bw.png', '-type', 'bilevel', '-density', ppi, '-units', 'PixelsPerInch',
+                    '-compress', 'Group4', out], check=True)
+    for f in os.listdir(f'{WORK}/clean'):
+        if f.startswith('tmp-'):
+            os.remove(f'{WORK}/clean/{f}')
+    return out
+
+def main(names):
+    os.makedirs(WORK, exist_ok=True)
+    for name in names:
+        title, pages = DOCS[name]
+        print(f'== {name}: {len(pages)} pages', flush=True)
+        # one extract per source, in the order the pages first appear
+        need = {}
+        for src, p, _, _ in pages:
+            if src in LAYERED:
+                continue
+            need.setdefault(src, [])
+            if p not in need[src]:
+                need[src].append(p)
+        idx = {}
+        for src, plist in need.items():
+            f = f'{name}--{src}.pdf'
+            subprocess.run(['qpdf', f'{REPO}/scans/{SRC[src][0]}', '--pages', '.',
+                            ','.join(map(str, plist)), '--', f'{WORK}/{f}'], check=True)
+            for i, p in enumerate(plist):
+                idx[(src, p)] = (f, i + 1)
+            print(f'   {src}: PDF pages {",".join(map(str, plist))}', flush=True)
+        t = TYP_HEAD.format(title=title.replace('"', '\\"'))
+        for src, p, label, note in pages:
+            if src in LAYERED:
+                f, i = os.path.relpath(text_layer(src, p), WORK), 1
+                how = 'Text layer of the scan only: the tinted paper layer is left out'
+            else:
+                f, i = idx[(src, p)]
+                how = 'Page image as scanned, not altered'
+            item = SRC[src][1].replace('_', '\\_')
+            fn, note2 = ('pgr', note + ' (printed sideways; turned here)') if (src, p) in SIDEWAYS else ('pg', note)
+            sep = ' ' if src == 'bonnet' else ', '     # "Acta apostolorum apocrypha II.1"
+            t += (f'#{fn}("{f}", {i}, [{SRC[src][2]}{sep}{label}], [{note2}], '
+                  f'[Source: archive.org, item {item}, PDF page {p} #h(1fr) {how}])\n')
+        with open(f'{WORK}/{name}.typ', 'w') as fh:
+            fh.write(t)
+        out = f'{OUT}/{name}-scans.pdf'
+        subprocess.run(['typst', 'compile', f'{WORK}/{name}.typ', out], check=True)
+        print(f'   -> {out} ({os.path.getsize(out) / 1e6:.1f} MB)', flush=True)
+
+if __name__ == '__main__':
+    names = sys.argv[1:] or list(DOCS)
+    unknown = [n for n in names if n not in DOCS]
+    if unknown:
+        sys.exit(f'unknown: {" ".join(unknown)}; known: {" ".join(DOCS)}')
+    if not MAGICK:
+        sys.exit('ImageMagick 7 not found: set MAGICK to the path of magick')
+    main(names)

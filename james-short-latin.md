@@ -6,6 +6,8 @@ These are the entries on James in the Latin lists of the apostles printed by Sch
 
 **Printing transcribed:** Theodor Schermann, *Prophetarum vitae fabulosae, indices apostolorum discipulorumque Domini Dorotheo, Epiphanio, Hippolyto aliisque vindicata* (Leipzig: Teubner, 1907), pp. 206–218; here `scans/prophetarumvita00schegoog.pdf` (PDF page = printed page + 79).
 
+**Scan pages:** [source-pages/james-short-latin-scans.pdf](source-pages/james-short-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 - The Latin is given as printed, with Schermann's line numbers for the page, which his notes use.
 - His variant readings for these lines follow each text. A word followed by **]** is the reading of the text, then come the variant and the manuscripts that have it; **⌊** means the manuscripts named leave the words out; **+** means they add the words that follow; **—** joins the first and last word of a longer stretch.
 - The translations are mine.

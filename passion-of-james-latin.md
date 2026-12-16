@@ -4,7 +4,9 @@ Transcribed by Claude on 2026-12-16 from the scans and proofread once, line by l
 
 **Text:** *Passio sancti Iacobi apostoli filii Zebedei*, the Latin Passion also found as Book IV of the collection known as Pseudo-Abdias. James converts the magician Hermogenes and his disciple Philetus, is arrested, preaches to the Jews from the prophets, heals a paralysed man on the way to execution, and is beheaded together with Josias, the scribe who led him there.
 
-**Printing transcribed:** Boninus Mombritius, *Sanctuarium seu vitae sanctorum*, new edition (Paris, 1910), vol. II, pp. 37–40; here `scans/sanctuariumseuvi02momb.pdf`, PDF pages 47–50. The 1910 edition reprints Mombritius's incunable of about 1477. Its editors' corrections and variant readings for this text are on pp. 664–665 (PDF 674–675).
+**Printing transcribed:** Boninus Mombritius, *Sanctuarium seu vitae sanctorum*, new edition (Paris, 1910), vol. II, pp. 37–40; here `scans/sanctuariumseuvi02momb.pdf`, PDF pages 47–50. The 1910 edition reprints Mombritius's incunable of about 1477. Its editors' corrections and variant readings for this text are on p. 664 (PDF 674); p. 665 begins the notes on the next text.
+
+**Scan pages:** [source-pages/passion-of-james-latin-scans.pdf](source-pages/passion-of-james-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
 
 **Reading edition:** [passion-of-james-latin.pdf](passion-of-james-latin.pdf), the reading text with vocabulary and notes beside each passage (Typst source: [passion-of-james-latin.typ](passion-of-james-latin.typ)).
 

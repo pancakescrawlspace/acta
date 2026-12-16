@@ -10,6 +10,8 @@ These are places where a text on someone else mentions James, usually in a sente
 - **Fabricius:** J. A. Fabricius, *Codex Apocryphus Novi Testamenti* (Hamburg, 1703), two volumes; here `scans/Codex_Apocryphus_Novi_Testamenti-2.pdf`.
 - **Mombritius:** B. Mombritius, *Sanctuarium seu Vitae sanctorum* II (Paris, 1910 edition); here `scans/sanctuariumseuvi02momb.pdf` (PDF page = printed page + 10).
 
+**Scan pages:** [source-pages/james-passing-mentions-latin-scans.pdf](source-pages/james-passing-mentions-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 **How they are transcribed:**
 
 - The Latin is given as printed, with each book's spelling and punctuation. Long *s* is written *s*, words divided at the end of a line are joined, and abbreviations of Greek letters are written out.

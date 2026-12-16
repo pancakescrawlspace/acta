@@ -4,6 +4,8 @@ Transcribed by Claude on 2026-12-16 from the scans and proofread twice against t
 
 The short Greek passages listed in [james-passages.md](james-passages.md#greek): entries on James in Greek lists of the apostles, and passing mentions in other texts. The long texts have files of their own: [acts-of-james-greek.md](acts-of-james-greek.md), [nicetas-james-greek.md](nicetas-james-greek.md) and [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md).
 
+**Scan pages:** [source-pages/james-short-greek-scans.pdf](source-pages/james-short-greek-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
 ## Lists of the apostles in Schermann
 
 Theodor Schermann, *Prophetarum vitae fabulosae, indices apostolorum discipulorumque Domini Dorotheo, Epiphanio, Hippolyto aliisque vindicata* (Leipzig: Teubner, 1907); here `scans/prophetarumvita00schegoog.pdf`. Printed page = PDF page − 75 up to p. 167, and PDF page − 79 from p. 168 on (the scan has pp. 164–167 twice).

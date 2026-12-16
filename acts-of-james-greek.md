@@ -1,6 +1,6 @@
 # Greek Acts and Death of James son of Zebedee: transcription
 
-**Manuscript:** Paris, Bibliothèque nationale de France, grec 1534, fols. 155v–158v (12th century according to Gallica). [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w); here `scans/Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf`, PDF pages 174–177. The same pages are also in [enhanced/Grec_1534_fols_155v-158v_enhanced.pdf](enhanced/Grec_1534_fols_155v-158v_enhanced.pdf), enlarged and with better contrast, one manuscript page per PDF page.
+**Manuscript:** Paris, Bibliothèque nationale de France, grec 1534, fols. 155v–158v (12th century according to Gallica). [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w); here `scans/Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf`, PDF pages 174–177. The same pages are also in [source-pages/acts-of-james-greek-scans.pdf](source-pages/acts-of-james-greek-scans.pdf), enlarged and with better contrast, one manuscript page per PDF page.
 
 **Text:** *Bibliotheca hagiographica graeca* 767, printed by Ebersolt in 1902. That edition was not available, so **this transcription has not been compared with it**. It was made by Claude on 2026-12-16 from the Gallica PDF, a black-and-white microfilm, and then proofread line by line, also by Claude, against Gallica's full-size images of the same pages, which are much sharper. No specialist has checked it. Check anything you want to quote against the images.
 
