@@ -90,7 +90,7 @@ How the pages were treated (the footer of each page says which applies):
 
 ## Contents of Lipsius–Bonnet
 
-PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`.
+PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`. A fuller list, with what each text contains, its length, and the sections of the long Acts, is in [lipsius-bonnet-texts.md](lipsius-bonnet-texts.md).
 
 ### I: *Pars prior*, ed. Lipsius, 1891 (PDF 7–438)
 
