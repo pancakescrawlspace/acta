@@ -1,12 +1,14 @@
 # The legend of Our Lady of the Pillar (Latin)
 
-Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. No specialist has checked it.
+Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread twice against them, the second time against enlarged images. No specialist has checked it.
 
 The story that Mary, while still living in Jerusalem, appeared to James at Saragossa on a marble pillar and told him to build a church there. It is one of the texts that have James preach in Spain.
 
 **Printing transcribed:** *Acta Sanctorum*, July, vol. VI (Palmé reprint), 25 July, pp. 115–116, §§ 559–564, in the treatise on James signed "G. C." (Guilielmus Cuperus); here `scans/actasanctorumquo0033unse.pdf`, PDF 257–258 (PDF page = printed page + 142). The short texts in the second part are from pp. 117 and 124 (PDF 259 and 266).
 
 **Scan pages:** [source-pages/pillar-legend-latin-scans.pdf](source-pages/pillar-legend-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
+**Reading edition:** [pillar-legend-latin.pdf](pillar-legend-latin.pdf), the legend and the later texts with vocabulary and notes beside each passage (Typst source: [pillar-legend-latin.typ](pillar-legend-latin.typ)).
 
 - Cuperus's own words are in *italics*, as in the printing; the text of the manuscript is in roman.
 - Page breaks are marked **[116]**; words divided at a line end are joined. The numbers 559–564 are the paragraph numbers of the printing.
@@ -106,6 +108,20 @@ LECTIO VI. Inter ipsas autem infelicium temporum clades hæc sacra religionis, s
 This shorter text took their place, at the end of lessons from a sermon of St Bernard. It no longer says that Mary stood on a column among angels, only that the place takes its name from a column.
 
 Sane inter cetera sacra loca, quæ in Hispaniis speciali devotione coluntur, illustri fama ille notissimus est, qui Virginis Matris nomine Cæsar-augustæ Deo consecratus a columna cognomen accepit: ut enim pia et antiqua traditio habet, cum Jacobus Apostolus, Major nuncupatus, divino consilio in Hispaniam appulisset, et aliquandiu Cæsar-augustæ substitisset, ibi a beatissima Virgine insigni beneficio dignatus est: ipsi namque, ut ibidem perhibetur, cum aliquot discipulis noctu ad Iberi fluminis ripam oranti Deipara, adhuc in humanis agens, apparuit, eique injunxit, ut sacellum exstrueret. Quare nihil cunctatus Apostolus, discipulis opem ferentibus, ædiculam Deo in ejusdem Virginis honorem dedicavit. Procedentibus autem seculis augustior accessit ecclesia, cujus dedicatio, atque etiam alterius ecclesiæ sancti Salvatoris in civitate et diœcesi Cæsar-augustana quarto Idus Octobris anniversaria solemnitate celebratur.
+
+## Changes in the reading edition
+
+The reading edition leaves out Cuperus's own words and has modern punctuation and capitals, *ae* and *oe* for *æ* and *œ*, and *Caesaraugusta* without a hyphen. It corrects five forms:
+
+| Place | Printed | Reading edition |
+|---|---|---|
+| 561 | *Isturias* | *Asturias* |
+| 561 | *civitam* | *civitatem* |
+| 562 | *quetis* | *quietis* |
+| 564 | *insigna* | *insignia* |
+| 571 | *quæsusumus* | *quaesumus* |
+
+A machine comparison confirms that the wording is otherwise the same as in the transcription above.
 
 ## What else the commentary contains
 
