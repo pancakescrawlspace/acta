@@ -75,6 +75,12 @@ DOCS = {
     ] + run(673, 678, 'bonnet', 476, 'Acts of John 92–105', 'II.1 (1898), p. ') + [
         ('bonnet', 679, 'II.1 (1898), p. 203', 'Acts of John 92–105: ends at line 7, above the three stars'),
     ]),
+    'acts-of-john-106-115-greek': ('Acts of John 106–115, the death of John', [
+        ('bonnet', 679, 'II.1 (1898), p. 203', 'Acts of John 106–115: begins at line 8 (ch. 106); Q from line 15'),
+    ] + run(680, 690, 'bonnet', 476, 'Acts of John 106–115', 'II.1 (1898), p. ') + [
+        ('bonnet', 691, 'II.1 (1898), p. 215', 'Acts of John 106–115: the text ends at line 4; the notes go on'),
+        ('bonnet', 692, 'II.1 (1898), p. 216', 'Acts of John 106–115: end of the notes (the other endings)'),
+    ]),
     'acts-of-thomas-108-113-greek': ('Acts of Thomas 108–113, the Hymn of the Pearl', [
         ('bonnet', 1002, 'II.2 (1903), p. 219', 'Acts of Thomas 108–113: begins at line 18 (ch. 108)'),
     ] + run(1003, 1006, 'bonnet', 783, 'Acts of Thomas 108–113', 'II.2 (1903), p. ') + [
