@@ -1,6 +1,6 @@
 # The transfer of James's body to Spain: Latin documents
 
-Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. Nos. 1a–1c, 2b, 3, 5 and 7 were proofread a second time, against enlarged images; no errors were found. Nos. 1d, 2a, 4 and 6 were not. No specialist has checked it.
+Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. Nos. 1a–1c, 2b, 3, 4, 5 and 7 were proofread a second time, against enlarged images; no errors were found. Nos. 1d, 2a and 6 were not. No specialist has checked it.
 
 **Printing transcribed:** Antonio López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela*, vol. I (Santiago, 1898), chapter IV, "Documentos referentes á la Traslación de Santiago", which begins on p. 175; the documents are on pp. 179–212. Here `scans/historiadelasant01lpez.pdf`, PDF page = printed page + 4. His Spanish commentary between the documents is not transcribed; what it says about each text is summed up in English.
 
@@ -10,8 +10,9 @@ Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofr
 
 - [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf), with vocabulary and notes beside each passage (Typst source: [transfer-and-tomb-latin.typ](transfer-and-tomb-latin.typ)). It holds nos. 1a, 1b, 2b, 3 and 5 of this file. Nos. 1c, 2a and 6 are there too, but in the text of [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md).
 - [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf): the hymns, no. 7, in the same form (Typst source: [transfer-hymns-latin.typ](transfer-hymns-latin.typ)).
+- [transfer-fleury-latin.pdf](transfer-fleury-latin.pdf): the commentary of the monk of Fleury, no. 4, in the same form (Typst source: [transfer-fleury-latin.typ](transfer-fleury-latin.typ)).
 
-Nos. 1d and 4 are in neither.
+No. 1d is in none of them.
 
 - The Latin is given as printed, with López Ferreiro's spelling, capitals and punctuation. In some texts he keeps the medieval spelling (*e* for *ae*, names without capitals), in others he modernises it.
 - Words divided at the end of a line are joined. Bold numbers in square brackets are the pages of the printing.
@@ -199,7 +200,7 @@ Note (1), p. 192: López Ferreiro refers to his pp. 104–105, on this text's si
 
 Abbreviations: Smi. = Sanctissimi, Btus. = Beatus, Btum. = Beatum, Bmi. = Beatissimi, SS. = Sanctorum.
 
-Errors of the printing (what is meant is in brackets): p. 192 *ascenssionem* (ascensionem), *marthyrii* (martyrii); p. 193 *eligererent* (eligerent), *ordinaverunt. Episcopum* (no full stop), *stremussimis* (strenuissimis), *marianas* (marinas?); p. 194 *abysi* (abyssi); p. 196 *difusum* (diffusum), *juditio* (judicio); p. 197 *sumae* (summae); p. 198 *laudandes* (laudantes), *caeptum* (coeptum), *infidelitates* (infidelitatis), *tuis* (suis); p. 199 *voleurunt* (voluerunt), *submertio* (submersio), *edemque* (eademque); p. 200 *beatisime*, *justisime*, *piisime* (-ssime); p. 201 *innaccesibili* (inaccessibili), *difidimus* (diffidimus), *satisfaccio* (satisfactio), *supliciter* (suppliciter), *disidentes* (dissidentes), *sanctisima* (sanctissima), *faedatos* (foedatos); p. 202 *praecellentisimi* (praecellentissimi). P. 196 *eorum* (before *in finem*) looks like *corum* in the scan.
+Errors of the printing (what is meant is in brackets): p. 192 *ascenssionem* (ascensionem), *marthyrii* (martyrii); p. 193 *re metuentibus* (se metuentibus?), *eligererent* (eligerent), *ordinaverunt. Episcopum* (no full stop), *stremussimis* (strenuissimis), *marianas* (marinas?); p. 194 *abysi* (abyssi), *ocurramus* (occurramus); p. 196 *difusum* (diffusum), *juditio* (judicio); p. 197 *sumae* (summae); p. 198 *laudandes* (laudantes), *caeptum* (coeptum), *infidelitates* (infidelitatis), *tuis* (suis); p. 199 *voleurunt* (voluerunt), *submertio* (submersio), *edemque* (eademque); p. 200 *beatisime*, *justisime*, *piisime* (-ssime); p. 201 *innaccesibili* (inaccessibili), *difidimus* (diffidimus), *satisfaccio* (satisfactio), *supliciter* (suppliciter), *disidentes* (dissidentes), *sanctisima* (sanctissima), *faedatos* (foedatos); p. 202 *praecellentisimi* (praecellentissimi). P. 196 *eorum* (before *in finem*) looks like *corum* in the scan. Two words on p. 195 are doubtful as well: *parentes tanto carere* (perhaps paventes) and *feralis et rabido … nomine* (perhaps ferali et).
 
 Scripture (not marked in the printing; the clearest echoes, identified by Claude, Vulgate numbers): p. 192 Ps 111:7; Ps 149:1; 1 Cor 2:8 · p. 193 Ps 67:36; Ps 92:4 · p. 194 Isa 40:12; Gen 2:2–3; Gen 8:11 · p. 195 Ps 134:6; Gen 49:27; Eph 4:22–24 · p. 196 Ps 146:3; Ps 32:10, 16, 18–19; Ps 33:17; Job 12:17 · p. 197 Exod 15; Ps 8:8 · p. 198 Luke 10:19; Ps 67:16–17; Job 40:21; Ps 73:12–14; Isa 35:7–10; Prov 21:30; Job 12:4–5; Ps 78:10 · p. 199 Ps 144:18–19; Ps 50:9–14; Ps 76:11; John 3:8 · p. 200 Ps 83:8 · p. 201 Ps 18:5.
 
@@ -689,3 +690,5 @@ A machine comparison confirms that the wording is otherwise the same as in the t
 | No. 7c | *splendens que* | *splendensque* |
 
 Other readings of Dreves are mentioned in the notes there. In no. 7c the edition leaves out "(vadunt)", López Ferreiro's addition from the line above *vunt*. A machine comparison confirms that the wording is otherwise the same.
+
+**[transfer-fleury-latin.pdf](transfer-fleury-latin.pdf).** The abbreviations are written out (*Smi.*, *Btus.*, *Btum.*, *Bmi.*, *SS.*, *S.*), and the Spanish *¡* and the accents (*certissimè*, *á*) are left out. All the errors of the printing listed at the end of no. 4 are corrected. Two of those corrections are guesses by Claude: *se metuentibus* for *re metuentibus* and *marinas* for *marianas* (both p. 193). The doubtful *parentes* and *feralis* (p. 195) stay in the text, with a note. A machine comparison confirms that the wording is otherwise the same.
