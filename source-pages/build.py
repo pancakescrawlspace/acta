@@ -1,12 +1,12 @@
 """Build source-pages/NAME-scans.pdf for each transcription NAME.md: the scan pages it was made from.
 
-- Black-and-white scans (Schermann, Migne, Tischendorf, Fabricius): each page image is
+- Black-and-white scans (Schermann, Migne PG and PL, Tischendorf, Fabricius): each page image is
   embedded unchanged (qpdf extracts the page, Typst places it).
-- Layered colour scans (Mombritius, López Ferreiro, Acta Sanctorum, Lipsius-Bonnet): the
-  letters are in a sharp 1-bit layer over a blurred, tinted layer for the paper. Only the
-  letter layer is kept, black on white, so no letter is redrawn or altered. For each such
-  page the script prints how much of the ink is coloured, to show that no red print is
-  turned black (the few tenths of a percent seen so far are rules and scan edges).
+- Layered colour scans (Mombritius, López Ferreiro, Acta Sanctorum, Lipsius-Bonnet, Blume,
+  Férotin): the letters are in a sharp 1-bit layer over a blurred, tinted layer for the
+  paper. Only the letter layer is kept, black on white, so no letter is redrawn or altered.
+  For each such page the script prints how much of the ink is coloured, to show that no red
+  print is turned black (the few tenths of a percent seen so far are rules and scan edges).
 - Pages printed sideways (SIDEWAYS) are turned a quarter turn, on a landscape sheet.
 - source-pages/acts-of-james-greek-scans.pdf (the Gallica manuscript) is not made here: it
   was made from Gallica's full-size images with a script that was not kept.
@@ -32,7 +32,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = REPO + '/source-pages'
 WORK = REPO + '/scans/source-pages-build'
 
-LAYERED = {'momb', 'lopez', 'as', 'bonnet'}
+LAYERED = {'momb', 'lopez', 'as', 'bonnet', 'blume', 'ferotin'}
 # pages printed sideways: shown turned a quarter turn clockwise, on a landscape sheet
 SIDEWAYS = {('lopez', p) for p in range(183, 187)}
 
@@ -46,6 +46,9 @@ SRC = {
     'tisch': ('actaapostolorum00tiscgoog.pdf', 'actaapostolorum00tiscgoog', 'Tischendorf, _Acta apostolorum apocrypha_ (1851)'),
     'as': ('actasanctorumquo0033unse.pdf', 'actasanctorumquo0033unse', '_Acta Sanctorum_, July VI (Palmé reprint)'),
     'fab': ('Codex_Apocryphus_Novi_Testamenti-2.pdf', 'CodexApocryphusNoviTestamenti1.2', 'Fabricius, _Codex apocryphus Novi Testamenti_ (1703)'),
+    'blume': ('consulted/analectahymnicam27drev.pdf', 'analectahymnicam27drev', 'Blume, _Analecta hymnica_ XXVII (1897)'),
+    'ferotin': ('consulted/lelibermozarabic06cath.pdf', 'lelibermozarabic06cath', 'Férotin, _Le Liber mozarabicus sacramentorum_ (1912)'),
+    'pl86': ('consulted/liturgiamozarab00churgoog.pdf', 'liturgiamozarab00churgoog', 'Migne, _Patrologia Latina_ 86'),
 }
 
 def migne(pdf, note):
@@ -142,6 +145,15 @@ DOCS = {
         ('as', 122, "Pinius's treatise, p. 102", 'No. 4: note a'),
     ] + run(411, 413, 'lopez', 4, 'No. 1: the other printing of the Vespers hymn') + [
         ('lopez', 414, 'p. 410', 'No. 1: end of the footnote on the hymn'),
+        ('blume', 189, 'p. 185', 'No. 5b, hymn of Lauds'),
+        ('blume', 190, 'p. 186', 'Nos. 5b and 5a, hymns of Lauds and Vespers'),
+        ('blume', 191, 'p. 187', 'No. 5a, hymn of Vespers'),
+        ('blume', 192, 'p. 188', 'No. 5a, hymn of Vespers'),
+        ('ferotin', 132, 'cols. 71–72', 'No. 6, Mass: begins low in the right column'),
+        ('ferotin', 133, 'cols. 73–74', 'No. 6, Mass'),
+        ('ferotin', 134, 'cols. 75–76', 'No. 6, Mass: the blessing'),
+        ('pl86', 787, 'cols. 1307–1308', 'No. 7, Matins: right column'),
+        ('pl86', 788, 'cols. 1309–1310', 'No. 7, Matins: left column'),
     ]),
     'james-passing-mentions-latin': ('Passing mentions of James in Latin texts', [
         ('bonnet', 185, 'I (1891), p. 67', 'No. 1, Acts of Peter, ch. 20'),
@@ -203,7 +215,7 @@ def text_layer(src, p):
     pdf = f'{REPO}/scans/{SRC[src][0]}'
     rows = [l.split() for l in subprocess.run(['pdfimages', '-list', '-f', str(p), '-l', str(p), pdf],
             capture_output=True, text=True, check=True).stdout.splitlines()[2:]]
-    sm = [r for r in rows if r[2] == 'smask']
+    sm = [r for r in rows if r[2] in ('smask', 'mask')]
     assert len(sm) == 1 and len(rows) == 3, (src, p, rows)
     i, ppi = int(sm[0][1]), sm[0][12]
     tmp = f'{WORK}/clean/tmp'

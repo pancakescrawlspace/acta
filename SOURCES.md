@@ -2,7 +2,7 @@
 
 Where the 21 PDFs in `scans/` come from. That folder is not in the git repository, so these links are the way to get the files again. What each scan contains, and which pages are missing, is in [README.md](README.md).
 
-Nineteen files come from archive.org, one from Gallica and one from the publisher Peeters.
+Nineteen files come from archive.org, one from Gallica and one from the publisher Peeters. Seven more books, only consulted, are in `scans/consulted/` ([list](#books-consulted)).
 
 ## Main editions
 
@@ -44,6 +44,22 @@ Two files on James come from elsewhere:
 |---|---|---|
 | `Grec_1534_BASILIUS_Cæsariensis_btv1b10724055w.pdf` | Manuscript: Paris, Bibliothèque nationale de France, grec 1534 | [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10724055w) |
 | `Suciu_2012_BASP49_three-coptic-fragments.pdf` | Suciu, "Three Fragments from a Coptic Codex of the Apocryphal Acts of the Apostles", *BASP* 49 (2012) | [Peeters](https://poj.peeters-leuven.be/content.php?url=article&id=3206615&journal_code=BASP) |
+
+## Books consulted
+
+These seven books stand in the subfolder `scans/consulted/`, which is also not in the git repository. They were not searched for James as the scans above were. I looked things up in them, mostly to correct damaged places in the printings that were transcribed. Beside each PDF is archive.org's text layer (`_djvu.txt`), for searching.
+
+| File in `scans/consulted/` | Work | archive.org item | Direct link |
+|---|---|---|---|
+| `analectahymnicam16drev.pdf` | Dreves, *Analecta hymnica medii aevi* XVI: Spanish hymns (1894). Used for [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf) | [analectahymnicam16drev](https://archive.org/details/analectahymnicam16drev) | [PDF](https://archive.org/download/analectahymnicam16drev/analectahymnicam16drev.pdf) |
+| `analectahymnicam17drev.pdf` | Dreves, *Analecta hymnica medii aevi* XVII: Spanish hymns, with the *Carmina Compostellana* from p. 191 (1894). Used for [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf) | [analectahymnicam17drev](https://archive.org/details/analectahymnicam17drev) | [PDF](https://archive.org/download/analectahymnicam17drev/analectahymnicam17drev.pdf) |
+| `analectahymnicam27drev.pdf` | Blume, *Analecta hymnica medii aevi* XXVII: *Hymnodia Gotica*, the hymns of the Mozarabic rite (1897). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [analectahymnicam27drev](https://archive.org/details/analectahymnicam27drev) | [PDF](https://archive.org/download/analectahymnicam27drev/analectahymnicam27drev.pdf) |
+| `lelibermozarabic06cath.pdf` | Férotin, *Le Liber mozarabicus sacramentorum et les manuscrits mozarabes* (1912). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [lelibermozarabic06cath](https://archive.org/details/lelibermozarabic06cath) | [PDF](https://archive.org/download/lelibermozarabic06cath/lelibermozarabic06cath.pdf) |
+| `liturgiamozarab00churgoog.pdf` | *Breviarium Gothicum*, ed. Lorenzana, reprinted in Migne, *Patrologia Latina* 86 (1862). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [liturgiamozarab00churgoog](https://archive.org/details/liturgiamozarab00churgoog) | [PDF](https://archive.org/download/liturgiamozarab00churgoog/liturgiamozarab00churgoog.pdf) |
+| `liturgiamozarab01churgoog.pdf` | *Missale mixtum*, ed. Lesley, reprinted in Migne, *Patrologia Latina* 85 (1862) | [liturgiamozarab01churgoog](https://archive.org/details/liturgiamozarab01churgoog) | [PDF](https://archive.org/download/liturgiamozarab01churgoog/liturgiamozarab01churgoog.pdf) |
+| `mozarabicpsalter00gils.pdf` | Gilson, *The Mozarabic Psalter* (1905), the manuscript London, Add. 30851 | [mozarabicpsalter00gils](https://archive.org/details/mozarabicpsalter00gils) | [PDF](https://archive.org/download/mozarabicpsalter00gils/mozarabicpsalter00gils.pdf) |
+
+All fourteen files were compared with archive.org on 2026-12-17, and have the same MD5 checksums.
 
 ## Notes
 

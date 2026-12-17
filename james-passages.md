@@ -91,9 +91,9 @@ The pages between these documents are López Ferreiro's comments, in Spanish.
 
 | Text | File | Printed | PDF | Notes |
 |---|---|---|---|---|
-| Vespers hymn of the old Spanish (Mozarabic) office, *O Dei Verbum* | `historiadelasant01lpez.pdf` | 407–409 | 411–413 | John rules Asia, "et laeva frater potitus Hispaniam"; then stanzas on James's mission and martyrdom. Also in *Acta Sanctorum*, two rows down. **Transcribed**: [mozarabic-james-latin.md](mozarabic-james-latin.md) |
-| Lauds hymn of the Mozarabic office, *Gaudeat cuncta pia plebs alumna* | `actasanctorumquo0033unse.pdf`, treatise on the old Spanish liturgy at the front of the volume | 76 | 96 | Only the beginning is quoted. The treatise has its own page numbers. **Transcribed**: [mozarabic-james-latin.md](mozarabic-james-latin.md) |
-| Mozarabic office and Mass of St James: *O Dei Verbum* and the prayers of the Mass | same | 99–101 | 119–121 | **Transcribed**: [mozarabic-james-latin.md](mozarabic-james-latin.md) |
+| Vespers hymn of the old Spanish (Mozarabic) office, *O Dei Verbum* | `historiadelasant01lpez.pdf` | 407–409 | 411–413 | John rules Asia, "et laeva frater potitus Hispaniam"; then stanzas on James's mission and martyrdom. Also in *Acta Sanctorum*, two rows down. **Transcribed**: [mozarabic-james-latin.md](mozarabic-james-latin.md); reading edition with vocabulary: [mozarabic-james-latin.pdf](mozarabic-james-latin.pdf) |
+| Lauds hymn of the Mozarabic office, *Gaudeat cuncta pia plebs alumna* | `actasanctorumquo0033unse.pdf`, treatise on the old Spanish liturgy at the front of the volume | 76 | 96 | Only the beginning is quoted here; the whole hymn is transcribed from another edition. The treatise has its own page numbers. **Transcribed**: [mozarabic-james-latin.md](mozarabic-james-latin.md); reading edition with vocabulary: [mozarabic-james-latin.pdf](mozarabic-james-latin.pdf) |
+| Mozarabic office and Mass of St James: *O Dei Verbum* and the prayers of the Mass | same | 99–101 | 119–121 | **Transcribed**: [mozarabic-james-latin.md](mozarabic-james-latin.md); reading edition with vocabulary: [mozarabic-james-latin.pdf](mozarabic-james-latin.pdf) |
 | Office of St James from the Codex Calixtinus | `historiadelasant01lpez.pdf` | 412–433 | 416–437 | Readings, antiphons, responsories, hymns |
 | Masses of the vigil and the feast, from the same codex | same | 434–444 | 438–448 | |
 | Office of 25 July from the old Compostela breviary | same | 445–451 | 449–455 | |
