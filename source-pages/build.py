@@ -70,6 +70,11 @@ DOCS = {
     'acts-of-john-87-91-greek': ('Acts of John 87–91', [
         ('bonnet', 669, 'II.1 (1898), p. 193', 'Acts of John 87–91: begins below the three stars'),
     ] + run(670, 672, 'bonnet', 476, 'Acts of John 87–91', 'II.1 (1898), p. ')),
+    'acts-of-john-92-105-greek': ('Acts of John 92–105', [
+        ('bonnet', 672, 'II.1 (1898), p. 196', 'Acts of John 92–105: begins at line 11 (ch. 92)'),
+    ] + run(673, 678, 'bonnet', 476, 'Acts of John 92–105', 'II.1 (1898), p. ') + [
+        ('bonnet', 679, 'II.1 (1898), p. 203', 'Acts of John 92–105: ends at line 7, above the three stars'),
+    ]),
     'james-short-greek': ('Short Greek passages on James', [
         ('sch', 184, 'p. 109', 'No. 1, Pseudo-Epiphanius'),
         ('sch', 229, 'p. 154', 'No. 2, Pseudo-Dorotheus'),

@@ -80,7 +80,7 @@ Then come the indexes: passages cited, Greek words, Latin words, and manuscripts
 | 37–55 | 169–179 (645–655) | The temple of Artemis falls, and other deeds at Ephesus. Smyrna |
 | 56–61 | 179–181 (655–657) | Journeys. The bedbugs at the inn (chs. 60–61) |
 | 62–86 | 181–193 (657–669) | Drusiana and Callimachus |
-| 87–105 | 193–203 (669–679) | John tells of Jesus: the brothers' call and the Transfiguration (87–91, **transcribed**), the hymn and dance (94–96), and the cross of light (97–102) |
+| 87–105 | 193–203 (669–679) | John tells of Jesus: the brothers' call and the Transfiguration (87–91, **transcribed**), the hymn and dance (94–96), and the cross of light (97–102) (92–105, **transcribed**) |
 | 106–115 | 203–216 (679–692) | John's last sermon, his grave and his death |
 
 ### Acts of Philip (no. 23)
@@ -126,11 +126,12 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 - No. 3, ch. 20 (p. 67): in [james-passing-mentions-latin.md](james-passing-mentions-latin.md), no. 1.
 - No. 16, ch. 2 (pp. 46–47): in [james-short-greek.md](james-short-greek.md), no. 17.
 - No. 21, chs. 87–91 (pp. 193–196): [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md), with a reading edition.
+- No. 21, chs. 92–105 (pp. 196–203): [acts-of-john-92-105-greek.md](acts-of-john-92-105-greek.md), with a reading edition.
 - No. 25, ch. 1 (pp. 99–100): in [james-short-greek.md](james-short-greek.md), no. 18.
 
 ## Points that may help in choosing (my view)
 
 - **Short and complete texts:** Thaddaeus and the Abgar letter (nos. 12–13, 11 pages together, telling one story); the second Martyrdom of Andrew (no. 17, 7 pages); the fragment of the old Acts of Andrew (no. 15, 8 pages); Peter and Andrew (no. 19, 11 pages); Barnabas (no. 27, 11 pages).
-- **Well-known parts of the long Acts:** the Hymn of the Pearl (Thomas 108–113, 6 pages); the hymn, dance and cross of light in the Acts of John (94–102, about 6 pages), which continue the chapters already transcribed; the death of John (106–115); and the meeting at the gate of Rome in the Martyrdom of Peter (no. 4).
+- **Well-known parts of the long Acts:** the Hymn of the Pearl (Thomas 108–113, 6 pages); the hymn, dance and cross of light in the Acts of John (94–102, about 6 pages; now transcribed with chs. 92–105); the death of John (106–115); and the meeting at the gate of Rome in the Martyrdom of Peter (no. 4).
 - **Latin:** the *Passio* of Bartholomew (no. 20) and the Linus Martyrdom of Peter (no. 1) are complete narratives of about 20 pages. The *Passio* of Andrew (no. 14) has the Latin and two Greek versions on the same page, which makes comparison easy.
 - **Spain:** two of these texts mention Spain, though not in connection with James. In the Acts of Peter, ch. 1, Paul is sent to Spain. In no. 7, ch. 1, Paul comes back to Rome "from Spain" (ἀπὸ τῶν Σπανιῶν).

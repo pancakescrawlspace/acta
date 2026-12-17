@@ -2,7 +2,7 @@
 
 Transcribed by Claude on 2026-12-16 from the scan and proofread twice against the page images, line by line. No specialist has checked it.
 
-**Text:** *Acts of John*, chs. 87–91. At Ephesus, John's hearers are puzzled because Drusiana has seen the Lord in the tomb in the form of John and of a young man. John answers with a long speech about the many forms in which Jesus appeared to the apostles (chs. 88–105). The first chapters of the speech are about John and his brother James:
+**Text:** *Acts of John*, chs. 87–91. At Ephesus, John's hearers are puzzled because Drusiana has seen the Lord in the tomb in the form of John and of a young man. John answers with a long speech about the many forms in which Jesus appeared to the apostles (chs. 88–105; the rest of it, chs. 92–105, is in [acts-of-john-92-105-greek.md](acts-of-john-92-105-greek.md)). The first chapters of the speech are about John and his brother James:
 
 - **88:** Jesus calls the two brothers from their boat. James sees a child on the shore; John sees a handsome man.
 - **89:** they bring the boat to land and see him again. John sees a man with a thick beard and little hair; James sees a youth whose beard is just beginning. Leaning on his breast, John finds it sometimes soft and sometimes hard as stone.
