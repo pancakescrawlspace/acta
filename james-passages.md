@@ -101,7 +101,7 @@ The pages between these documents are López Ferreiro's comments, in Spanish.
 
 ### Short entries in Latin lists of the apostles (all new)
 
-All in Schermann, `prophetarumvita00schegoog.pdf`. All **transcribed**, with the variants, in [james-short-latin.md](james-short-latin.md).
+All in Schermann, `prophetarumvita00schegoog.pdf`. All **transcribed**, with the variants, in [james-short-latin.md](james-short-latin.md), together with the whole *Breviarium apostolorum*, all seven memory verses, and the poem of Fortunatus in Leo's edition (1881). Reading edition with vocabulary: [james-short-latin.pdf](james-short-latin.pdf).
 
 | List | Printed | PDF | What it says |
 |---|---|---|---|
@@ -110,7 +110,7 @@ All in Schermann, `prophetarumvita00schegoog.pdf`. All **transcribed**, with the
 | Anonymous list (*Laterculus*) | 213 | 292 | "Iacobus Zebedaei in arce Marmarica" |
 | Where the bodies of the apostles rest | 214 | 293 | "Iacobus apostolus requiescit in Hierosolyma" |
 | Verses (Paris, lat. 8069) | 215 | 294 | "Iacobus Hispaniis, Asiae dat iura Iohannes" |
-| Venantius Fortunatus, list of the apostles in verse | 215 | 294 | "Dirigit et Iacobos terra beata sacros". In the notes, one manuscript adds a couplet on James and Galicia |
+| Venantius Fortunatus, list of the apostles in verse | 215 | 294 | "Dirigit et Iacobos terra beata sacros". In the notes, a manuscript of the 12th century replaces this line by three that send James son of Zebedee from Galicia. No manuscript in Leo's edition has them; in Fortunatus's own text Spain sends Vincent and Eulalia |
 | Where each apostle lies | 216 | 295 | "Iacobus Hierosolyma" |
 | Syriac list, in Latin translation | 218 | 297 | "Iacobus filius Zebedaei, ex tribu Zabulon", killed by Herod |
 

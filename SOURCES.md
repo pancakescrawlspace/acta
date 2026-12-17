@@ -47,7 +47,7 @@ Two files on James come from elsewhere:
 
 ## Books consulted
 
-These seven books stand in the subfolder `scans/consulted/`, which is also not in the git repository. They were not searched for James as the scans above were. I looked things up in them, mostly to correct damaged places in the printings that were transcribed. Beside each PDF is archive.org's text layer (`_djvu.txt`), for searching.
+These eight books stand in the subfolder `scans/consulted/`, which is also not in the git repository. They were not searched for James as the scans above were. I looked things up in them, mostly to correct damaged places in the printings that were transcribed. Beside each PDF is archive.org's text layer (`_djvu.txt`), for searching.
 
 | File in `scans/consulted/` | Work | archive.org item | Direct link |
 |---|---|---|---|
@@ -58,8 +58,9 @@ These seven books stand in the subfolder `scans/consulted/`, which is also not i
 | `liturgiamozarab00churgoog.pdf` | *Breviarium Gothicum*, ed. Lorenzana, reprinted in Migne, *Patrologia Latina* 86 (1862). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [liturgiamozarab00churgoog](https://archive.org/details/liturgiamozarab00churgoog) | [PDF](https://archive.org/download/liturgiamozarab00churgoog/liturgiamozarab00churgoog.pdf) |
 | `liturgiamozarab01churgoog.pdf` | *Missale mixtum*, ed. Lesley, reprinted in Migne, *Patrologia Latina* 85 (1862) | [liturgiamozarab01churgoog](https://archive.org/details/liturgiamozarab01churgoog) | [PDF](https://archive.org/download/liturgiamozarab01churgoog/liturgiamozarab01churgoog.pdf) |
 | `mozarabicpsalter00gils.pdf` | Gilson, *The Mozarabic Psalter* (1905), the manuscript London, Add. 30851 | [mozarabicpsalter00gils](https://archive.org/details/mozarabicpsalter00gils) | [PDF](https://archive.org/download/mozarabicpsalter00gils/mozarabicpsalter00gils.pdf) |
+| `venantihonoricl00unkngoog.pdf` | Leo, *Venanti Honori Clementiani Fortunati presbyteri Italici opera poetica* (*Monumenta Germaniae Historica*, *Auctores antiquissimi* IV 1, 1881). Used for [james-short-latin.md](james-short-latin.md) | [venantihonoricl00unkngoog](https://archive.org/details/venantihonoricl00unkngoog) | [PDF](https://archive.org/download/venantihonoricl00unkngoog/venantihonoricl00unkngoog.pdf) |
 
-All fourteen files were compared with archive.org on 2026-12-17, and have the same MD5 checksums.
+All sixteen files were compared with archive.org on 2026-12-17, and have the same MD5 checksums.
 
 ## Notes
 

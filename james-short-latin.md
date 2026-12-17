@@ -1,10 +1,14 @@
 # Short Latin passages on James son of Zebedee
 
-Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. No specialist has checked them.
+Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread twice against them. The [complete texts](#the-complete-texts-of-nos-13) of nos. 1–3 were added on 2026-12-17 and proofread once. No specialist has checked them.
 
 These are the entries on James in the Latin lists of the apostles printed by Schermann. The Greek entries from the same book are in [james-short-greek.md](james-short-greek.md).
 
 **Printing transcribed:** Theodor Schermann, *Prophetarum vitae fabulosae, indices apostolorum discipulorumque Domini Dorotheo, Epiphanio, Hippolyto aliisque vindicata* (Leipzig: Teubner, 1907), pp. 206–218; here `scans/prophetarumvita00schegoog.pdf` (PDF page = printed page + 79).
+
+**Better edition of no. 3:** *Venanti Honori Clementiani Fortunati presbyteri Italici opera poetica*, ed. Friedrich Leo (*Monumenta Germaniae Historica*, *Auctores antiquissimi* IV 1, Berlin, 1881), pp. 184–185; here `scans/consulted/venantihonoricl00unkngoog.pdf`, PDF 219–220 (see [SOURCES.md](SOURCES.md#books-consulted)).
+
+**Reading edition:** [james-short-latin.pdf](james-short-latin.pdf) (source: [james-short-latin.typ](james-short-latin.typ)): the entries on James, and nos. 1–3 complete, with vocabulary and notes.
 
 **Scan pages:** [source-pages/james-short-latin-scans.pdf](source-pages/james-short-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
 
@@ -82,6 +86,7 @@ So in the text itself both Jameses come from the "blessed land", probably the Ho
 
 - I take *quam repetunt populi* with *Galiciae tellus*, as a reference to the pilgrims.
 - Schermann gives these lines only from this 12th-century manuscript, so they are evidence for the tomb at Compostela in that time and not for Fortunatus in the 6th century.
+- Leo's edition confirms this. He reports no manuscript with these lines. In Fortunatus's own poem Spain sends two other saints: Vincent (line 154) and Eulalia of Mérida (line 170). The text is [below](#3a-venantius-fortunatus-in-leos-edition-pp-184185).
 
 ## The other Latin lists
 
@@ -146,6 +151,110 @@ The James of 27 December, in line 5 of the same page, is "the brother of the Lor
 "James son of Zebedee, from the tribe of Zebulun. Herod killed him one year before [sic] the ascension of our Lord."
 
 The *[sic]* is Schermann's: "before" must be a mistake, since James is killed after the ascension (Acts 12:2). No variants.
+
+## The complete texts of nos. 1–3
+
+The three texts that mention Spain in connection with James, complete, because the other entries help to understand his.
+
+### 1a. *Breviarium apostolorum*, pp. 207–211 (PDF 286–290)
+
+As printed; page breaks are marked **[208]**, and words divided at a line end are joined.
+
+**[207]** Breviarium apostolorum ex nomine vel locis ubi praedicaverunt, orti vel obiti sunt.
+
+Simon qui interpretatur oboediens, Petrus agnoscens, filius Ioannis, frater Andreae, dicitur ortus vico Bethsaida, provincia Galilaeae, qui propter Simonem magum, licet Dei occulto nutu, Romam pervenit; ibique praedicans evangelium XXV annorum eiusdem urbis tenuit pontificatum; sexto autem et tricesimo anno post passionem Domini sub Nerone Caesare, ut voluit, cruce suspensus est, cuius natalicium III. Kalendas Iulias celebratur.
+
+II. Paulus qui interpretatur pius, ortus ex tribu Beniamin, apostolus gentium, hic secundo post ascensionem Domini anno baptizatus et sub Nerone Romae eodem die, quo et Petrus, capite truncatus ibique sepultus est.
+
+III. Andreas qui interpretatur virilis vel decorus, **[208]** frater Petri, hic praedicavit Scythiam et Achaiam, ibique in civitate Patras cruce suspensus occubuit pridie Kalendas Decembris.
+
+IV. Iacobus, qui interpretatur supplantatus, filius Zebedaei, frater Ioannis, hic Spaniae et occidentalia loca praedicat et sub Herode gladio caesus occubuit, sepultusque est in Achaia marmarica VIII. Kalendas Augusti.
+
+V. Ioannes, qui interpretatur gratia Dei, apostolus et evangelista, filius Zebedaei, frater Iacobi, dilectus Domini, praedicator Asiae et in Epheso VI. Kalendas Ianuarias sepultus, natalicia VIII. Kalendas Iulias dicuntur, quando et sancti Ioannis Baptistae natalicia celebrantur.
+
+VI. Thomas, qui interpretatur abyssus, Didymus; hoc est Christi similis, hic Partis et Medis praedicat et destinans **[209]** orientalem plagam ibique evangelium praedicavit. Lancea enim ibi transfixus occubuit in Calamnice, Indiae civitate, ibi sepultus est in honore XII. Kalendas Ianuarii.
+
+VII. Philippus, qui interpretatur os lampadis, a Bethsaida civitate ortus, unde et Petrus Gallis praedicavit Christum, deinde Hierapoli Phrygiae provinciae crucifixus et lapidatus obiit ibique cum filiabus suis quiescit, cuius natalicium Kalendas Maias celebratur.
+
+VIII. Iacobus frater Domini, Hierosolimorum primus episcopus, hic dum Hierusalem Christum Dei filium praedicaret et de templo a Iudaeis praecipitatus lapidibusque opprimitur, ibique iuxta templum humatur. Eius natalicium et ordinatio VI. Kalendas Ianuarias creditur.
+
+IX. Bartholomaeus apostolus nomen e syriaca lingua suscepit et interpretatur filius suspendentis aquas, **[210]** Lycaoniam praedicavit ad ultimum in Albano maioris Armeniae urbe vivens a barbaris decoratus atque per iussum regis Astargis decollatus sicque terrae conditus IX. Kalendas Septembris.
+
+X. Matthaeus apostolus et evangelista, qui interpretatur donatus. Hic etiam e tribu sua Levi sumpsit cognomen, ex publicano a Christo electus primum quidem in Iudaea evangelizavit, postmodum in Macedonia, et passus in Persida: requiescit in montibus Partorum XI. Kalendas Octobris.
+
+XI. Simon zelotes, qui interpretatur zelus, hic est Chananaeus, zelo Dei fervens, par cognomento Petri et similis in honore. Hic accepit Aegypti principatum et post Iacobum iustum cathedram dicitur tenuisse Hierosolymorum. Post annum CXX. meruit sub Adriano per **[211]** crucem sustinere martyrium passionis. Iacet in Portoforo; eius natalicium celebratur V. Kalendas Novembris.
+
+XII. Iudas, qui interpretatur confessor, Iacobi frater, in Mesopotamia atque interioribus Ponti praedicavit: sepultus in Nerito Armeniae urbe, cuius festivitas celebratur V. Kal. Novembris.
+
+Mathias de septuaginta discipulis unus, et pro Iuda Scarioth duodecimus inter apostolos subrogatus, electus sorte et solus sine cognomento, cui datur evangelii praedicatio in Iudaea. Explicit.
+
+Readings from Schermann's notes that matter for the sense (James's entry is treated in no. 1):
+
+- V: for *sepultus, natalicia … celebrantur* most witnesses (AbCEfgm) have *natalicia eius, alii dormitionem eius VIII. Kal. Iulii dicunt, quando nativitas sancti Ioannis celebratur*: "his feast; others put his falling asleep on 24 June, when the birth of St John is celebrated".
+- VI: for *Partis* b, f and m have *Parthis*. For *Calamnice* there are *Calaminicae* f, *calaminice* bDg and BE, *calaminica* m.
+- IX: for *decoratus* ("honoured") C, E and m have *decoriatus* and f and g *decoriatur*, "flayed", which is what the legend of Bartholomew tells.
+- IX: for *Astargis* f and g have *Astyagis*. No. 4 also has *Astyagis*.
+- X: for *Partorum* D has *parthorum*.
+- XI: for *post annum CXX* several witnesses have *annos*; f and g *et post annos XX*. No. 5 says that Simon, as bishop after James, was crucified at the age of 120.
+- XI: for *Portoforo* B has *porro foro*, D *portophoto*, g *portico foro*.
+
+**The same lands as in the hymn.** The Mozarabic hymn *O Dei verbum* of 783–788 (lines 16–25 in [mozarabic-james-latin.md](mozarabic-james-latin.md)) gives nearly the same lands to the apostles: Philip has Gaul, Bartholomew Lycaonia, Matthew Macedonia, Simon Egypt, and, in some of its sources, Matthias Judea. The poet probably knew this list or one like it (my guess). So James's link with Spain was not found in the hymn alone at that time: the oldest witness to the list is also of the 8th century.
+
+### 2a. Memory verses, p. 215 (PDF 294)
+
+```text
+ 4  Romanis Petrus, Andreas sanctus Achivis.
+ 5  Aethiopes Matthaeus adit, loca Partica Thomas.
+ 6  Iacobus Hispaniis, Asiae dat iura Iohannes.
+ 7  Nilicolas Simon, Hebraeos Matthias cogit.
+ 8  Alter habet Solimam, Iacobus Iuda Mesopotamos.
+ 9  Paulus adit gentes, totus quas continet orbis.
+10  Bartholomaeus Indos, Gallos tu porro Philippus.
+```
+
+In line 8 the comma belongs after *Iacobus*: "the other James has Jerusalem, Judas the Mesopotamians".
+
+### 3a. Venantius Fortunatus in Leo's edition, pp. 184–185
+
+From the poem *De virginitate* (*Carmina* VIII 3). The saints gather in heaven for the wedding of the virgin with Christ. Schermann's text (no. 3) has several mistakes in the lines after James: *Naddavi*, *Lacte*, *ferox*, *horrida illarum*.
+
+```text
+129  siderei proceres, ad regia vota frequentes,      [184]
+130       certatim veniunt adglomerando chorum.
+     . . .
+     iurisconsulti Pauli comitante volatu
+          princeps Romana currit ab arce Petrus:
+     conveniunt ad festa simul sua dona ferentes
+140       hi quorum cineres urbs caput orbis habet.
+     culmen apostolicum radianti luce coruscum
+          nobilis Andream mittit Achaia suum.
+     praecipuum meritis Ephesus veneranda Iohannem    [185]
+          dirigit et Iacobos terra beata sacros,
+145  laeta suis votis Hierapolis alma Philippum,
+          producens Thomam munus Edessa pium.
+     inde triumphantem fert India Bartholomaeum,
+          Matthaeum eximium Naddaver alta virum.
+     hinc Simonem ac Iudam lumen Persida gemellum
+150       laeta relaxato mittit ad astra sinu,
+     et sine rore ferax Aegyptus torrida Marcum,
+          Lucae euangelica participante tuba.
+     Africa Cyprianum, dat Siscia clara Quirinum;
+          Vincenti Hispana surgit ab arce decus.
+     . . .
+169  Iustinam Patavi, Eufemiam huc Calchedon offert,
+170       Eulalia Emerita tollit ab urbe caput.
+     . . .
+175  undique collectos diversis partibus orbis
+          agminibus iunctis regia pompa trahit.
+```
+
+Leo's only variant that touches James: *iacobus* in four manuscripts (A, σ, D, G, the last two before correction) for *Iacobos*.
+
+How manuscript B (Montpellier 39, 12th c.) begins its extract, from Schermann's notes to p. 215:
+
+> Beatus Fortunatus Pictaviensis praesul uersificator luculentus in codice laudum suarum olim sic cecinit dicens:
+> Siderei proceres ad regia vota frequentes
+> Certatim veniunt adglomorando corum. B
 
 ## Not included
 

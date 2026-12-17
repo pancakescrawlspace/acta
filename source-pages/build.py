@@ -49,6 +49,7 @@ SRC = {
     'blume': ('consulted/analectahymnicam27drev.pdf', 'analectahymnicam27drev', 'Blume, _Analecta hymnica_ XXVII (1897)'),
     'ferotin': ('consulted/lelibermozarabic06cath.pdf', 'lelibermozarabic06cath', 'Férotin, _Le Liber mozarabicus sacramentorum_ (1912)'),
     'pl86': ('consulted/liturgiamozarab00churgoog.pdf', 'liturgiamozarab00churgoog', 'Migne, _Patrologia Latina_ 86'),
+    'leo': ('consulted/venantihonoricl00unkngoog.pdf', 'venantihonoricl00unkngoog', 'Leo, _Venanti Fortunati opera poetica_ (1881)'),
 }
 
 def migne(pdf, note):
@@ -129,13 +130,19 @@ DOCS = {
         ('as', 266, 'p. 124', 'Short texts quoted in the commentary, §§ 617–620'),
     ]),
     'james-short-latin': ('Short Latin passages on James', [
-        ('sch', 287, 'p. 208', 'No. 1, _Breviarium apostolorum_'),
+        ('sch', 286, 'p. 207', 'No. 1a, _Breviarium apostolorum_ (complete)'),
+        ('sch', 287, 'p. 208', 'Nos. 1 and 1a, _Breviarium apostolorum_'),
+        ('sch', 288, 'p. 209', 'No. 1a, _Breviarium apostolorum_ (complete)'),
+        ('sch', 289, 'p. 210', 'No. 1a, _Breviarium apostolorum_ (complete)'),
+        ('sch', 290, 'p. 211', 'Nos. 1a and 4, end of the _Breviarium_, title of no. 4'),
         ('sch', 291, 'p. 212', 'No. 4, feast days and places of the apostles'),
         ('sch', 292, 'p. 213', 'No. 5, anonymous list'),
         ('sch', 293, 'p. 214', 'No. 6, where the bodies of the apostles rest'),
-        ('sch', 294, 'p. 215', 'Nos. 2–3, memory verses and Venantius Fortunatus'),
+        ('sch', 294, 'p. 215', 'Nos. 2–3 and 2a, memory verses and Venantius Fortunatus'),
         ('sch', 295, 'p. 216', 'No. 7, where each apostle lies'),
         ('sch', 297, 'p. 218', 'No. 8, Syriac list in Latin translation'),
+        ('leo', 219, 'p. 184', 'No. 3a, Venantius Fortunatus in Leo\'s edition'),
+        ('leo', 220, 'p. 185', 'No. 3a, Venantius Fortunatus in Leo\'s edition'),
     ]),
     'mozarabic-james-latin': ('The old Spanish (Mozarabic) liturgy of St James', [
         ('as', 96, "Pinius's treatise, p. 76", 'No. 2, hymn of Lauds'),
