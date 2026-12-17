@@ -63,7 +63,7 @@ James defeats the magician Hermogenes and is beheaded together with Josias. Ther
 
 ### Transfer of James's body to Spain
 
-López Ferreiro's documents are all **transcribed** in [transfer-of-james-latin.md](transfer-of-james-latin.md). The texts quoted in *Acta Sanctorum* are **transcribed** in [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md). One reading edition with vocabulary covers both: [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf). It leaves out the commentary of the monk of Fleury, the hymns, and the short quotations.
+López Ferreiro's documents are all **transcribed** in [transfer-of-james-latin.md](transfer-of-james-latin.md). The texts quoted in *Acta Sanctorum* are **transcribed** in [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md). One reading edition with vocabulary covers both: [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf). The hymns have their own: [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf). The commentary of the monk of Fleury and the short quotations have none.
 
 | Text | File | Printed | PDF | Notes |
 |---|---|---|---|---|

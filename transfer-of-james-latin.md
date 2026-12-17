@@ -1,12 +1,17 @@
 # The transfer of James's body to Spain: Latin documents
 
-Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. Nos. 1a–1c, 2b, 3 and 5 were proofread a second time, against enlarged images; no errors were found. Nos. 1d, 2a, 4, 6 and 7 were not. No specialist has checked it.
+Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. Nos. 1a–1c, 2b, 3, 5 and 7 were proofread a second time, against enlarged images; no errors were found. Nos. 1d, 2a, 4 and 6 were not. No specialist has checked it.
 
 **Printing transcribed:** Antonio López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela*, vol. I (Santiago, 1898), chapter IV, "Documentos referentes á la Traslación de Santiago", which begins on p. 175; the documents are on pp. 179–212. Here `scans/historiadelasant01lpez.pdf`, PDF page = printed page + 4. His Spanish commentary between the documents is not transcribed; what it says about each text is summed up in English.
 
 **Scan pages:** [source-pages/transfer-of-james-latin-scans.pdf](source-pages/transfer-of-james-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
 
-**Reading edition:** [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf), with vocabulary and notes beside each passage (Typst source: [transfer-and-tomb-latin.typ](transfer-and-tomb-latin.typ)). It holds nos. 1a, 1b, 2b, 3 and 5 of this file. Nos. 1c, 2a and 6 are there too, but in the text of [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md). Nos. 1d, 4 and 7 are not in it.
+**Reading editions:**
+
+- [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf), with vocabulary and notes beside each passage (Typst source: [transfer-and-tomb-latin.typ](transfer-and-tomb-latin.typ)). It holds nos. 1a, 1b, 2b, 3 and 5 of this file. Nos. 1c, 2a and 6 are there too, but in the text of [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md).
+- [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf): the hymns, no. 7, in the same form (Typst source: [transfer-hymns-latin.typ](transfer-hymns-latin.typ)).
+
+Nos. 1d and 4 are in neither.
 
 - The Latin is given as printed, with López Ferreiro's spelling, capitals and punctuation. In some texts he keeps the medieval spelling (*e* for *ae*, names without capitals), in others he modernises it.
 - Words divided at the end of a line are joined. Bold numbers in square brackets are the pages of the printing.
@@ -634,9 +639,13 @@ Notes, p. 211: (1) "Señor Santiago!" (Lord Saint James!) (2) "Buen Santiago!" (
 
 Errors of the printing in the hymns: p. 209 *disolvitur* (dissolvitur), *Corpns* (Corpus); p. 210 *Gallilaeae* (Galilaeae). P. 211 *Got* looks like *Gol* in the scan.
 
-## Changes in the reading edition
+**The same hymns in Dreves.** G. M. Dreves edited these hymns from the manuscripts in *Analecta hymnica medii aevi*: no. 7b in vol. XVI ([archive.org](https://archive.org/details/analectahymnicam16drev)), pp. 161–162, nos. 274–276, and vol. XVII ([archive.org](https://archive.org/details/analectahymnicam17drev)), pp. 119–120, no. 42; nos. 7c, 7a and 7d in vol. XVII, pp. 195–196, 211–213 and 213–214. His text shows that several more words are misprints or misreadings here; they are in the [list of changes](#changes-in-the-reading-editions) below. He also gives the Hebrew words of no. 7c, which stand in the text of the Codex Calixtinus with the Latin above them, and says that the matins hymn of no. 7b is two hymns, with *Nam draco magnus rumpitur* beginning the one for Lauds. Volume XVII has the other songs of the Codex Calixtinus too: *Carmina Compostellana*, 25 pieces, from p. 191 on.
 
-The reading edition has modern punctuation and capitals, *ae* and *oe* also where the printing has *e*, *v* for the consonant and *i* for *j*. Other medieval spellings are kept (*yspania*, *littus*, *michi*). Abbreviations are written out (*sci.*, *bti.*, *B.*, *Kls.*), and the heading *(Fol. 156 y siguientes)* in no. 3a is left out. It corrects these forms:
+## Changes in the reading editions
+
+The reading editions have modern punctuation and capitals, *ae* and *oe* also where the printing has *e*, *v* for the consonant and *i* for *j*. Other medieval spellings are kept (*yspania*, *littus*, *michi*).
+
+**[transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf).** Abbreviations are written out (*sci.*, *bti.*, *B.*, *Kls.*), and the heading *(Fol. 156 y siguientes)* in no. 3a is left out. It corrects these forms:
 
 | Place | Printed | Reading edition |
 |---|---|---|
@@ -662,3 +671,21 @@ In no. 3a it also takes over nine corrections that an unknown reader, who compar
 | *indesinanter* | *indesinenter* |
 
 A machine comparison confirms that the wording is otherwise the same as in the transcription above.
+
+**[transfer-hymns-latin.pdf](transfer-hymns-latin.pdf).** López Ferreiro's text is corrected in these places, all but the last three from Dreves:
+
+| Place | Printed | Reading edition |
+|---|---|---|
+| No. 7b, matins | *Cui ducis solemnia* | *tui ducis sollemnia* |
+| No. 7b, matins | *ludibus* | *laudibus* |
+| No. 7b, matins | *reprobaret* | *reprobares* |
+| No. 7b, matins | *Corpns statim* | *Corpusque statim* |
+| No. 7c | *elimata* | *climata* |
+| No. 7c | *aegris petunt* | *aegri petunt* |
+| No. 7c | *vidua* | *vitia* |
+| No. 7c | *plebi suae* | *plebi tuae* |
+| No. 7b, matins | *disolvitur* | *dissolvitur* |
+| No. 7c | *Gallilaeae* | *Galilaeae* |
+| No. 7c | *splendens que* | *splendensque* |
+
+Other readings of Dreves are mentioned in the notes there. In no. 7c the edition leaves out "(vadunt)", López Ferreiro's addition from the line above *vunt*. A machine comparison confirms that the wording is otherwise the same.
