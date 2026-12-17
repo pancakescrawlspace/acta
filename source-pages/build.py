@@ -85,6 +85,7 @@ DOCS = {
         ('sch', 277, 'p. 198', 'No. 11, mixed text'),
         ('sch', 280, 'p. 201', 'No. 12, mixed text'),
         ('sch', 282, 'p. 203', 'No. 13, on the parents of the apostles'),
+        ('sch', 283, 'p. 204', 'No. 14, title of the verses of John of Euchaita'),
         ('sch', 284, 'p. 205', 'No. 14, verses of John of Euchaita'),
         migne(57, 'No. 15, speech on John: ' + M),
         migne(58, 'No. 15, speech on John: ' + L),

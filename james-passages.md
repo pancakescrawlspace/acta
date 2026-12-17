@@ -17,7 +17,7 @@ Marked **new**: not listed in [missing-acts.md](missing-acts.md), which gives on
 
 ### Passages within other texts
 
-All **transcribed**: the Acts of John in its own file, the others in [james-short-greek.md](james-short-greek.md) (nos. 15–18).
+All **transcribed**: the Acts of John in its own file, the others in [james-short-greek.md](james-short-greek.md) (nos. 15–18). Reading edition with vocabulary of nos. 1–18: [james-short-greek.pdf](james-short-greek.pdf).
 
 | Text | File | Printed | PDF | What it says about James |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ All **transcribed**: the Acts of John in its own file, the others in [james-shor
 
 ### Short entries in Greek lists of the apostles
 
-All in Schermann, `prophetarumvita00schegoog.pdf`. Each entry is one to four lines: who James was, where he preached and how he died. Schermann prints variant readings below each text. All **transcribed**, with the variants, in [james-short-greek.md](james-short-greek.md) (nos. 1–14).
+All in Schermann, `prophetarumvita00schegoog.pdf`. Each entry is one to four lines: who James was, where he preached and how he died. Schermann prints variant readings below each text. All **transcribed**, with the variants, in [james-short-greek.md](james-short-greek.md) (nos. 1–14). Reading edition with vocabulary: [james-short-greek.pdf](james-short-greek.pdf).
 
 | List | Printed | PDF | Notes |
 |---|---|---|---|

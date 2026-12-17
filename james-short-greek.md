@@ -4,6 +4,8 @@ Transcribed by Claude on 2026-12-16 from the scans and proofread twice against t
 
 The short Greek passages listed in [james-passages.md](james-passages.md#greek): entries on James in Greek lists of the apostles, and passing mentions in other texts. The long texts have files of their own: [acts-of-james-greek.md](acts-of-james-greek.md), [nicetas-james-greek.md](nicetas-james-greek.md) and [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md).
 
+**Reading edition:** [james-short-greek.pdf](james-short-greek.pdf) (source: [james-short-greek.typ](james-short-greek.typ)): all eighteen texts, with vocabulary and notes. The text is as transcribed here; the notes give the variants that matter for the sense.
+
 **Scan pages:** [source-pages/james-short-greek-scans.pdf](source-pages/james-short-greek-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
 
 ## Lists of the apostles in Schermann
