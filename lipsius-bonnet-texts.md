@@ -114,7 +114,7 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 | 6 | 51–61 | 167–178 (950–961) | "About the young man who killed the girl" |
 | 7 | 62–67 | 178–185 (961–968) | "About the captain" |
 | 8 | 68–81 | 185–197 (968–980) | "About the wild asses" |
-| 9 | 82–118 | 197–229 (980–1012) | "About the wife of Charisius" (Mygdonia). Includes the Hymn of the Pearl (chs. 108–113, pp. 219–224, PDF 1002–1007) |
+| 9 | 82–118 | 197–229 (980–1012) | "About the wife of Charisius" (Mygdonia). Includes the Hymn of the Pearl (chs. 108–113, pp. 219–224, PDF 1002–1007, **transcribed**) |
 | 10 | 119–133 | 229–240 (1012–1023) | "When Mygdonia receives baptism" |
 | 11 | 134–138 | 240–245 (1023–1028) | "About the wife of Misdaeus" |
 | 12 | 139–149 | 245–259 (1028–1042) | "About Vazanes, son of Misdaeus" |
@@ -128,10 +128,11 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 - No. 21, chs. 87–91 (pp. 193–196): [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md), with a reading edition.
 - No. 21, chs. 92–105 (pp. 196–203): [acts-of-john-92-105-greek.md](acts-of-john-92-105-greek.md), with a reading edition.
 - No. 25, ch. 1 (pp. 99–100): in [james-short-greek.md](james-short-greek.md), no. 18.
+- No. 25, chs. 108–113 (pp. 219–224), the Hymn of the Pearl: [acts-of-thomas-108-113-greek.md](acts-of-thomas-108-113-greek.md), with a reading edition.
 
 ## Points that may help in choosing (my view)
 
 - **Short and complete texts:** Thaddaeus and the Abgar letter (nos. 12–13, 11 pages together, telling one story); the second Martyrdom of Andrew (no. 17, 7 pages); the fragment of the old Acts of Andrew (no. 15, 8 pages); Peter and Andrew (no. 19, 11 pages); Barnabas (no. 27, 11 pages).
-- **Well-known parts of the long Acts:** the Hymn of the Pearl (Thomas 108–113, 6 pages); the hymn, dance and cross of light in the Acts of John (94–102, about 6 pages; now transcribed with chs. 92–105); the death of John (106–115); and the meeting at the gate of Rome in the Martyrdom of Peter (no. 4).
+- **Well-known parts of the long Acts:** the Hymn of the Pearl (Thomas 108–113, 6 pages; now transcribed); the hymn, dance and cross of light in the Acts of John (94–102, about 6 pages; now transcribed with chs. 92–105); the death of John (106–115); and the meeting at the gate of Rome in the Martyrdom of Peter (no. 4).
 - **Latin:** the *Passio* of Bartholomew (no. 20) and the Linus Martyrdom of Peter (no. 1) are complete narratives of about 20 pages. The *Passio* of Andrew (no. 14) has the Latin and two Greek versions on the same page, which makes comparison easy.
 - **Spain:** two of these texts mention Spain, though not in connection with James. In the Acts of Peter, ch. 1, Paul is sent to Spain. In no. 7, ch. 1, Paul comes back to Rome "from Spain" (ἀπὸ τῶν Σπανιῶν).

@@ -72,6 +72,7 @@ The folder `source-pages/` holds, for each transcription, the scan pages it was 
 | [nicetas-james-greek-scans.pdf](source-pages/nicetas-james-greek-scans.pdf) | 11 | Migne |
 | [acts-of-john-87-91-greek-scans.pdf](source-pages/acts-of-john-87-91-greek-scans.pdf) | 4 | Lipsius–Bonnet II.1 |
 | [acts-of-john-92-105-greek-scans.pdf](source-pages/acts-of-john-92-105-greek-scans.pdf) | 8 | Lipsius–Bonnet II.1 |
+| [acts-of-thomas-108-113-greek-scans.pdf](source-pages/acts-of-thomas-108-113-greek-scans.pdf) | 6 | Lipsius–Bonnet II.2 |
 | [james-short-greek-scans.pdf](source-pages/james-short-greek-scans.pdf) | 26 | Schermann; Migne; Lipsius–Bonnet II.1 and II.2; Tischendorf |
 | [transfer-of-james-latin-scans.pdf](source-pages/transfer-of-james-latin-scans.pdf) | 33 | López Ferreiro |
 | [transfer-acta-sanctorum-latin-scans.pdf](source-pages/transfer-acta-sanctorum-latin-scans.pdf) | 7 | *Acta Sanctorum* |
@@ -135,7 +136,7 @@ PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`. A fuller list, wit
 |---|---|---|
 | Praefatio | VII | 748 |
 | Acta Philippi | 1 | 784 |
-| Acta Thomae | 99 | 882 |
+| Acta Thomae (chs. 108–113, the Hymn of the Pearl, transcribed in [acts-of-thomas-108-113-greek.md](acts-of-thomas-108-113-greek.md); reading edition with vocabulary in [acts-of-thomas-108-113-greek.pdf](acts-of-thomas-108-113-greek.pdf)) | 99 | 882 |
 | Acta Barnabae (appendix) | 292 | 1075 |
 | Indexes (passages, Greek, Latin, manuscripts) | 303 | 1086 |
 

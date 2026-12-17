@@ -75,6 +75,11 @@ DOCS = {
     ] + run(673, 678, 'bonnet', 476, 'Acts of John 92–105', 'II.1 (1898), p. ') + [
         ('bonnet', 679, 'II.1 (1898), p. 203', 'Acts of John 92–105: ends at line 7, above the three stars'),
     ]),
+    'acts-of-thomas-108-113-greek': ('Acts of Thomas 108–113, the Hymn of the Pearl', [
+        ('bonnet', 1002, 'II.2 (1903), p. 219', 'Acts of Thomas 108–113: begins at line 18 (ch. 108)'),
+    ] + run(1003, 1006, 'bonnet', 783, 'Acts of Thomas 108–113', 'II.2 (1903), p. ') + [
+        ('bonnet', 1007, 'II.2 (1903), p. 224', 'Acts of Thomas 108–113: ends at line 20, before ch. 114'),
+    ]),
     'james-short-greek': ('Short Greek passages on James', [
         ('sch', 184, 'p. 109', 'No. 1, Pseudo-Epiphanius'),
         ('sch', 229, 'p. 154', 'No. 2, Pseudo-Dorotheus'),
