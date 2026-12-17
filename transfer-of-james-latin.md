@@ -1,10 +1,12 @@
 # The transfer of James's body to Spain: Latin documents
 
-Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. No specialist has checked it.
+Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. Nos. 1a–1c, 2b, 3 and 5 were proofread a second time, against enlarged images; no errors were found. Nos. 1d, 2a, 4, 6 and 7 were not. No specialist has checked it.
 
 **Printing transcribed:** Antonio López Ferreiro, *Historia de la Santa A. M. Iglesia de Santiago de Compostela*, vol. I (Santiago, 1898), chapter IV, "Documentos referentes á la Traslación de Santiago", which begins on p. 175; the documents are on pp. 179–212. Here `scans/historiadelasant01lpez.pdf`, PDF page = printed page + 4. His Spanish commentary between the documents is not transcribed; what it says about each text is summed up in English.
 
 **Scan pages:** [source-pages/transfer-of-james-latin-scans.pdf](source-pages/transfer-of-james-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
+**Reading edition:** [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf), with vocabulary and notes beside each passage (Typst source: [transfer-and-tomb-latin.typ](transfer-and-tomb-latin.typ)). It holds nos. 1a, 1b, 2b, 3 and 5 of this file. Nos. 1c, 2a and 6 are there too, but in the text of [transfer-acta-sanctorum-latin.md](transfer-acta-sanctorum-latin.md). Nos. 1d, 4 and 7 are not in it.
 
 - The Latin is given as printed, with López Ferreiro's spelling, capitals and punctuation. In some texts he keeps the medieval spelling (*e* for *ae*, names without capitals), in others he modernises it.
 - Words divided at the end of a line are joined. Bold numbers in square brackets are the pages of the printing.
@@ -631,3 +633,32 @@ Amen.
 Notes, p. 211: (1) "Señor Santiago!" (Lord Saint James!) (2) "Buen Santiago!" (Good Saint James!) (3) "Ea ¡adelante! Ea ¡arriba!" (Come, onward! Come, up!) P. 212: (1) the manuscript adds the variant *ex officio*.
 
 Errors of the printing in the hymns: p. 209 *disolvitur* (dissolvitur), *Corpns* (Corpus); p. 210 *Gallilaeae* (Galilaeae). P. 211 *Got* looks like *Gol* in the scan.
+
+## Changes in the reading edition
+
+The reading edition has modern punctuation and capitals, *ae* and *oe* also where the printing has *e*, *v* for the consonant and *i* for *j*. Other medieval spellings are kept (*yspania*, *littus*, *michi*). Abbreviations are written out (*sci.*, *bti.*, *B.*, *Kls.*), and the heading *(Fol. 156 y siguientes)* in no. 3a is left out. It corrects these forms:
+
+| Place | Printed | Reading edition |
+|---|---|---|
+| No. 1a, V | *domino et salvatori nostro* | *Domino et Salvatore nostro* |
+| No. 1b, V | *et alis vero* | *et alii vero* |
+| No. 1b, V | *anastasius (athanasius)* | *Anastasius* |
+| No. 3a, p. 187 | *preelegise* | *praeelegisse* |
+| No. 3a, p. 187 | *Examine* | *Exanime* |
+| No. 3a, p. 189 | *deiflammiuouos* | *Dei flammivomos* |
+
+In no. 3a it also takes over nine corrections that an unknown reader, who compared a manuscript, wrote into the scanned copy of the book. That reader's changes of spelling only (*peticionem*, *palacium*, *suppremus*) are not taken over.
+
+| Printed | Reading edition |
+|---|---|
+| *percepturum* | *percepturus* |
+| *digladiali* | *digladiabili* |
+| *deportant* | *comportant* |
+| *illic quoque deuio quoque* | *illic devio quoque* (the hand only moves *deuio*; I left out the second *quoque*) |
+| *inde sint* | *unde sint* |
+| *demoni* | *daemoniis* |
+| *fundit (us?)* | *funditus* |
+| *pedisece* | *pedissecae* |
+| *indesinanter* | *indesinenter* |
+
+A machine comparison confirms that the wording is otherwise the same as in the transcription above.

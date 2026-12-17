@@ -1,10 +1,12 @@
 # James's body and tomb in Spain: texts from the *Acta Sanctorum*
 
-Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. No specialist has checked it.
+Transcribed by Claude on 2026-12-16 from the page images of the scan, and proofread once against them. All the Latin texts in nos. 1–8 were proofread a second time, against enlarged images; no errors were found. The short quotations in no. 9 were not, except the couplet of Venantius Fortunatus (§ 41). No specialist has checked it.
 
 **Printing transcribed:** *Acta Sanctorum*, July, vol. VI (Palmé reprint), the commentary on James, § IV, *Translatio sacri corporis in Hispaniam* (pp. 12–15), and § V, *Revelatio et præsentia corporis S. Jacobi in Hispania* (pp. 15–18; its last lines are on p. 19). Here `scans/actasanctorumquo0033unse.pdf`, PDF 154–160 (PDF page = printed page + 142).
 
 **Scan pages:** [source-pages/transfer-acta-sanctorum-latin-scans.pdf](source-pages/transfer-acta-sanctorum-latin-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
+
+**Reading edition:** [transfer-and-tomb-latin.pdf](transfer-and-tomb-latin.pdf), with vocabulary and notes beside each passage (Typst source: [transfer-and-tomb-latin.typ](transfer-and-tomb-latin.typ)). It holds nos. 1–8 of this file, with texts from [transfer-of-james-latin.md](transfer-of-james-latin.md). No. 9 is left out.
 
 The editor, who signs "G. C.", wants to show against the French historian Tillemont that James's body really came to Galicia and was found there. To do so he quotes older texts. Those are transcribed here; his own argument is only summed up.
 
@@ -245,3 +247,17 @@ Ambrosio de Morales and Mariana hold that all of these are corruptions of *in ar
 > Exceptis omnibus his temporalibus bonis omnipotens Deus in tantum Hispaniam cælestibus ditavit bonis, ut protomartyris Apostolorum Jacobi corpus sibi transmitteret perpetuo in carne amplectendum.
 
 "Besides all these temporal goods, almighty God enriched Spain so greatly with heavenly goods that he sent her the body of James, the first martyr of the Apostles, to embrace in the flesh for ever."
+
+## Changes in the reading edition
+
+The reading edition has modern punctuation and capitals, *ae* and *oe* for *æ* and *œ*, *v* for the consonant and *i* for *j*. It corrects five forms:
+
+| Place | Printed | Reading edition |
+|---|---|---|
+| No. 1, § 32 | *liquidem* | *liquidum* |
+| No. 1, § 33 | *a convivium* | *ad convivium* |
+| No. 2, § 35 | *sanctæ in individuæ* | *sanctae et individuae* |
+| No. 4, § 47 | *frutrices* | *frutices* |
+| No. 7, § 54 | *propitias* | *propitius* |
+
+The editor's suggestions for the letter of Alfonso III (no. 8) are in the notes there, not in the text. A machine comparison confirms that the wording is otherwise the same as in the transcription above.
