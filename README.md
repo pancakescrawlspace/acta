@@ -52,7 +52,7 @@ Only the pages on James were checked in these thirteen files. What each one cont
 | `Suciu_2012_BASP49_three-coptic-fragments.pdf` | Suciu, "Three Fragments from a Coptic Codex of the Apocryphal Acts of the Apostles", *BASP* 49 (2012) ([Peeters](https://poj.peeters-leuven.be/content.php?url=article&id=3206615&journal_code=BASP)) | Coptic (photos and excerpts) | 10 |
 | `actamythologicaa00lewiuoft.pdf` | Lewis, *Acta Mythologica Apostolorum* (Horae Semiticae III, 1904); the scan also has the English volume ([archive.org](https://archive.org/details/actamythologicaa00lewiuoft)) | Arabic | 572 |
 | `contendingsofapo01budguoft.pdf` | Budge, *The Contendings of the Apostles* I (1899) ([archive.org](https://archive.org/details/contendingsofapo01budguoft)) | Ethiopic | 636 |
-| `Ankanon_girk_arakelakank_1904.pdf` | Tchérakian, *Ankanon girk' arak'elakank'* (Venice, 1904) ([archive.org](https://archive.org/details/AnkanonGirkArhakelakankuncanonicalBooksOfTheGospels)) | Armenian | 533 |
+| `Ankanon_girk_arakelakank_1904.pdf` | Tchérakian, *Ankanon girk' arak'elakank'* (Venice, 1904) ([archive.org](https://archive.org/details/AnkanonGirkArhakelakankuncanonicalBooksOfTheGospels)). The two histories of James and three passing mentions transcribed in [james-armenian.md](james-armenian.md), with an English translation; reading edition with the Armenian and the English side by side in [james-armenian.pdf](james-armenian.pdf) (Typst source: [james-armenian.typ](james-armenian.typ)) | Armenian | 533 |
 
 Two short PDFs, made here, hold only the pages with the Acts of James (fols. 155v–158v) from the Gallica manuscript:
 
@@ -83,7 +83,7 @@ The folder `source-pages/` holds, for each transcription, the scan pages it was 
 | [james-short-latin-scans.pdf](source-pages/james-short-latin-scans.pdf) | 13 | Schermann; Leo's Fortunatus |
 | [mozarabic-james-latin-scans.pdf](source-pages/mozarabic-james-latin-scans.pdf) | 18 | *Acta Sanctorum*; López Ferreiro; Blume; Férotin; Migne, *Patrologia Latina* |
 | [james-passing-mentions-latin-scans.pdf](source-pages/james-passing-mentions-latin-scans.pdf) | 33 | Lipsius–Bonnet I; Fabricius; Mombritius |
-| [james-armenian-scans.pdf](source-pages/james-armenian-scans.pdf) | 29 | Tchérakian, *Ankanon girk' aṙak'elakank'* (Venice, 1904): the History of James, the History of James and John, three passing mentions, and the editor's notes on the manuscripts (being transcribed) |
+| [james-armenian-scans.pdf](source-pages/james-armenian-scans.pdf) | 32 | Tchérakian, *Ankanon girk' aṙak'elakank'* (Venice, 1904): the History of James, the History of James and John, three passing mentions, the title page of the text with the first of them, and the editor's notes on the manuscripts |
 | [acts-of-james-arabic-scans.pdf](source-pages/acts-of-james-arabic-scans.pdf) | 13 | Lewis, *Acta Mythologica Apostolorum* (the Arabic Acts and Martyrdom) and *The Mythological Acts of the Apostles* (her English translation). Not transcribed |
 | [acts-of-james-ethiopic-scans.pdf](source-pages/acts-of-james-ethiopic-scans.pdf) | 25 | Budge, *Contendings* I (the Ethiopic Acts, Preaching and Martyrdom) and II (his English translation). Not transcribed |
 | [acts-of-james-coptic-scans.pdf](source-pages/acts-of-james-coptic-scans.pdf) | 23 | Von Lemm (a leaf of the Acts, with his German translation); Guidi (the end of the Acts in two versions, and the Martyrdom), with his Italian translation from the *Giornale della Società Asiatica Italiana* (in `scans/consulted/`); Wessely (Vienna K 361, the opening of the Martyrdom) |
@@ -91,7 +91,7 @@ The folder `source-pages/` holds, for each transcription, the scan pages it was 
 How the pages were treated (the footer of each page says which applies):
 
 - **The manuscript:** background evened out and contrast raised, from Gallica's full-size images (see above).
-- **Black-and-white scans** (Schermann, Migne, Tischendorf, Fabricius; 600 dpi; Guidi's Italian translation, 400 dpi): the page images are included unchanged. So are Wessely's colour pages: his drawing of the manuscript's heading has grey fill inside the letters, which the letter layer (see the next point) only partly holds.
+- **Black-and-white scans** (Schermann, Migne, Tischendorf, Fabricius, Tchérakian's Armenian volume; 600 dpi; Guidi's Italian translation, 400 dpi): the page images are included unchanged. So are Wessely's colour pages: his drawing of the manuscript's heading has grey fill inside the letters, which the letter layer (see the next point) only partly holds.
 - **Colour scans** (Mombritius, López Ferreiro, *Acta Sanctorum*, Lipsius–Bonnet, Blume, Férotin, Lewis, Budge, Guidi's Coptic, von Lemm): these PDFs keep the letters in a sharp black-and-white layer (300–500 dpi) over a blurred, tinted layer for the paper. Only the letter layer is kept, black on white, so the letters themselves are untouched. The paper layer was checked for letters missing from the letter layer (none were found, also in the fold of the book). None of these pages has coloured print, except Lewis's Arabic pages, whose titles are red: there the letters keep their colours from the scan, on white.
 - The three versions of the letter of Leo III that López Ferreiro prints sideways across pp. 179–182 are turned to read across, on landscape pages.
 

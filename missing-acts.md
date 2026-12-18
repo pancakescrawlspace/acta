@@ -53,6 +53,7 @@ There are several separate traditions. Unless noted otherwise, everything listed
 | **Armenian** | History of James and John | same | 293–299 | 318–324 |
 
 - The *Acta Sanctorum* does not print the Passion itself. Its whole section on James runs from p. 5 to p. 124 (PDF 147–266) and is mostly commentary.
+- The Armenian texts, and three passing mentions in the same volume, are transcribed with an English translation by Claude in [james-armenian.md](james-armenian.md); reading edition [james-armenian.pdf](james-armenian.pdf).
 - Von Lemm thought his leaf came from an Apocalypse of Peter. Suciu identifies it as part of the Acts of James.
 - Suciu also lists the other published Coptic fragments.
 
@@ -73,6 +74,7 @@ The e-Clavis pages listed at the end are also worth opening by browser: they lis
 
 - **Latin Passion:** James defeats the magician Hermogenes, converts his disciple Philetus, and is beheaded together with his convert Josias. This is Book IV of the collection known as Pseudo-Abdias.
 - **Eastern Acts and Martyrdom** (Coptic, Arabic, Ethiopic): James travels with Peter to "India" (Lydia in Malan), preaches to the twelve tribes, and is killed under Herod. In English in Lewis, Budge II and Malan above. In Budge II, the "Martyrdom of Saint James" on p. 264 is about a different James, the son of Alphaeus.
+- **Armenian History of James:** James preaches in Spain without success and goes back to Jerusalem with the one woman he converted there. The story of Hermogenes and Philetus follows, much as in the Latin Passion. James is beheaded under Herod together with the scribe Josiah, on 27 July. His head stays in Jerusalem; his body is carried back to Spain by angels, where it heals a blind man and is worshipped as a "headless god" until Paul comes. The Armenian History of James and John tells the transfer more briefly, with the body in a wooden ark carried by the waves.
 - **Greek Acts and Death:** James and John follow Jesus, and after the Ascension James preaches in Judea for ten years. Herod has him killed together with the soldier who arrested him, whom James had converted. An angel then strikes Herod down, and the apostles bury James on 30 April. The [University of Ioannina record](https://olympias.lib.uoi.gr/jspui/handle/123456789/7197) for Ebersolt's edition has the wrong PDF: it is an unrelated Greek book printed in Venice.
 
 Modern translations of the Latin Passion listed by e-Clavis (not seen): French in *Écrits apocryphes chrétiens* II (Pléiade, 2005), pp. 773–788; Spanish with Latin text in Piñero and del Cerro, *Hechos apócrifos de los Apóstoles* III (2011), pp. 685–707. No English translation made directly from the Latin was found.

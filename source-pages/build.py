@@ -269,9 +269,12 @@ DOCS = {
         ('arm', 21, 'preface, p. 12 (ԺԲ)', 'Preface: the History of James and John (the entry at the top)'),
     ] + run(199, 214, 'arm', 25, 'History of the apostle James, how he went to Spain')
       + run(318, 324, 'arm', 25, 'History of James and John, the sons of thunder') + [
+        ('arm', 149, 'p. 124', 'Passing mention: the title of the text it is in, About the apostle Andrew'),
         ('arm', 158, 'p. 133', 'Passing mention: the Transfiguration'),
+        ('arm', 19, 'preface, p. 10 (Ժ)', 'Preface: the manuscripts of the text about Andrew (entry Բ)'),
         ('arm', 396, 'p. 371', 'Passing mention: a list of the apostles'),
         ('arm', 428, 'p. 403', 'Passing mention: a list of the apostles'),
+        ('arm', 22, 'preface, p. 13 (ԺԳ)', 'Preface: the manuscripts of the two texts about Thomas'),
     ]),
     'james-passing-mentions-latin': ('Passing mentions of James in Latin texts', [
         ('bonnet', 185, 'I (1891), p. 67', 'No. 1, Acts of Peter, ch. 20'),

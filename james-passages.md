@@ -159,9 +159,11 @@ Already listed in [missing-acts.md](missing-acts.md#texts-in-the-original-langua
 | Ethiopic | Martyrdom | same | 254–257 | 284–287 |
 | Armenian | Acts, death and transfer to Spain | `Ankanon_girk_arakelakank_1904.pdf` | 174–189 | 199–214 |
 | Armenian | History of James and John | same | 293–299 | 318–324 |
-| Armenian | Passing mentions: the Transfiguration, two lists of the apostles (new) | same | 133, 371, 403 | 158, 396, 428 |
+| Armenian | Passing mentions: the Transfiguration, two lists of the apostles (new; the James of the list on p. 403 is probably James of Alphaeus) | same | 133, 371, 403 | 158, 396, 428 |
 
 In English translation only: Lewis, *Mythological Acts*, pp. 30–36 (`mythologicalacts00lewi.pdf`, PDF 84–90), and Budge, *Contendings* II, pp. 295–308 (`contendingsofapo02budguoft.pdf`, PDF 315–328).
+
+The Armenian texts are transcribed, with an English translation by Claude, in [james-armenian.md](james-armenian.md); the reading edition [james-armenian.pdf](james-armenian.pdf) has the Armenian and the English side by side.
 
 The Arabic, Ethiopic and Coptic texts are not transcribed, because their editors printed a translation: Lewis and Budge in English, von Lemm in German, Guidi in Italian. Guidi's appeared separately, in the *Giornale della Società Asiatica Italiana* 2 (1888), pp. 15–20 (in `scans/consulted/`, see [SOURCES.md](SOURCES.md#books-consulted)). Instead, the pages of each text and of its translation are collected in one PDF per language: [Arabic](source-pages/acts-of-james-arabic-scans.pdf), [Ethiopic](source-pages/acts-of-james-ethiopic-scans.pdf), [Coptic](source-pages/acts-of-james-coptic-scans.pdf). The Coptic PDF also has Wessely's drawing of the Vienna leaf K 361, which has no translation. Suciu's photos are left out: the two leaves are badly damaged, and he prints no text of them.
 
@@ -178,7 +180,7 @@ Compiled on 2026-12-16.
 Limits:
 
 - A word split over two lines with a hyphen can be missed by the search. Indexes, where a book has one, close most of that gap.
-- The Coptic, Arabic and Ethiopic scans could not be searched. Their entries come from the earlier, page-by-page search in [missing-acts.md](missing-acts.md). The Armenian short mentions were found by OCR only and were not checked on the page.
+- The Coptic, Arabic and Ethiopic scans could not be searched. Their entries come from the earlier, page-by-page search in [missing-acts.md](missing-acts.md). The Armenian short mentions were found by OCR only; they were checked on the page when they were transcribed (2026-12-18).
 - Of the Gallica manuscript, only fols. 155v–158v were read. The rest of the manuscript may mention James.
 - The duplicate scans (Stanford and Wisconsin for Lipsius–Bonnet, Bodleian for Tischendorf) were not searched separately: they hold the same pages.
 - The Spanish chapters of López Ferreiro quote many short Latin sources about James. Only the documents he prints in full are listed.
