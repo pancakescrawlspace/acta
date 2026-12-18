@@ -54,6 +54,7 @@ There are several separate traditions. Unless noted otherwise, everything listed
 
 - The *Acta Sanctorum* does not print the Passion itself. Its whole section on James runs from p. 5 to p. 124 (PDF 147–266) and is mostly commentary.
 - The Armenian texts, and three passing mentions in the same volume, are transcribed with an English translation by Claude in [james-armenian.md](james-armenian.md); reading edition [james-armenian.pdf](james-armenian.pdf).
+- Wessely's Vienna leaf K 361 is transcribed with an English translation by Claude in [martyrdom-of-james-coptic.md](martyrdom-of-james-coptic.md); reading edition [martyrdom-of-james-coptic.pdf](martyrdom-of-james-coptic.pdf). It holds the opening of the same Martyrdom that Guidi prints in full from another manuscript.
 - Von Lemm thought his leaf came from an Apocalypse of Peter. Suciu identifies it as part of the Acts of James.
 - Suciu also lists the other published Coptic fragments.
 

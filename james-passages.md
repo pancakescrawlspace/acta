@@ -151,7 +151,7 @@ Already listed in [missing-acts.md](missing-acts.md#texts-in-the-original-langua
 |---|---|---|---|---|
 | Coptic | End of the Acts (two versions) and the Martyrdom | `frammenticopti00guid.pdf` | 54–60 | 12–18 |
 | Coptic | One leaf of the Acts | `koptischemiscell4750lemm.pdf` | 1325–1326 | 5–6 |
-| Coptic | Opening of the Martyrdom | `studienzurpalaeo15unse.pdf` | 7–8 | 17–18 |
+| Coptic | Opening of the Martyrdom (the same text as in Guidi, from another manuscript) | `studienzurpalaeo15unse.pdf` | 7–8 | 17–18 |
 | Coptic | Two more fragments: photos and excerpts | `Suciu_2012_BASP49_three-coptic-fragments.pdf` | 241–250 | 1–10 |
 | Arabic | Acts | `actamythologicaa00lewiuoft.pdf` | 26–29 | 227 down to 224 |
 | Arabic | Martyrdom | same | 30–31 | 223 down to 222 |
@@ -165,7 +165,7 @@ In English translation only: Lewis, *Mythological Acts*, pp. 30–36 (`mythologi
 
 The Armenian texts are transcribed, with an English translation by Claude, in [james-armenian.md](james-armenian.md); the reading edition [james-armenian.pdf](james-armenian.pdf) has the Armenian and the English side by side.
 
-The Arabic, Ethiopic and Coptic texts are not transcribed, because their editors printed a translation: Lewis and Budge in English, von Lemm in German, Guidi in Italian. Guidi's appeared separately, in the *Giornale della Società Asiatica Italiana* 2 (1888), pp. 15–20 (in `scans/consulted/`, see [SOURCES.md](SOURCES.md#books-consulted)). Instead, the pages of each text and of its translation are collected in one PDF per language: [Arabic](source-pages/acts-of-james-arabic-scans.pdf), [Ethiopic](source-pages/acts-of-james-ethiopic-scans.pdf), [Coptic](source-pages/acts-of-james-coptic-scans.pdf). The Coptic PDF also has Wessely's drawing of the Vienna leaf K 361, which has no translation. Suciu's photos are left out: the two leaves are badly damaged, and he prints no text of them.
+The Arabic, Ethiopic and Coptic texts are not transcribed, because their editors printed a translation: Lewis and Budge in English, von Lemm in German, Guidi in Italian. Guidi's appeared separately, in the *Giornale della Società Asiatica Italiana* 2 (1888), pp. 15–20 (in `scans/consulted/`, see [SOURCES.md](SOURCES.md#books-consulted)). Instead, the pages of each text and of its translation are collected in one PDF per language: [Arabic](source-pages/acts-of-james-arabic-scans.pdf), [Ethiopic](source-pages/acts-of-james-ethiopic-scans.pdf), [Coptic](source-pages/acts-of-james-coptic-scans.pdf). The Coptic PDF also has Wessely's drawing of the Vienna leaf K 361, which he printed without a translation. It is transcribed, with an English translation by Claude, in [martyrdom-of-james-coptic.md](martyrdom-of-james-coptic.md); reading edition [martyrdom-of-james-coptic.pdf](martyrdom-of-james-coptic.pdf). The leaf turned out to hold the opening of the same Martyrdom that Guidi printed and translated from another manuscript, in slightly different words. Suciu's photos are left out: the two leaves are badly damaged, and he prints no text of them.
 
 ## How this was found
 

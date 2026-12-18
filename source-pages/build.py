@@ -263,6 +263,11 @@ DOCS = {
         ('wess', 17, 'p. 7', 'Wessely: Vienna K 361, the opening of the Martyrdom, drawn by hand'),
         ('wess', 18, 'p. 8', 'Wessely: Vienna K 361, continued'),
     ]),
+    'martyrdom-of-james-coptic': ('The opening of the Coptic Martyrdom of James (Vienna K 361)', [
+        ('wess', 9, 'contents', 'Wessely: the list of contents, no. 196, K 361'),
+        ('wess', 17, 'p. 7', 'Wessely: K 361, manuscript p. 47, drawn by hand'),
+        ('wess', 18, 'p. 8', 'Wessely: K 361, manuscript p. 48; at the foot, the decorated title as it looks'),
+    ]),
     'james-armenian': ('James in the Armenian apocryphal Acts', [
         ('arm', 17, 'preface, p. 8 (Ը)', 'Preface: homiliary no. 23 (ԻԳ), the manuscript both texts are printed from (lines 2–5)'),
         ('arm', 20, 'preface, p. 11 (ԺԱ)', 'Preface: the History of James (the entry at the top)'),
