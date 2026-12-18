@@ -68,6 +68,7 @@ SRC = {
     'budge2': ('contendingsofapo02budguoft.pdf', 'contendingsofapo02budguoft', 'Budge, _The Contendings of the Apostles_ II (1901)'),
     'guidi': ('frammenticopti00guid.pdf', 'frammenticopti00guid', 'Guidi, "Frammenti copti" (1887)'),
     'lemm': ('koptischemiscell4750lemm.pdf', 'koptischemiscell4750lemm', 'von Lemm, _Koptische Miscellen_ (1908)'),
+    'arm': ('Ankanon_girk_arakelakank_1904.pdf', 'AnkanonGirkArhakelakankuncanonicalBooksOfTheGospels', "Tchérakian, _Ankanon girk' aṙak'elakank'_ (Venice, 1904)"),
     'giorn': ('consulted/in.ernet.dli.2015.56389.pdf', 'in.ernet.dli.2015.56389', 'Guidi, "Gli Atti apocrifi degli Apostoli nei testi copti, arabi ed etiopici", _Giornale della Società Asiatica Italiana_ 2 (1888)'),
     'wess': ('studienzurpalaeo15unse.pdf', 'studienzurpalaeo15unse', 'Wessely, _Griechische und koptische Texte theologischen Inhalts_ IV (1914)'),
 }
@@ -261,6 +262,16 @@ DOCS = {
         ('wess', 9, 'contents', 'Wessely: the list of contents, no. 196, K 361'),
         ('wess', 17, 'p. 7', 'Wessely: Vienna K 361, the opening of the Martyrdom, drawn by hand'),
         ('wess', 18, 'p. 8', 'Wessely: Vienna K 361, continued'),
+    ]),
+    'james-armenian': ('James in the Armenian apocryphal Acts', [
+        ('arm', 17, 'preface, p. 8 (Ը)', 'Preface: homiliary no. 23 (ԻԳ), the manuscript both texts are printed from (lines 2–5)'),
+        ('arm', 20, 'preface, p. 11 (ԺԱ)', 'Preface: the History of James (the entry at the top)'),
+        ('arm', 21, 'preface, p. 12 (ԺԲ)', 'Preface: the History of James and John (the entry at the top)'),
+    ] + run(199, 214, 'arm', 25, 'History of the apostle James, how he went to Spain')
+      + run(318, 324, 'arm', 25, 'History of James and John, the sons of thunder') + [
+        ('arm', 158, 'p. 133', 'Passing mention: the Transfiguration'),
+        ('arm', 396, 'p. 371', 'Passing mention: a list of the apostles'),
+        ('arm', 428, 'p. 403', 'Passing mention: a list of the apostles'),
     ]),
     'james-passing-mentions-latin': ('Passing mentions of James in Latin texts', [
         ('bonnet', 185, 'I (1891), p. 67', 'No. 1, Acts of Peter, ch. 20'),
