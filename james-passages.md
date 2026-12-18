@@ -163,6 +163,8 @@ Already listed in [missing-acts.md](missing-acts.md#texts-in-the-original-langua
 
 In English translation only: Lewis, *Mythological Acts*, pp. 30–36 (`mythologicalacts00lewi.pdf`, PDF 84–90), and Budge, *Contendings* II, pp. 295–308 (`contendingsofapo02budguoft.pdf`, PDF 315–328).
 
+The Arabic, Ethiopic and Coptic texts are not transcribed, because their editors printed a translation: Lewis and Budge in English, von Lemm in German, Guidi in Italian. Guidi's appeared separately, in the *Giornale della Società Asiatica Italiana* 2 (1888), pp. 15–20 (in `scans/consulted/`, see [SOURCES.md](SOURCES.md#books-consulted)). Instead, the pages of each text and of its translation are collected in one PDF per language: [Arabic](source-pages/acts-of-james-arabic-scans.pdf), [Ethiopic](source-pages/acts-of-james-ethiopic-scans.pdf), [Coptic](source-pages/acts-of-james-coptic-scans.pdf). The Coptic PDF also has Wessely's drawing of the Vienna leaf K 361, which has no translation. Suciu's photos are left out: the two leaves are badly damaged, and he prints no text of them.
+
 ## How this was found
 
 Compiled on 2026-12-16.

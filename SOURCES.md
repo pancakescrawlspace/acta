@@ -2,7 +2,7 @@
 
 Where the 21 PDFs in `scans/` come from. That folder is not in the git repository, so these links are the way to get the files again. What each scan contains, and which pages are missing, is in [README.md](README.md).
 
-Nineteen files come from archive.org, one from Gallica and one from the publisher Peeters. Seven more books, only consulted, are in `scans/consulted/` ([list](#books-consulted)).
+Nineteen files come from archive.org, one from Gallica and one from the publisher Peeters. Nine more books, only consulted, are in `scans/consulted/` ([list](#books-consulted)).
 
 ## Main editions
 
@@ -47,20 +47,21 @@ Two files on James come from elsewhere:
 
 ## Books consulted
 
-These eight books stand in the subfolder `scans/consulted/`, which is also not in the git repository. They were not searched for James as the scans above were. I looked things up in them, mostly to correct damaged places in the printings that were transcribed. Beside each PDF is archive.org's text layer (`_djvu.txt`), for searching.
+These nine books stand in the subfolder `scans/consulted/`, which is also not in the git repository. They were not searched for James as the scans above were. I looked things up in them, mostly to correct damaged places in the printings that were transcribed. One of them, the *Giornale*, holds Guidi's Italian translation of his Coptic James texts. Beside each PDF is archive.org's text layer (`_djvu.txt`), for searching.
 
 | File in `scans/consulted/` | Work | archive.org item | Direct link |
 |---|---|---|---|
 | `analectahymnicam16drev.pdf` | Dreves, *Analecta hymnica medii aevi* XVI: Spanish hymns (1894). Used for [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf) | [analectahymnicam16drev](https://archive.org/details/analectahymnicam16drev) | [PDF](https://archive.org/download/analectahymnicam16drev/analectahymnicam16drev.pdf) |
 | `analectahymnicam17drev.pdf` | Dreves, *Analecta hymnica medii aevi* XVII: Spanish hymns, with the *Carmina Compostellana* from p. 191 (1894). Used for [transfer-hymns-latin.pdf](transfer-hymns-latin.pdf) | [analectahymnicam17drev](https://archive.org/details/analectahymnicam17drev) | [PDF](https://archive.org/download/analectahymnicam17drev/analectahymnicam17drev.pdf) |
 | `analectahymnicam27drev.pdf` | Blume, *Analecta hymnica medii aevi* XXVII: *Hymnodia Gotica*, the hymns of the Mozarabic rite (1897). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [analectahymnicam27drev](https://archive.org/details/analectahymnicam27drev) | [PDF](https://archive.org/download/analectahymnicam27drev/analectahymnicam27drev.pdf) |
+| `in.ernet.dli.2015.56389.pdf` | *Giornale della Società Asiatica Italiana* 2 (1888), with Guidi, "Gli Atti apocrifi degli Apostoli nei testi copti, arabi ed etiopici", pp. 1–66: his Italian translation of the Coptic texts in `frammenticopti00guid.pdf`, James on pp. 15–20 (PDF 38–43). The file on archive.org is named `2015.56389.Giornale-Della-Societa-Asiatica-Italiana-volsecond.pdf`; it is saved here under the item's name. Used for [source-pages/acts-of-james-coptic-scans.pdf](source-pages/acts-of-james-coptic-scans.pdf). Archive.org has another scan of this volume, `in.gov.ignca.31913`, at only 100 dpi | [in.ernet.dli.2015.56389](https://archive.org/details/in.ernet.dli.2015.56389) | [PDF](https://archive.org/download/in.ernet.dli.2015.56389/2015.56389.Giornale-Della-Societa-Asiatica-Italiana-volsecond.pdf) |
 | `lelibermozarabic06cath.pdf` | Férotin, *Le Liber mozarabicus sacramentorum et les manuscrits mozarabes* (1912). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [lelibermozarabic06cath](https://archive.org/details/lelibermozarabic06cath) | [PDF](https://archive.org/download/lelibermozarabic06cath/lelibermozarabic06cath.pdf) |
 | `liturgiamozarab00churgoog.pdf` | *Breviarium Gothicum*, ed. Lorenzana, reprinted in Migne, *Patrologia Latina* 86 (1862). Used for [mozarabic-james-latin.md](mozarabic-james-latin.md) | [liturgiamozarab00churgoog](https://archive.org/details/liturgiamozarab00churgoog) | [PDF](https://archive.org/download/liturgiamozarab00churgoog/liturgiamozarab00churgoog.pdf) |
 | `liturgiamozarab01churgoog.pdf` | *Missale mixtum*, ed. Lesley, reprinted in Migne, *Patrologia Latina* 85 (1862) | [liturgiamozarab01churgoog](https://archive.org/details/liturgiamozarab01churgoog) | [PDF](https://archive.org/download/liturgiamozarab01churgoog/liturgiamozarab01churgoog.pdf) |
 | `mozarabicpsalter00gils.pdf` | Gilson, *The Mozarabic Psalter* (1905), the manuscript London, Add. 30851 | [mozarabicpsalter00gils](https://archive.org/details/mozarabicpsalter00gils) | [PDF](https://archive.org/download/mozarabicpsalter00gils/mozarabicpsalter00gils.pdf) |
 | `venantihonoricl00unkngoog.pdf` | Leo, *Venanti Honori Clementiani Fortunati presbyteri Italici opera poetica* (*Monumenta Germaniae Historica*, *Auctores antiquissimi* IV 1, 1881). Used for [james-short-latin.md](james-short-latin.md) | [venantihonoricl00unkngoog](https://archive.org/details/venantihonoricl00unkngoog) | [PDF](https://archive.org/download/venantihonoricl00unkngoog/venantihonoricl00unkngoog.pdf) |
 
-All sixteen files were compared with archive.org on 2026-12-17, and have the same MD5 checksums.
+All eighteen files were compared with archive.org, and have the same MD5 checksums: sixteen on 2026-12-17, the two of the *Giornale* on 2026-12-18.
 
 ## Notes
 

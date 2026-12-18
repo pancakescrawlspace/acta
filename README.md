@@ -1,6 +1,6 @@
 # Acta apostolorum apocrypha: scanned editions
 
-The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md). Seven more books, which were only consulted, are in the subfolder `scans/consulted/` ([list](SOURCES.md#books-consulted)). The pages from which the texts on James were transcribed are in the repository, one PDF per transcription, in [source-pages/](#source-pages).
+The `scans/` folder holds 21 PDF scans of the apocryphal Acts of the Apostles and related texts. It is listed in `.gitignore`, so the PDFs are not in the git repository. Download links for all of them are in [SOURCES.md](SOURCES.md). Nine more books, which were only consulted, are in the subfolder `scans/consulted/` ([list](SOURCES.md#books-consulted)). The pages from which the texts on James were transcribed are in the repository, one PDF per transcription, in [source-pages/](#source-pages). So are the pages of the Arabic, Ethiopic and Coptic texts on James, which are not transcribed because their editors printed a translation.
 
 Five are scans of the two main editions (Greek and Latin texts, with Latin introductions and notes):
 
@@ -63,7 +63,7 @@ Archive.org has another scan of *Acta Sanctorum* July VI (`actasanctorum33unse`)
 
 ## Source pages
 
-The folder `source-pages/` holds, for each transcription, the scan pages it was made from: one PDF per transcription, named after it, with one scan page per A4 page. Each page is labelled with the book and printed page (or the folio of the manuscript), the number or section of the transcription it belongs to, and the source file and PDF page. Pages that a transcription only cites, such as editors' notes and an index, are included too.
+The folder `source-pages/` holds, for each transcription, the scan pages it was made from: one PDF per transcription, named after it, with one scan page per A4 page. The last three PDFs in the table are for texts that are not transcribed, because their editors printed a translation: they hold the pages of the text and of the translation. Each page is labelled with the book and printed page (or the folio of the manuscript), the number or section of the transcription it belongs to, and the source file and PDF page. Pages that a transcription only cites, such as editors' notes and an index, are included too.
 
 | PDF | Pages | Scans |
 |---|---|---|
@@ -83,12 +83,15 @@ The folder `source-pages/` holds, for each transcription, the scan pages it was 
 | [james-short-latin-scans.pdf](source-pages/james-short-latin-scans.pdf) | 13 | Schermann; Leo's Fortunatus |
 | [mozarabic-james-latin-scans.pdf](source-pages/mozarabic-james-latin-scans.pdf) | 18 | *Acta Sanctorum*; López Ferreiro; Blume; Férotin; Migne, *Patrologia Latina* |
 | [james-passing-mentions-latin-scans.pdf](source-pages/james-passing-mentions-latin-scans.pdf) | 33 | Lipsius–Bonnet I; Fabricius; Mombritius |
+| [acts-of-james-arabic-scans.pdf](source-pages/acts-of-james-arabic-scans.pdf) | 13 | Lewis, *Acta Mythologica Apostolorum* (the Arabic Acts and Martyrdom) and *The Mythological Acts of the Apostles* (her English translation). Not transcribed |
+| [acts-of-james-ethiopic-scans.pdf](source-pages/acts-of-james-ethiopic-scans.pdf) | 25 | Budge, *Contendings* I (the Ethiopic Acts, Preaching and Martyrdom) and II (his English translation). Not transcribed |
+| [acts-of-james-coptic-scans.pdf](source-pages/acts-of-james-coptic-scans.pdf) | 23 | Von Lemm (a leaf of the Acts, with his German translation); Guidi (the end of the Acts in two versions, and the Martyrdom), with his Italian translation from the *Giornale della Società Asiatica Italiana* (in `scans/consulted/`); Wessely (Vienna K 361, the opening of the Martyrdom) |
 
 How the pages were treated (the footer of each page says which applies):
 
 - **The manuscript:** background evened out and contrast raised, from Gallica's full-size images (see above).
-- **Black-and-white scans** (Schermann, Migne, Tischendorf, Fabricius; 600 dpi): the page images are included unchanged.
-- **Colour scans** (Mombritius, López Ferreiro, *Acta Sanctorum*, Lipsius–Bonnet, Blume, Férotin): these PDFs keep the letters in a sharp black-and-white layer (300–500 dpi) over a blurred, tinted layer for the paper. Only the letter layer is kept, black on white, so the letters themselves are untouched. The paper layer was checked for letters missing from the letter layer (none were found, also in the fold of the book), and none of these pages has coloured print.
+- **Black-and-white scans** (Schermann, Migne, Tischendorf, Fabricius; 600 dpi; Guidi's Italian translation, 400 dpi): the page images are included unchanged. So are Wessely's colour pages: his drawing of the manuscript's heading has grey fill inside the letters, which the letter layer (see the next point) only partly holds.
+- **Colour scans** (Mombritius, López Ferreiro, *Acta Sanctorum*, Lipsius–Bonnet, Blume, Férotin, Lewis, Budge, Guidi's Coptic, von Lemm): these PDFs keep the letters in a sharp black-and-white layer (300–500 dpi) over a blurred, tinted layer for the paper. Only the letter layer is kept, black on white, so the letters themselves are untouched. The paper layer was checked for letters missing from the letter layer (none were found, also in the fold of the book). None of these pages has coloured print, except Lewis's Arabic pages, whose titles are red: there the letters keep their colours from the scan, on white.
 - The three versions of the letter of Leo III that López Ferreiro prints sideways across pp. 179–182 are turned to read across, on landscape pages.
 
 [source-pages/build.py](source-pages/build.py) makes all of them except the manuscript PDF from the files in `scans/`, whose pages it lists. It needs Python 3 with NumPy and Pillow, qpdf, poppler's `pdfimages`, ImageMagick 7 and Typst with the font Libertinus Serif. The first run takes about four minutes; it keeps the cleaned pages in `scans/source-pages-build/`, so later runs take seconds. The script for the manuscript PDF was not kept.

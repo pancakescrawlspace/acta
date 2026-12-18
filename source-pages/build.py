@@ -1,13 +1,17 @@
 """Build source-pages/NAME-scans.pdf for each transcription NAME.md: the scan pages it was made from.
+Also for texts that are not transcribed because their editors printed a translation (the Arabic,
+the Ethiopic and the Coptic of James): these PDFs hold the text pages and the translation pages.
 
 - Black-and-white scans (Schermann, Migne PG and PL, Tischendorf, Fabricius, Lipsius I from
-  Google): each page image is
+  Google, the Giornale with Guidi's Italian), and Wessely's colour pages: each page is
   embedded unchanged (qpdf extracts the page, Typst places it).
 - Layered colour scans (Mombritius, López Ferreiro, Acta Sanctorum, Lipsius-Bonnet, Blume,
-  Férotin): the letters are in a sharp 1-bit layer over a blurred, tinted layer for the
-  paper. Only the letter layer is kept, black on white, so no letter is redrawn or altered.
-  For each such page the script prints how much of the ink is coloured, to show that no red
-  print is turned black (the few tenths of a percent seen so far are rules and scan edges).
+  Férotin, Lewis, Budge, Guidi, von Lemm): the letters are in a sharp 1-bit layer over a
+  blurred, tinted layer for the paper. Only the letter layer is kept, black on white, so no
+  letter is redrawn or altered. For each such page the script prints how much of the ink is
+  coloured, to show that no red print is turned black (the few tenths of a percent seen so far
+  are rules and scan edges). Lewis's Arabic volume (COLOUR) has red titles: there the letters
+  keep their colours from the scan, on white.
 - Pages printed sideways (SIDEWAYS) are turned a quarter turn, on a landscape sheet.
 - source-pages/acts-of-james-greek-scans.pdf (the Gallica manuscript) is not made here: it
   was made from Gallica's full-size images with a script that was not kept.
@@ -33,7 +37,12 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = REPO + '/source-pages'
 WORK = REPO + '/scans/source-pages-build'
 
-LAYERED = {'momb', 'lopez', 'as', 'bonnet', 'blume', 'ferotin'}
+LAYERED = {'momb', 'lopez', 'as', 'bonnet', 'blume', 'ferotin', 'lewar', 'lewen', 'budge1', 'budge2',
+           'guidi', 'lemm'}
+# Wessely is layered too, but kept as scanned: his hand-drawn facsimile of the manuscript's heading
+# (p. 8) has grey fill inside the letters, which the letter layer only partly holds
+# layered scans with red print: the letters keep the colour of the scan's letter layer
+COLOUR = {'lewar'}
 # pages printed sideways: shown turned a quarter turn clockwise, on a landscape sheet
 SIDEWAYS = {('lopez', p) for p in range(183, 187)}
 
@@ -53,6 +62,14 @@ SRC = {
     'ferotin': ('consulted/lelibermozarabic06cath.pdf', 'lelibermozarabic06cath', 'Férotin, _Le Liber mozarabicus sacramentorum_ (1912)'),
     'pl86': ('consulted/liturgiamozarab00churgoog.pdf', 'liturgiamozarab00churgoog', 'Migne, _Patrologia Latina_ 86'),
     'leo': ('consulted/venantihonoricl00unkngoog.pdf', 'venantihonoricl00unkngoog', 'Leo, _Venanti Fortunati opera poetica_ (1881)'),
+    'lewar': ('actamythologicaa00lewiuoft.pdf', 'actamythologicaa00lewiuoft', 'Lewis, _Acta mythologica apostolorum_ (1904)'),
+    'lewen': ('mythologicalacts00lewi.pdf', 'mythologicalacts00lewi', 'Lewis, _The Mythological Acts of the Apostles_ (1904)'),
+    'budge1': ('contendingsofapo01budguoft.pdf', 'contendingsofapo01budguoft', 'Budge, _The Contendings of the Apostles_ I (1899)'),
+    'budge2': ('contendingsofapo02budguoft.pdf', 'contendingsofapo02budguoft', 'Budge, _The Contendings of the Apostles_ II (1901)'),
+    'guidi': ('frammenticopti00guid.pdf', 'frammenticopti00guid', 'Guidi, "Frammenti copti" (1887)'),
+    'lemm': ('koptischemiscell4750lemm.pdf', 'koptischemiscell4750lemm', 'von Lemm, _Koptische Miscellen_ (1908)'),
+    'giorn': ('consulted/in.ernet.dli.2015.56389.pdf', 'in.ernet.dli.2015.56389', 'Guidi, "Gli Atti apocrifi degli Apostoli nei testi copti, arabi ed etiopici", _Giornale della Società Asiatica Italiana_ 2 (1888)'),
+    'wess': ('studienzurpalaeo15unse.pdf', 'studienzurpalaeo15unse', 'Wessely, _Griechische und koptische Texte theologischen Inhalts_ IV (1914)'),
 }
 
 def migne(pdf, note):
@@ -198,6 +215,53 @@ DOCS = {
         ('pl86', 787, 'cols. 1307–1308', 'No. 7, Matins: right column'),
         ('pl86', 788, 'cols. 1309–1310', 'No. 7, Matins: left column'),
     ]),
+    # the Arabic is printed from right to left, so its pages run backwards through the PDF
+    'acts-of-james-arabic': ('Acts and Martyrdom of James in Arabic', [
+        ('lewar', 227, 'p. 26', 'Acts of James: begins below the red title, at line 16'),
+    ] + [('lewar', 253 - p, f'p. {p}', 'Acts of James') for p in range(27, 30)] + [
+        ('lewar', 223, 'p. 30', 'Martyrdom of James: begins below the red title'),
+        ('lewar', 222, 'p. 31', 'Martyrdom of James: ends at line 19, above the red title'),
+    ] + run(84, 88, 'lewen', 54, "Lewis's translation: the Acts")
+      + run(89, 90, 'lewen', 54, "Lewis's translation: the Martyrdom")),
+    'acts-of-james-ethiopic': ('Acts, Preaching and Martyrdom of James in Ethiopic', [
+        ('budge1', 277, 'p. 247', 'Acts of James in India'),
+    ] + run(278, 281, 'budge1', 30, 'Acts of James in India') + [
+        ('budge1', 282, 'p. 252', 'Acts of James; the second part (the Preaching, by the running head of p. 253) begins halfway down'),
+        ('budge1', 283, 'p. 253', 'Preaching of James: ends at the foot of the page'),
+        ('budge1', 284, 'p. 254', 'Martyrdom of James: begins at the top'),
+        ('budge1', 285, 'p. 255', 'Martyrdom of James'),
+        ('budge1', 286, 'p. 256', 'Martyrdom of James'),
+        ('budge1', 287, 'p. 257', 'Martyrdom of James: ends at line 8, before the Martyrdom of Mark'),
+    ] + run(315, 320, 'budge2', 20, "Budge's translation: the Acts") + [
+        ('budge2', 321, 'p. 301', "Budge's translation: the second part begins with \"And after these things\""),
+        ('budge2', 322, 'p. 302', "Budge's translation: the second part"),
+        ('budge2', 323, 'p. 303', "Budge's translation: the second part ends"),
+    ] + run(324, 328, 'budge2', 20, "Budge's translation: the Martyrdom")),
+    'acts-of-james-coptic': ('Acts and Martyrdom of James in Coptic', [
+        ('lemm', 3, 'p. 1323', 'Von Lemm on the leaf Paris copte 12918, fol. 139 (he took it for an Apocalypse of Peter)'),
+        ('lemm', 4, 'p. 1324', 'Von Lemm: his German translation'),
+        ('lemm', 5, 'p. 1325', 'Von Lemm: the leaf, recto'),
+        ('lemm', 6, 'p. 1326', 'Von Lemm: the leaf, verso'),
+        ('lemm', 7, 'p. 1327', 'Von Lemm: end of the translation, and his notes'),
+        ('lemm', 8, 'p. 1328', 'Von Lemm: end of the notes, at the rule'),
+        ('guidi', 11, 'p. 53', 'Guidi: his introduction to the James texts begins at « Il N° CXXVI »'),
+        ('guidi', 12, 'p. 54', 'Guidi: no. CXXVII alone, the part lost in no. CXXVI'),
+        ('guidi', 13, 'p. 55', 'Guidi: no. CXXVII alone'),
+        ('guidi', 14, 'p. 56', 'Guidi: no. CXXVII above the rule, no. CXXVI below it'),
+        ('guidi', 15, 'p. 57', 'Guidi: no. CXXVII in the upper part, no. CXXVI in the lower'),
+        ('guidi', 16, 'p. 58', 'Guidi: no. CXXVII in the upper part, no. CXXVI in the lower'),
+        ('guidi', 17, 'p. 59', 'Guidi: end of the two versions; below the rule the Martyrdom (no. CXXVII); at the foot, an Arabic note in the manuscript'),
+        ('guidi', 18, 'p. 60', 'Guidi: the Martyrdom, to the end of the page'),
+        ('giorn', 38, 'p. 15', "Guidi's Italian translation: begins at « (Atti di San Giacomo.) »; his margins give the pages of the Coptic, e.g. p. 8 (54)"),
+        ('giorn', 39, 'p. 16', "Guidi's Italian translation"),
+        ('giorn', 40, 'p. 17', "Guidi's Italian translation: the two versions side by side from a third of the way down"),
+        ('giorn', 41, 'p. 18', "Guidi's Italian translation: the two versions side by side, to their end"),
+        ('giorn', 42, 'p. 19', "Guidi's Italian translation: the Martyrdom"),
+        ('giorn', 43, 'p. 20', "Guidi's Italian translation: the Martyrdom ends at line 3, and footnote 1 belongs to it"),
+        ('wess', 9, 'contents', 'Wessely: the list of contents, no. 196, K 361'),
+        ('wess', 17, 'p. 7', 'Wessely: Vienna K 361, the opening of the Martyrdom, drawn by hand'),
+        ('wess', 18, 'p. 8', 'Wessely: Vienna K 361, continued'),
+    ]),
     'james-passing-mentions-latin': ('Passing mentions of James in Latin texts', [
         ('bonnet', 185, 'I (1891), p. 67', 'No. 1, Acts of Peter, ch. 20'),
         ('fab', 414, 'vol. I, p. 346', 'No. 2, Gospel of the Ebionites'),
@@ -271,9 +335,17 @@ def text_layer(src, p):
         chroma = ink.max(1) - ink.min(1)
         print(f'   {src} PDF {p}: ink mean {ink.mean():.0f}, coloured ink {100 * (chroma > 60).mean():.2f}%, '
               f'mask {100 * mask.mean():.1f}%', flush=True)
-    Image.fromarray(~mask).save(f'{tmp}-bw.png')
-    subprocess.run([MAGICK, f'{tmp}-bw.png', '-type', 'bilevel', '-density', ppi, '-units', 'PixelsPerInch',
-                    '-compress', 'Group4', out], check=True)
+    if src in COLOUR:      # the letters in the colour of the letter layer, on white; 16 colours keep it small
+        rgb = np.full(fg.shape, 255, np.uint8)
+        rgb[mask] = fg[mask]
+        Image.fromarray(rgb).save(f'{tmp}-bw.png')
+        subprocess.run([MAGICK, f'{tmp}-bw.png', '+dither', '-colors', '16', '-fuzz', '4%', '-fill', 'white',
+                        '-opaque', 'white', '-density', ppi, '-units', 'PixelsPerInch',
+                        '-compress', 'Zip', out], check=True)
+    else:
+        Image.fromarray(~mask).save(f'{tmp}-bw.png')
+        subprocess.run([MAGICK, f'{tmp}-bw.png', '-type', 'bilevel', '-density', ppi, '-units', 'PixelsPerInch',
+                        '-compress', 'Group4', out], check=True)
     for f in os.listdir(f'{WORK}/clean'):
         if f.startswith('tmp-'):
             os.remove(f'{WORK}/clean/{f}')
@@ -304,7 +376,8 @@ def main(names):
         for src, p, label, note in pages:
             if src in LAYERED:
                 f, i = os.path.relpath(text_layer(src, p), WORK), 1
-                how = 'Text layer of the scan only: the tinted paper layer is left out'
+                how = ('Letter layer of the scan only, in its own colours: the tinted paper layer is left out'
+                       if src in COLOUR else 'Text layer of the scan only: the tinted paper layer is left out')
             else:
                 f, i = idx[(src, p)]
                 how = 'Page image as scanned, not altered'
