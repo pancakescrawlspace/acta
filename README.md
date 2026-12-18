@@ -20,7 +20,7 @@ The other thirteen were added for the texts about James son of Zebedee in their 
 | File | Contents | Copy scanned | PDF pages | Complete? |
 |---|---|---|---|---|
 | `bub_gb_G4ydpWeFpdEC.pdf` | Lipsius–Bonnet **I, II.1 and II.2** | Stamp apparently of the Jesuit house of St Louis, Jersey | 1184 | Yes |
-| `actaapostolorvm01tiscgoog.pdf` | Lipsius–Bonnet **I** (1891). Its page images are sharper than those of the large file; the Martyrdom of Peter was transcribed from it | Stanford | 445 | **No**: 6 pages missing |
+| `actaapostolorvm01tiscgoog.pdf` | Lipsius–Bonnet **I** (1891). Its page images are sharper than those of the large file; the Greek Martyrdom of Peter and the Latin Martyrdom ascribed to Linus were transcribed from it | Stanford | 445 | **No**: 6 pages missing |
 | `Acta_apostolorum_apocrypha_post_Constant.pdf` | Lipsius–Bonnet **II.2** (1903) | Wisconsin | 449 | Yes |
 | `actaapostolorum00tiscgoog.pdf` | **Tischendorf** (1851) | Harvard (scan of a 1999 preservation photocopy) | 373 | Yes |
 | `actaapostolorum00actsgoog.pdf` | **Tischendorf** (1851) | Bodleian, Oxford | 375 | **No**: 2 pages missing |
@@ -71,6 +71,7 @@ The folder `source-pages/` holds, for each transcription, the scan pages it was 
 | [passion-of-james-latin-scans.pdf](source-pages/passion-of-james-latin-scans.pdf) | 9 | Mombritius; López Ferreiro |
 | [nicetas-james-greek-scans.pdf](source-pages/nicetas-james-greek-scans.pdf) | 11 | Migne |
 | [acts-of-peter-30-41-greek-scans.pdf](source-pages/acts-of-peter-30-41-greek-scans.pdf) | 13 | Lipsius–Bonnet I (the Stanford scan, `actaapostolorvm01tiscgoog.pdf`) |
+| [martyrdom-of-peter-linus-latin-scans.pdf](source-pages/martyrdom-of-peter-linus-latin-scans.pdf) | 22 | Lipsius–Bonnet I (the Stanford scan; pp. 4 and 12, which it has only as small colour images, from the large file) |
 | [acts-of-john-87-91-greek-scans.pdf](source-pages/acts-of-john-87-91-greek-scans.pdf) | 4 | Lipsius–Bonnet II.1 |
 | [acts-of-john-92-105-greek-scans.pdf](source-pages/acts-of-john-92-105-greek-scans.pdf) | 8 | Lipsius–Bonnet II.1 |
 | [acts-of-john-106-115-greek-scans.pdf](source-pages/acts-of-john-106-115-greek-scans.pdf) | 14 | Lipsius–Bonnet II.1 |
@@ -101,7 +102,7 @@ PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`. A fuller list, wit
 | Text | Printed page | PDF page |
 |---|---|---|
 | Prolegomena | VII | 13 |
-| Martyrium beati Petri apostoli a Lino episcopo conscriptum | 1 | 119 |
+| Martyrium beati Petri apostoli a Lino episcopo conscriptum (transcribed in [martyrdom-of-peter-linus-latin.md](martyrdom-of-peter-linus-latin.md); reading edition with vocabulary in [martyrdom-of-peter-linus-latin.pdf](martyrdom-of-peter-linus-latin.pdf)) | 1 | 119 |
 | Passio sancti Pauli apostoli | 23 | 141 |
 | Actus Petri cum Simone (from ch. 20, the Transfiguration, transcribed in [james-passing-mentions-latin.md](james-passing-mentions-latin.md)) | 45 | 163 |
 | Martyrium Petri (Greek; = Acts of Peter chs. 30–41, Chryse, Simon's fall, the meeting at the gate of Rome and Peter's death, transcribed in [acts-of-peter-30-41-greek.md](acts-of-peter-30-41-greek.md); reading edition with vocabulary in [acts-of-peter-30-41-greek.pdf](acts-of-peter-30-41-greek.pdf)) | 78 | 196 |

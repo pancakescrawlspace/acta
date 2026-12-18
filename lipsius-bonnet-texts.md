@@ -14,7 +14,7 @@ How to read the tables:
 
 | No. | Text | Language | Pages (PDF) | Length | Contents | Tischendorf |
 |---|---|---|---|---|---|---|
-| 1 | *Martyrium beati Petri apostoli a Lino episcopo conscriptum* | Latin | 1–22 (119–140) | 22 | Peter's last days in Rome and his crucifixion. The text is ascribed to Linus, Peter's successor as bishop of Rome | – |
+| 1 | *Martyrium beati Petri apostoli a Lino episcopo conscriptum* | Latin | 1–22 (119–140) | 22 | Peter's last days in Rome and his crucifixion. The text is ascribed to Linus, Peter's successor as bishop of Rome (**transcribed**) | – |
 | 2 | *Passio sancti Pauli apostoli* | Latin | 23–44 (141–162) | 22 | Paul preaches in Rome and is beheaded under Nero. Some manuscripts also ascribe this text to Linus | – |
 | 3 | *Actus Petri cum Simone* (the "Vercelli Acts") | Latin | 45–103 (163–221) | 59 | The Latin Acts of Peter (sections below). From ch. 30 (p. 79) on, the Latin is on the odd pages only, facing no. 4 | – |
 | 4 | Μαρτύριον τοῦ ἁγίου ἀποστόλου Πέτρου | Greek | 78–102, even pages (196–220) | 13 | The Greek text of the end of the Acts of Peter (= no. 3, chs. 30–41): Simon Magus falls, Peter meets Christ at the gate of Rome ("Κύριε, ποῦ ὧδε;", p. 88), and Peter is crucified | – |
@@ -123,6 +123,7 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 
 ## Already transcribed from this book
 
+- No. 1, the whole Latin Martyrdom ascribed to Linus (pp. 1–22): [martyrdom-of-peter-linus-latin.md](martyrdom-of-peter-linus-latin.md), the text and Lipsius's notes on the manuscripts (not the Pseudo-Abdias excerpts below them), with a reading edition.
 - No. 3, ch. 20 (p. 67): in [james-passing-mentions-latin.md](james-passing-mentions-latin.md), no. 1.
 - No. 4, the whole Greek Martyrdom of Peter (= no. 3, chs. 30–41; pp. 78–102, even pages): [acts-of-peter-30-41-greek.md](acts-of-peter-30-41-greek.md), the text and all of Lipsius's notes, with a reading edition.
 - No. 16, ch. 2 (pp. 46–47): in [james-short-greek.md](james-short-greek.md), no. 17.
@@ -136,5 +137,5 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 
 - **Short and complete texts:** Thaddaeus and the Abgar letter (nos. 12–13, 11 pages together, telling one story); the second Martyrdom of Andrew (no. 17, 7 pages); the fragment of the old Acts of Andrew (no. 15, 8 pages); Peter and Andrew (no. 19, 11 pages); Barnabas (no. 27, 11 pages).
 - **Well-known parts of the long Acts:** the Hymn of the Pearl (Thomas 108–113, 6 pages; now transcribed); the hymn, dance and cross of light in the Acts of John (94–102, about 6 pages; now transcribed with chs. 92–105); the death of John (106–115, now transcribed); and the meeting at the gate of Rome in the Martyrdom of Peter (no. 4, now transcribed whole).
-- **Latin:** the *Passio* of Bartholomew (no. 20) and the Linus Martyrdom of Peter (no. 1) are complete narratives of about 20 pages. The *Passio* of Andrew (no. 14) has the Latin and two Greek versions on the same page, which makes comparison easy.
+- **Latin:** the *Passio* of Bartholomew (no. 20) and the Linus Martyrdom of Peter (no. 1; now transcribed) are complete narratives of about 20 pages. The *Passio* of Andrew (no. 14) has the Latin and two Greek versions on the same page, which makes comparison easy.
 - **Spain:** two of these texts mention Spain, though not in connection with James. In the Acts of Peter, ch. 1, Paul is sent to Spain. In no. 7, ch. 1, Paul comes back to Rome "from Spain" (ἀπὸ τῶν Σπανιῶν).
