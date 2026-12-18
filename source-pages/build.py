@@ -1,6 +1,7 @@
 """Build source-pages/NAME-scans.pdf for each transcription NAME.md: the scan pages it was made from.
 
-- Black-and-white scans (Schermann, Migne PG and PL, Tischendorf, Fabricius): each page image is
+- Black-and-white scans (Schermann, Migne PG and PL, Tischendorf, Fabricius, Lipsius I from
+  Google): each page image is
   embedded unchanged (qpdf extracts the page, Typst places it).
 - Layered colour scans (Mombritius, López Ferreiro, Acta Sanctorum, Lipsius-Bonnet, Blume,
   Férotin): the letters are in a sharp 1-bit layer over a blurred, tinted layer for the
@@ -42,6 +43,8 @@ SRC = {
     'lopez': ('historiadelasant01lpez.pdf', 'historiadelasant01lpez', 'López Ferreiro, _Historia de la Santa A. M. Iglesia de Santiago_ I (1898)'),
     'migne': ('patrologia-graeca-105.pdf', 'patrologia-graeca_202105', 'Migne, _Patrologia Graeca_ 105 (1862)'),
     'bonnet': ('bub_gb_G4ydpWeFpdEC.pdf', 'bub_gb_G4ydpWeFpdEC', 'Lipsius–Bonnet, _Acta apostolorum apocrypha_'),
+    # vol. I only, a sharper 1-bit scan than bub_gb_G4ydpWeFpdEC (which has p. N at PDF page N + 118)
+    'lb1': ('actaapostolorvm01tiscgoog.pdf', 'actaapostolorvm01tiscgoog', 'Lipsius–Bonnet, _Acta apostolorum apocrypha_'),
     'sch': ('prophetarumvita00schegoog.pdf', 'prophetarumvita00schegoog', 'Schermann, _Prophetarum vitae fabulosae_ (1907)'),
     'tisch': ('actaapostolorum00tiscgoog.pdf', 'actaapostolorum00tiscgoog', 'Tischendorf, _Acta apostolorum apocrypha_ (1851)'),
     'as': ('actasanctorumquo0033unse.pdf', 'actasanctorumquo0033unse', '_Acta Sanctorum_, July VI (Palmé reprint)'),
@@ -85,6 +88,12 @@ DOCS = {
         ('bonnet', 1002, 'II.2 (1903), p. 219', 'Acts of Thomas 108–113: begins at line 18 (ch. 108)'),
     ] + run(1003, 1006, 'bonnet', 783, 'Acts of Thomas 108–113', 'II.2 (1903), p. ') + [
         ('bonnet', 1007, 'II.2 (1903), p. 224', 'Acts of Thomas 108–113: ends at line 20, before ch. 114'),
+    ]),
+    'acts-of-peter-30-41-greek': ('Acts of Peter 30–41, the Martyrdom of Peter', [
+        ('lb1', 195, 'I (1891), p. 78', 'Martyrdom of Peter: begins in the middle of the page; above it, the Latin of chs. 28–29'),
+    ] + [('lb1', p + 117, f'I (1891), p. {p}', 'Martyrdom of Peter (the Latin is on the odd pages, not included)')
+         for p in range(80, 101, 2)] + [
+        ('lb1', 219, 'I (1891), p. 102', 'Martyrdom of Peter: ends at line 9'),
     ]),
     'james-short-greek': ('Short Greek passages on James', [
         ('sch', 184, 'p. 109', 'No. 1, Pseudo-Epiphanius'),
@@ -291,7 +300,7 @@ def main(names):
                 how = 'Page image as scanned, not altered'
             item = SRC[src][1].replace('_', '\\_')
             fn, note2 = ('pgr', note + ' (printed sideways; turned here)') if (src, p) in SIDEWAYS else ('pg', note)
-            sep = ' ' if src == 'bonnet' else ', '     # "Acta apostolorum apocrypha II.1"
+            sep = ' ' if src in ('bonnet', 'lb1') else ', '     # "Acta apostolorum apocrypha II.1"
             t += (f'#{fn}("{f}", {i}, [{SRC[src][2]}{sep}{label}], [{note2}], '
                   f'[Source: archive.org, item {item}, PDF page {p} #h(1fr) {how}])\n')
         with open(f'{WORK}/{name}.typ', 'w') as fh:
