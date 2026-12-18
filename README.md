@@ -128,7 +128,7 @@ PDF pages refer to the large file, `bub_gb_G4ydpWeFpdEC.pdf`. A fuller list, wit
 | Acta Andreae et Matthiae | 65 | 541 |
 | Acta Petri et Andreae | 117 | 593 |
 | Passio Bartholomaei | 128 | 604 |
-| Acta Ioannis (chs. 87–91, on John and James, transcribed in [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md); reading edition with vocabulary in [acts-of-john-87-91-greek.pdf](acts-of-john-87-91-greek.pdf). Chs. 92–105, the hymn and dance and the cross of light, transcribed in [acts-of-john-92-105-greek.md](acts-of-john-92-105-greek.md); reading edition in [acts-of-john-92-105-greek.pdf](acts-of-john-92-105-greek.pdf). Chs. 106–115, the death of John, transcribed in [acts-of-john-106-115-greek.md](acts-of-john-106-115-greek.md)) | 151 | 627 |
+| Acta Ioannis (chs. 87–91, on John and James, transcribed in [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md); reading edition with vocabulary in [acts-of-john-87-91-greek.pdf](acts-of-john-87-91-greek.pdf). Chs. 92–105, the hymn and dance and the cross of light, transcribed in [acts-of-john-92-105-greek.md](acts-of-john-92-105-greek.md); reading edition in [acts-of-john-92-105-greek.pdf](acts-of-john-92-105-greek.pdf). Chs. 106–115, the death of John, transcribed in [acts-of-john-106-115-greek.md](acts-of-john-106-115-greek.md); reading edition in [acts-of-john-106-115-greek.pdf](acts-of-john-106-115-greek.pdf)) | 151 | 627 |
 | Martyrium Matthaei | 217 | 693 |
 
 ### II.2: *Partis alterius volumen alterum*, ed. Bonnet, 1903 (PDF 742–1178)

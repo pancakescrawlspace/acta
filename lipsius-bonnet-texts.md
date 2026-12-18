@@ -127,7 +127,7 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 - No. 16, ch. 2 (pp. 46–47): in [james-short-greek.md](james-short-greek.md), no. 17.
 - No. 21, chs. 87–91 (pp. 193–196): [acts-of-john-87-91-greek.md](acts-of-john-87-91-greek.md), with a reading edition.
 - No. 21, chs. 92–105 (pp. 196–203): [acts-of-john-92-105-greek.md](acts-of-john-92-105-greek.md), with a reading edition.
-- No. 21, chs. 106–115 (pp. 203–216), the death of John: [acts-of-john-106-115-greek.md](acts-of-john-106-115-greek.md), the text and Q's shorter form in full, with a selection of the notes.
+- No. 21, chs. 106–115 (pp. 203–216), the death of John: [acts-of-john-106-115-greek.md](acts-of-john-106-115-greek.md), the text and Q's shorter form in full, with a selection of the notes and a reading edition.
 - No. 25, ch. 1 (pp. 99–100): in [james-short-greek.md](james-short-greek.md), no. 18.
 - No. 25, chs. 108–113 (pp. 219–224), the Hymn of the Pearl: [acts-of-thomas-108-113-greek.md](acts-of-thomas-108-113-greek.md), with a reading edition.
 

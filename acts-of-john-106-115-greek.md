@@ -17,6 +17,8 @@ Transcribed by Claude on 2026-12-17 from the scan and proofread against the page
 
 Under the main text Bonnet prints in smaller type a shorter form of chs. 106, 107 and the beginning of 111 from the manuscript Q (see below). It is transcribed here too.
 
+**Reading edition:** [acts-of-john-106-115-greek.pdf](acts-of-john-106-115-greek.pdf), a corrected text with vocabulary and notes beside each passage, with Q and the other endings in an appendix (Typst source: [acts-of-john-106-115-greek.typ](acts-of-john-106-115-greek.typ)).
+
 **Printing transcribed:** Maximilian Bonnet, *Acta apostolorum apocrypha* II.1 (Leipzig, 1898), p. 203, ll. 8–14, pp. 204–214, and p. 215, ll. 1–4; Q on p. 203, ll. 15–18, p. 204, ll. 12–20, p. 205, ll. 13–17, p. 206, ll. 14–15, p. 209, ll. 8–9, and p. 210, ll. 13–15. Here `scans/bub_gb_G4ydpWeFpdEC.pdf`, PDF pages 679–691. The notes run on to p. 216 (PDF 692).
 
 **Scan pages:** [source-pages/acts-of-john-106-115-greek-scans.pdf](source-pages/acts-of-john-106-115-greek-scans.pdf): the pages this was transcribed from, each labelled with the part of this file it belongs to (see [README.md](README.md#source-pages)).
@@ -543,7 +545,7 @@ In English:
 
 ### Corrections that Bonnet or another editor consider right
 
-The notes in English, for those corrections that Bonnet calls right or perhaps right (*fort recte*, *fort uerum*, *certe melius*), or that he and another editor both make or approve. The other suggestions are more doubtful; they are in the notes above.
+These are the corrections made in the reading edition: those corrections that Bonnet calls right or perhaps right (*fort recte*, *fort uerum*, *certe melius*), or that he and another editor both make or approve. The other suggestions are more doubtful; they are in the notes above.
 
 | Page, line | Printed | Read | By |
 |---|---|---|---|
