@@ -169,4 +169,4 @@ Whatever the decision, every check or pass from now on:
 
 | Date | Text | Kind of check | Lines / spots | Minutes / images | Fixes by kind | Reading text changed |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| 2026-12-18 | Martyrdom of Peter ascribed to Linus, Latin ([martyrdom-of-peter-linus-latin.md](martyrdom-of-peter-linus-latin.md); 22 pages, 434 lines of text) | Doubtful spots only: spots noted while transcribing; words where the transcription differs from two OCRs (404 places, 17 taken to the images); points and commas where the OCRs differ (18 places, 2 taken to the images). Each spot was compared in crops from both copies of the book | 45 spots on 21 pages | 14 minutes, from the first comparison script to the last image, by the session log (listing the spots while transcribing is not counted) / 23 composite images | 9 fixes. Text: 1 letter (*vehementissima*, printed with v, which I had made u), 2 specks taken for marks (a point, an accent), 2 points that are commas (p. 7). Notes: 3 typographic (a double bar, italics, a space). Margin: 1 abbreviation written out. About 30 other spots were confirmed as transcribed | No word; 2 commas |

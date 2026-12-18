@@ -95,6 +95,16 @@ DOCS = {
          for p in range(80, 101, 2)] + [
         ('lb1', 219, 'I (1891), p. 102', 'Martyrdom of Peter: ends at line 9'),
     ]),
+    # in this part of the scan p. N is PDF page N + 119 (in the part above, N + 117); the
+    # Stanford scan has pp. 4 and 12 only as small colour images (150 ppi), so those two come
+    # from bub_gb_G4ydpWeFpdEC (p. N = PDF page N + 118)
+    'martyrdom-of-peter-linus-latin': ('Martyrdom of Peter ascribed to Linus', [
+        ('lb1', 120, 'I (1891), p. 1', 'Martyrdom of Peter "by Linus": begins below the title'),
+    ] + [('bonnet', p + 118, f'I (1891), p. {p}', 'Martyrdom of Peter "by Linus" (from the other scan)')
+         if p in (4, 12) else
+         ('lb1', p + 119, f'I (1891), p. {p}', 'Martyrdom of Peter "by Linus"') for p in range(2, 22)] + [
+        ('lb1', 141, 'I (1891), p. 22', 'Martyrdom of Peter "by Linus": ends at line 21'),
+    ]),
     'james-short-greek': ('Short Greek passages on James', [
         ('sch', 184, 'p. 109', 'No. 1, Pseudo-Epiphanius'),
         ('sch', 229, 'p. 154', 'No. 2, Pseudo-Dorotheus'),
