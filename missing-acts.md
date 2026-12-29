@@ -39,8 +39,8 @@ There are several separate traditions. Unless noted otherwise, everything listed
 | **Latin** | Longer ending of the Passion, from the Codex Calixtinus | same | 402–405 | 406–409 |
 | **Latin** | Legends of the transfer of his body to Spain | same | 177–207 | 181–211 |
 | **Latin** | Transfer legends, with the letter of Pope Leo (p. 14) | `actasanctorumquo0033unse.pdf` (*Acta Sanctorum*) | 12–18 | 154–160 |
-| **Latin** | Miracles attributed to Pope Calixtus II | same | 47–58 | 189–200 |
-| **Latin** | Miracles at Pistoia | same | 59–68 | 201–210 |
+| **Latin** | Miracles attributed to Pope Calixtus II. Transcribed in [miracles-of-james-calixtus-latin.md](miracles-of-james-calixtus-latin.md) | same | 47–59 | 189–201 |
+| **Latin** | Miracles at Pistoia. Transcribed in [miracles-of-james-pistoia-latin.md](miracles-of-james-pistoia-latin.md) | same | 59–68 | 201–210 |
 | **Coptic** | End of the Acts, in two versions, then the Martyrdom | `frammenticopti00guid.pdf` (Guidi) | 54–60 | 12–18 |
 | **Coptic** | One leaf of the Acts | `koptischemiscell4750lemm.pdf` (von Lemm) | 1325–1326 | 5–6 |
 | **Coptic** | Opening of the Martyrdom (Vienna K 361) | `studienzurpalaeo15unse.pdf` (Wessely) | 7–8 | 17–18 |
