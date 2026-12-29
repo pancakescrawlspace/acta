@@ -24,6 +24,8 @@ Transcribed by Claude on 2026-12-18 from the scans, and checked at the doubtful 
 
 **Reading edition:** [martyrdom-of-peter-linus-latin.pdf](martyrdom-of-peter-linus-latin.pdf), the text with vocabulary and notes beside each passage (Typst source: [martyrdom-of-peter-linus-latin.typ](martyrdom-of-peter-linus-latin.typ)).
 
+**English translations:** Andrew Eastbourne (2012), [on tertullian.org](https://tertullian.org/fathers/linus_01_peter.htm), complete and from Lipsius's text; and David L. Eastman, *The Ancient Martyrdom Accounts of Peter and Paul* (2015), ch. 2. See [lipsius-bonnet-texts.md](lipsius-bonnet-texts.md#english-translations-of-volume-i).
+
 **Printing transcribed:** Richard Adelbert Lipsius, *Acta apostolorum apocrypha* I (Leipzig, 1891), pp. 1–22: the text, the Scripture references and the upper block of notes, which gives the readings of the manuscripts. Read from `scans/actaapostolorvm01tiscgoog.pdf`, PDF pages 120–141 (p. N is PDF page N + 119), whose page images are sharper than those of the other scan. That scan has pp. 4 and 12 only as small colour images, so those two pages were read from `scans/bub_gb_G4ydpWeFpdEC.pdf`, PDF pages 122 and 130 (p. N is PDF page N + 118), and the small images were used where that scan has blots. The other scan was also used to check doubtful spots on the other pages.
 
 **Left out:** below the notes on the manuscripts, Lipsius prints a second block of notes. It gives the readings of the parts of this text that were taken over into the Life of Peter in the collection ascribed to Abdias (sigla a–e; on these excerpts see the preface, pp. XX–XXI). This block is not transcribed; it is on the scan pages.

@@ -17,6 +17,8 @@ Transcribed by Claude on 2026-12-18 from the scan. Not yet proofread: a proofrea
 
 **Reading edition:** [acts-of-peter-30-41-greek.pdf](acts-of-peter-30-41-greek.pdf), a text with vocabulary and notes beside each passage (Typst source: [acts-of-peter-30-41-greek.typ](acts-of-peter-30-41-greek.typ)).
 
+**English translations:** M. R. James (1924), [Acts of Peter](https://www.earlychristianwritings.com/text/actspeter.html), chs. XXX–XLI; and David L. Eastman, *The Ancient Martyrdom Accounts of Peter and Paul* (2015), ch. 1, which follows Lipsius for chs. 30–32 (I–III) and Zwierlein's newer edition from ch. 33 (IV) on. See [lipsius-bonnet-texts.md](lipsius-bonnet-texts.md#english-translations-of-volume-i).
+
 **Printing transcribed:** Richard Adelbert Lipsius, *Acta apostolorum apocrypha* I (Leipzig, 1891), pp. 78–102, the even pages only: the odd pages opposite have the Latin of the Vercelli manuscript, which is not transcribed here. It was read from `scans/actaapostolorvm01tiscgoog.pdf`, PDF pages 195–219 (odd), whose page images are sharper than those of the other scan of the book; there p. N is PDF page N + 117. Some punctuation and a few letters were checked in `scans/bub_gb_G4ydpWeFpdEC.pdf`, PDF pages 196–220, where p. N is PDF page N + 118.
 
 **Scan pages:** [source-pages/acts-of-peter-30-41-greek-scans.pdf](source-pages/acts-of-peter-30-41-greek-scans.pdf): the pages this was transcribed from (see [README.md](README.md#source-pages)).

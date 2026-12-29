@@ -30,6 +30,8 @@ How to read the tables:
 
 Then come additions and corrections (pp. 284–293, PDF 402–411) and indexes of authors, names, Greek words and Latin words (pp. 294–320, PDF 412–438).
 
+English translations of these texts, free online and in print, are listed [at the end of this file](#english-translations-of-volume-i).
+
 ## Volume II.1, edited by Bonnet (1898)
 
 | No. | Text | Language | Pages (PDF) | Length | Contents | Tischendorf |
@@ -139,3 +141,31 @@ The jump from Act IX to "the fifteenth Act" is in the book: Bonnet prints nothin
 - **Well-known parts of the long Acts:** the Hymn of the Pearl (Thomas 108–113, 6 pages; now transcribed); the hymn, dance and cross of light in the Acts of John (94–102, about 6 pages; now transcribed with chs. 92–105); the death of John (106–115, now transcribed); and the meeting at the gate of Rome in the Martyrdom of Peter (no. 4, now transcribed whole).
 - **Latin:** the *Passio* of Bartholomew (no. 20) and the Linus Martyrdom of Peter (no. 1; now transcribed) are complete narratives of about 20 pages. The *Passio* of Andrew (no. 14) has the Latin and two Greek versions on the same page, which makes comparison easy.
 - **Spain:** two of these texts mention Spain, though not in connection with James. In the Acts of Peter, ch. 1, Paul is sent to Spain. In no. 7, ch. 1, Paul comes back to Rome "from Spain" (ἀπὸ τῶν Σπανιῶν).
+
+## English translations of volume I
+
+Where to read nos. 1–13 in English. Compiled on 2026-12-29 by searching the web; the links were opened and checked that day. Nothing here was translated for this repository.
+
+Most of the Peter and Paul texts are translated in one book: David L. Eastman, *The Ancient Martyrdom Accounts of Peter and Paul* (Writings from the Greco-Roman World 39; Atlanta: SBL Press, 2015; ISBN 978-1-62837-090-4). Each chapter has an introduction, a short bibliography and a note on the edition the translation follows. In ch. 10, the one checked for this, the original and the English are on facing pages. The book also translates later accounts that are not in Lipsius–Bonnet (Pseudo-Abdias, the *Histories* of Shimeon Kepha and of Paul, Pseudo-Dionysius's letter to Timothy, and others), and the early Christian passages on the deaths of the two apostles.
+
+| No. | Text | Free online | Eastman (2015) |
+|---|---|---|---|
+| 1 | Pseudo-Linus, Martyrdom of Peter (Latin) | Andrew Eastbourne (2012), [on tertullian.org](https://tertullian.org/fathers/linus_01_peter.htm): complete (§§ 1–17), from Lipsius, with some readings of Salonius's edition (1926) noted in the footnotes. Underlining and bold type mark where the Latin agrees word for word with no. 4 and with the Vercelli Acts (no. 3). The page says it is in the public domain | Ch. 2 (from p. 27), from Lipsius |
+| 2 | *Passio sancti Pauli* (Pseudo-Linus, Latin) | Andrew Eastbourne (2012), [on tertullian.org](https://tertullian.org/fathers/linus_02_paul.htm): complete (§§ 1–19), from Lipsius. Public domain, as for no. 1 | Ch. 6 (from p. 139), from Lipsius |
+| 3 | *Actus Petri cum Simone* (the Vercelli Acts) | M. R. James, *The Apocryphal New Testament* (Oxford, 1924), [Acts of Peter](https://www.earlychristianwritings.com/text/actspeter.html), part III, "The Vercelli Acts", chs. I–XLI. Parts I and II of that page are other fragments, not in Lipsius–Bonnet. Also Bernhard Pick, *The Apocryphal Acts of Paul, Peter, John, Andrew and Thomas* (Chicago, 1909), [on archive.org](https://archive.org/details/apocryphalactsof00pickuoft), pp. 57–105, "Peter's affair with Simon" (my reading of his contents list: the Vercelli Acts up to ch. 29) | – |
+| 4 | Greek Martyrdom of Peter (= no. 3, chs. 30–41) | The same part of the story is in James's Acts of Peter, chs. XXX–XLI (link above), and in Pick, pp. 106–122, "Martyrdom of the Holy Apostle Peter" | Ch. 1 (from p. 1). Chs. 1–3 (= 30–32) follow Lipsius; the rest follows Otto Zwierlein's edition (*Petrus in Rom*, 2nd ed., Berlin, 2010, pp. 405–425), made after a manuscript of chs. 4–12 was found at Ohrid in 1962 |
+| 5 | Greek Martyrdom of Paul | M. R. James, [Acts of Paul](https://www.earlychristianwritings.com/text/actspaul.html), section X, "The Martyrdom"; Pick, pp. 43–49, "The Martyrdom of the Holy Apostle Paul" | Ch. 5 (from p. 121), from Zwierlein's edition (*Petrus in Rom*, pp. 426–449), which replaces Lipsius's |
+| 6 | *Passionis Pauli fragmentum* (Latin) | No separate translation found; it is an old Latin version of no. 5 | – |
+| 7 | Greek Martyrdom of Peter and Paul (Pseudo-Marcellus) | None found | Not translated on its own: ch. 10 has the Latin (no. 8) and the longer Greek (no. 9) |
+| 8 | *Passio sanctorum apostolorum Petri et Pauli* (Pseudo-Marcellus, Latin) | None found | Ch. 10 (from p. 221), from Lipsius, with the Latin on the facing pages |
+| 9 | Greek Acts of Peter and Paul (the longer form) | Alexander Walker, first printed in 1870 and reprinted in the *Ante-Nicene Fathers* 8 (1886), [on New Advent](https://www.newadvent.org/fathers/0815.htm), titled there "The Acts of Peter and Paul". Eastman (p. 226 n. 4) says that Walker translated from Peter Lambeck's 17th-century edition, not from Lipsius's text | Ch. 10 (from p. 221), from Lipsius |
+| 10 | *Passio apostolorum Petri et Pauli* (the shorter Latin) | None found | Ch. 11 (from p. 317), from Lipsius; Eastman calls it the first English translation |
+| 11 | Acts of Paul and Thecla | Walker, *Ante-Nicene Fathers* 8, [on New Advent](https://www.newadvent.org/fathers/0816.htm); M. R. James, Acts of Paul, section II (link above); Pick, pp. 8–34 | – |
+| 12 | Acts of Thaddaeus | Walker, *Ante-Nicene Fathers* 8, [on New Advent](https://www.newadvent.org/fathers/0826.htm), "The Acts of Thaddaeus, One of the Twelve". It includes Abgar's letter and the image of Jesus on the towel | – |
+| 13 | Abgar's letter (Ἐπιστολὴ Αὐγάρου) | No translation of this text found; the same story is told in no. 12 | – |
+
+Notes:
+
+- **Eastman online:** the whole book (498 pages) is a PDF on SBL's own website, [Ancient_Martyrdom_Eastman_SBL.pdf](https://www.sbl-site.org/wp-content/uploads/2024/11/Ancient_Martyrdom_Eastman_SBL.pdf). Its copyright page reads "All rights reserved", and the terms on which SBL offers the file could not be found: SBL's pages refused automated requests. SBL gives free PDFs, through its [International Cooperation Initiative](https://sbl-site.org/Publications/onlinebooks.aspx), to readers in countries whose income per head is much lower than that of the US and the EU; my guess is that the file belongs to that programme. Check the terms before downloading. The book is not in `scans/`.
+- **Walker's translations** in the *Ante-Nicene Fathers* 8 were made before Lipsius–Bonnet, so they may differ from the text printed here.
+- **More editions and translations** of each text are listed in the NASSCAL e-Clavis, for example under [Pseudo-Marcellus](https://www.nasscal.com/e-clavis-christian-apocrypha/passion-of-the-holy-apostles-peter-and-paul-ps-marcellus/) (nos. 7–9) and the [Passion of the Apostles Peter and Paul](https://www.nasscal.com/e-clavis-christian-apocrypha/passion-of-the-apostles-peter-and-paul/) (no. 10).
