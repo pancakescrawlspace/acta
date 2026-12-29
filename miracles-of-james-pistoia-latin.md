@@ -10,7 +10,7 @@ Transcribed by Claude on 2026-12-29 from the page images of the scan. Not proofr
 
 **Scan pages:** [source-pages/miracles-of-james-pistoia-latin-scans.pdf](source-pages/miracles-of-james-pistoia-latin-scans.pdf): pp. 25–28 and 59–68, each labelled with the paragraphs on it (see [README.md](README.md#source-pages)).
 
-**Reading edition:** not made yet.
+**Reading edition:** [miracles-of-james-pistoia-latin.pdf](miracles-of-james-pistoia-latin.pdf), the old chapter titles and the text with vocabulary and notes beside each passage; the editor's notes are summed up in the passage notes (Typst source: [miracles-of-james-pistoia-latin.typ](miracles-of-james-pistoia-latin.typ)).
 
 **Witnesses** (from § VIII of the commentary): one manuscript only, a book "written in a very old hand" in the archive of the *Opera* of St James at Pistoia, the board that looked after his chapel. The editor printed it from a legal copy made for him in 1727 (see below). He had never seen the manuscript.
 
@@ -325,7 +325,7 @@ The suggested readings in square brackets are mine.
 - 270: *Domino nostro Jssu Christo* [Jesu].
 - 276: *ab unde testimonium … possunt perhibere* [abunde]. The sentence *De cujus itaque decessu cunctus clerus, et populus pariter dolentes, … consilio inito, corium simul et pennas ejusdem sursum in ecclesia suspendere ad indicium venientium* has no main verb.
 - 280: *sanctum est et aliud miraculum* [factum]; *qui gratia recuperandæ sanitatis illud venerat* [illuc].
-- 286: *rei eventum, qualiter congerat* [contigerat]; *acus … super altare … perpendit* [pependit]; *vultu irragato lacrymis* [irrigato].
+- 286: *ex improvisu transglutiens* [improviso]; *rei eventum, qualiter congerat* [contigerat]; *acus … super altare … perpendit* [pependit]; *vultu irragato lacrymis* [irrigato].
 - 288: *upote Deo placuit* [utpote].
 - 291: *a loco militiariis ferme duobus* [milliariis]; *scitati quidnam esset* [sciscitati].
 - 293: *ad quam inhibitionem teput adeo dictus ignis* [tepuit]; *incolumis … inter flammis* [flammas].
@@ -338,3 +338,5 @@ The suggested readings in square brackets are mine.
 How this was transcribed: Tesseract (Latin model) gave a first reading of each page from 400 dpi renders of the scan. That reading was corrected against the page images, column by column in halves; the margin notes were read on enlarged crops. Readings I could not settle from the image are marked "my reading" above.
 
 Not done: no second, independent reading of the text against the images, and no word-by-word comparison with the OCR. The page junctions were checked once.
+
+While the reading edition was made (2026-12-29), the whole text was read through again for translation, and the Latin of the edition was compared word by word with this transcription. That reading found one more probable misprint, *ex improvisu* (286), now in the list above; the OCR has the same. It found no errors of transcription, but it was not a fresh comparison with the images.

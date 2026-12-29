@@ -12,7 +12,7 @@ My note, from memory and not checked against an edition: the twenty-two miracles
 
 **Scan pages:** [source-pages/miracles-of-james-calixtus-latin-scans.pdf](source-pages/miracles-of-james-calixtus-latin-scans.pdf): pp. 43–59, each labelled with the paragraphs on it (see [README.md](README.md#source-pages)).
 
-**Reading edition:** not made yet.
+**Reading edition:** [miracles-of-james-calixtus-latin.pdf](miracles-of-james-calixtus-latin.pdf), the text with vocabulary and notes beside each passage; the editor's notes are summed up in the passage notes (Typst source: [miracles-of-james-calixtus-latin.typ](miracles-of-james-calixtus-latin.typ)).
 
 **Witnesses** (from § XIII and the notes):
 
@@ -395,15 +395,21 @@ The suggested readings in square brackets are mine.
 
 - Prologue (189): *tanta magis chariora* [tanto].
 - 190: *diversorum generem nexibus* [generum].
+- 190: *Unde quodam miraculum* [quoddam].
 - 191: *mirabile et oculis nostris* [in oculis; everywhere else the phrase has *in*: 193, 196, 201, 204, 207, 210, 249].
+- 193: *Sanctus vero præsul credens, cum apud Deum … veniam impetrasse* [eum].
 - 197: *todidem* [totidem].
-- 206: *omnesque iniquos hospites … in ævum damnandas* [damnandos].
+- 206: *desuper positus puerulis suis* [positis]; *omnesque iniquos hospites … in ævum damnandas* [damnandos].
+- 207: *de solio domus suæ lapsum colle confracto* [collo].
+- 209: *navi incolumen restituit* [incolumem].
 - 211: *O auditor omnium seculorum*. My note: elsewhere this responsory is known as *O adjutor omnium seculorum*, and its verse asks for help (*subvenis*, *succurre*).
 - 213: *illis augustiantibus* [angustiantibus].
-- 220: *millesimo centesino decimo* [centesimo].
-- 225: *Baculum habebat pro lancea, sacculum pro annis* [armis: the staff was his lance, the bag his armour].
+- 220: *millesimo centesino decimo* [centesimo]; *suæ vitæ dissidens* [diffidens].
+- 225: *Baculum habebat pro lancea, sacculum pro annis* [armis: the staff was his lance, the bag his armour]; *quos ille insecutus per angelum hunc exire coegit*: perhaps for *angulum* (my guess).
 - 226, margin: *acpiemor itur* [ac pie moritur].
+- 229: *propterea veni at te* [ad te].
 - 240: *januæ … peregrinus ingressum præbuerunt* [peregrinis]; *Tum ergo clementia … subveniat* [Tua].
+- 243: *ut universis me diligentibus … protector sum et adjutor* [sim].
 - 247: *Per mundinas et foros* [nundinas].
 - 250: *die festo sancti Jacabi* [Jacobi]. *Titdelionum* is as printed; Vincent has *Tudelionum* (note f).
 - Ch. V, note b: *De hodierno hujus locis situ* [loci].
@@ -415,3 +421,5 @@ The suggested readings in square brackets are mine.
 How this was transcribed: Tesseract (Latin model) gave a first reading of each page from 400 dpi renders of the scan. That reading was corrected against the page images, column by column in halves; the margin notes were read on enlarged crops. Readings I could not settle from the image are marked "my reading" above.
 
 Not done: no second, independent reading of the text against the images, and no word-by-word comparison with the OCR. The page junctions were checked once: a catchword that had slipped into a note at the foot of p. 48 was removed.
+
+While the reading edition was made (2026-12-29), the whole text was read through again for translation, and the Latin of the edition was compared word by word with this transcription. That reading found nine more probable misprints, now in the list above (190, 193, 206, 207, 209, 220, 229, 243, and the doubtful *angelum* in 225); *dissidens* (220) and *cum* (193) were checked on the image, the others against the OCR. It found no errors of transcription, but it was not a fresh comparison with the images.
