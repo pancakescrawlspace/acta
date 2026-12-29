@@ -194,7 +194,7 @@ DOCS = {
         ('as', 198, 'p. 56', 'Ch. V, §§ 236–237; notes; ch. VI, §§ 238–241'),
         ('as', 199, 'p. 57', 'Ch. VI, §§ 241–245; notes; ch. VII, § 246'),
         ('as', 200, 'p. 58', 'Ch. VII, §§ 246–251; notes'),
-        ('as', 201, 'p. 59', 'Notes to ch. VII (top of the left-hand column)'),
+        ('as', 201, 'p. 59', 'Notes to ch. VII (upper left-hand column). The rest of the page is the start of the Pistoia miracles: title, old chapter titles, prologue'),
     ]),
     'miracles-of-james-pistoia-latin': ('The miracles of St James at Pistoia', [
         ('as', 167, 'p. 25', "The editors' § VIII begins in the left-hand column: the relic at Pistoia, and how the copy of the manuscript was made (§§ 83–85)"),
